@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adsfuzz"
+version = "0.1.0"
+description = "Scenic-driven fuzzing of Autoware via scenario_simulator_v2 / AWSIM"
+requires-python = ">=3.10"
+dependencies = ["scenic==3.1.1", "pyzmq>=25", "pyyaml>=6", "numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+adsfuzz = "adsfuzz.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["adsfuzz*"]
+
+[tool.setuptools.package-data]
+adsfuzz = ["**/*.scenic"]

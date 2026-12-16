@@ -1,0 +1,9 @@
+params:
+  ego_route:      {type: int, low: 0, high: 63}
+  adjacent_index: {type: int, low: 0, high: 5}
+  use_lead:       {type: bool}
+  use_cut_in:     {type: bool}
+  use_obstacle:   {type: bool}
+  lead_type:      {type: choice, values: [Car, Truck, Bus]}
+fixed:
+  domain_timeout_s: 70.0

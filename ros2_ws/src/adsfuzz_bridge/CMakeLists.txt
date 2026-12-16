@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 3.16)
+project(adsfuzz_bridge)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(ament_cmake_auto REQUIRED)
+ament_auto_find_build_dependencies()
+find_package(nlohmann_json REQUIRED)
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(ZMQ REQUIRED libzmq)
+find_package(Protobuf REQUIRED)
+
+ament_auto_add_executable(bridge_node src/bridge_node.cpp)
+target_include_directories(bridge_node PRIVATE ${ZMQ_INCLUDE_DIRS})
+target_link_libraries(bridge_node nlohmann_json::nlohmann_json ${ZMQ_LIBRARIES} ${Protobuf_LIBRARIES})
+
+install(DIRECTORY launch config DESTINATION share/${PROJECT_NAME})
+ament_auto_package()

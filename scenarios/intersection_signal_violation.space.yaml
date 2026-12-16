@@ -1,0 +1,12 @@
+# Structural params are concrete ints/choices in the .scenic (Scenic cannot branch on
+# random values), so their fuzzing domain is declared here.  Continuous params are
+# extracted automatically from the `param x = Range(a, b)` lines of the scenario.
+params:
+  ego_route:          {type: int, low: 0, high: 63}   # taken modulo #routes with a crossing
+  crossing_index:     {type: int, low: 0, high: 3}
+  crosswalk_index:    {type: int, low: 0, high: 3}
+  hazard_pattern:     {type: choice, values: [vehicle, pedestrian, both]}
+  cross_signal_state: {type: choice, values: [red, yellow, green]}
+fixed:
+  ego_signal_state: green
+  domain_timeout_s: 75.0

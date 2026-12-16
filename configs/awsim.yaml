@@ -1,0 +1,29 @@
+# AWSIM as sensor simulator (camera/LiDAR rendered on the GPU, full Autoware perception).
+# REQUIRES an AWSIM player built with the "IntegrateScenarioSimulatorDemo" scene
+# (ScenarioSimulatorClient).  The public AWSIM-Demo binary does NOT include it.
+# See docs/AWSIM.md.  Mount it with:  AWSIM_DIR=/path/to/player scripts/run.sh
+backend:
+  kind: ss2
+  timestep: 0.05
+  engage_timeout: 400
+  ego_max_speed: 11.11      # 自車の最高速度 [m/s]（40 km/h）。Autoware の初期値は 4.17（15 km/h）
+  stack:
+    sensor_sim: awsim
+    awsim_binary: /opt/awsim/AWSIM-Demo/AWSIM-Demo.x86_64   # AWSIM_DIR=$ADSFUZZ_DATA/awsim_build/out
+    awsim_args: []
+    awsim_startup_s: 30
+    architecture_type: awf/universe/20250130
+    vehicle_model: sample_vehicle
+    sensor_model: awsim_sensor_kit
+    autoware_launch_file: e2e_simulator.launch.xml
+    initialize_duration: 260
+    extra_launch_args:
+      attach_sensors: "false"          # sensors come from AWSIM (keep the traffic-light detector)
+campaign:
+  # AWSIM localizes with real NDT: keep the ego on routes the point cloud map covers
+  target_options:
+    ego: {routes: pcd}
+  strategy: ga
+  budget_runs: 50
+  workers: 1
+  out_dir: /data/runs/awsim

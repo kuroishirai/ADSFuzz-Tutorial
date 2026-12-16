@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>adsfuzz_bridge</name>
+  <version>0.1.0</version>
+  <description>Scenic &lt;-&gt; scenario_simulator_v2 bridge (JSON over ZeroMQ) for ADS fuzzing</description>
+  <maintainer email="adsfuzz@example.com">adsfuzz</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake_auto</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>ament_index_cpp</depend>
+  <depend>traffic_simulator</depend>
+  <depend>traffic_simulator_msgs</depend>
+  <depend>simulation_interface</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nlohmann-json-dev</depend>
+  <depend>libzmq3-dev</depend>
+  <exec_depend>simple_sensor_simulator</exec_depend>
+  <exec_depend>scenario_test_runner</exec_depend>
+  <exec_depend>autoware_launch</exec_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

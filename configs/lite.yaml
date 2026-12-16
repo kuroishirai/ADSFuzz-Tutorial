@@ -1,0 +1,17 @@
+# Fast pure-python backend (no Autoware).  For developing scenarios/oracles/strategies.
+backend:
+  kind: lite
+  timestep: 0.05
+  ads:                      # knobs of the toy ego driver (LiteADS)
+    perception_range: 80.0
+    corridor_margin: 0.4
+    time_headway: 1.5
+campaign:
+  strategy: ga
+  budget_runs: 200
+  workers: 16
+  out_dir: /data/runs/lite
+oracle:
+  near_miss_m: 0.3
+  hard_brake_mps2: 6.0
+  stuck_s: 30.0

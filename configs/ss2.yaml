@@ -1,0 +1,27 @@
+# scenario_simulator_v2 + Autoware planning_simulator (headless, ground-truth perception
+# through SS2's simple_sensor_simulator).  One worker = one Autoware instance.
+backend:
+  kind: ss2
+  timestep: 0.05
+  engage_timeout: 300
+  ego_max_speed: 11.11      # 自車の最高速度 [m/s]（40 km/h）。Autoware の初期値は 4.17（15 km/h）
+  stack:
+    sensor_sim: simple
+    architecture_type: awf/universe/20250130
+    vehicle_model: sample_vehicle
+    sensor_model: sample_sensor_kit
+    initialize_duration: 120
+    real_time_factor: 1.0
+    launch_rviz: false
+    record: false
+    # Autoware parameters to override (forwarded as autoware.<k>:=<v>) -- fuzzable too
+    autoware_params: {}
+campaign:
+  strategy: ga
+  budget_runs: 100
+  workers: 2               # 2-4 Autoware instances fit on 64 cores / RTX 4090
+  out_dir: /data/runs/ss2
+oracle:
+  near_miss_m: 0.3
+  hard_brake_mps2: 6.0
+  stuck_s: 30.0
