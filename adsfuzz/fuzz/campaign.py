@@ -14,6 +14,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import shutil
 import time
 from concurrent.futures import FIRST_COMPLETED, ProcessPoolExecutor, wait
 from dataclasses import asdict, dataclass, field
@@ -46,6 +47,24 @@ class CampaignConfig:
 
 def _sig_hash(sigs) -> str:
     return hashlib.sha1("\n".join(sorted(sigs)).encode()).hexdigest()[:12]
+
+
+def _keep_stack_logs(slot: int, dest: Path) -> None:
+    """Copy the worker's Autoware/AWSIM text logs next to a new failure.
+
+    Fuzz runs log to /tmp/adsfuzz_w<slot>/ (see bridge/stack.py), which the next run on
+    that slot overwrites; _record runs before the slot is reused, so the logs still
+    belong to this run.  Videos are skipped (large).  Only called for the ss2 backend (SS2 / AWSIM)."""
+    src = Path(f"/tmp/adsfuzz_w{slot}")
+    logs = sorted(src.glob("*.log")) if src.is_dir() else []
+    if not logs:
+        return
+    dest.mkdir(parents=True, exist_ok=True)
+    for f in logs:
+        try:
+            shutil.copy2(f, dest / f.name)
+        except OSError:
+            pass
 
 
 def _worker(case, backend, worker_id, oracle_cfg, run_dir):
@@ -143,7 +162,7 @@ class Campaign:
             return False
         return True
 
-    def _record(self, ind: Individual, res: RunResult) -> None:
+    def _record(self, ind: Individual, res: RunResult, slot: Optional[int] = None) -> None:
         st = self.stats
         st["runs"] += 1
         st[res.status] = st.get(res.status, 0) + 1
@@ -174,6 +193,8 @@ class Campaign:
                                          "changes": list(res.changes) + list(res.notes)}
                 st["unique_failures"] = len(self.failure_index)
                 save_result(res, self.out / "failures" / h)
+                if slot is not None and getattr(self.backend, "kind", "") == "ss2":
+                    _keep_stack_logs(slot, self.out / "failures" / h / "stack_logs")
                 print(f"[adsfuzz] NEW failure {h}: {list(sigs)} (run {res.case['id']})", flush=True)
                 from ..runner import short_changes, summarize_x
 
@@ -217,7 +238,7 @@ class Campaign:
                         res = fut.result()
                     except Exception as e:  # noqa: BLE001
                         res = RunResult({"id": "?"}, "error", error=repr(e))
-                    self._record(ind, res)
+                    self._record(ind, res, slot)
                     told.append(ind)
                     s = self.stats
                     print(f"[adsfuzz] run {s['runs']:5d} {res.status:8s} "
