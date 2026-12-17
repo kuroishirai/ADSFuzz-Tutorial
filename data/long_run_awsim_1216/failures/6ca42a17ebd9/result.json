@@ -1,0 +1,49 @@
+{
+  "id": "000688",
+  "status": "ok",
+  "wall_s": 145.05,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 6.637857437133789,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.0,
+    "max_decel": 1.3785743713378906,
+    "max_jerk": 17.021560668945312,
+    "longest_still_s": 1.249999999999929,
+    "max_speed_ratio": 0.5479104995727538,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 23.249999999998685,
+    "closest": "pedestrian2"
+  },
+  "violations": [
+    {
+      "kind": "goal_not_reached",
+      "time": 23.25,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    },
+    {
+      "kind": "near_miss",
+      "time": 23.25,
+      "detail": {
+        "other": "pedestrian2",
+        "other_kind": "pedestrian",
+        "min_dist": 0.0
+      },
+      "signature": "near_miss|pedestrian|"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 7.563416563235673",
+    "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 78.76757897492264",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.03063657432516015",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.07642057296822409",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.07281180836192139",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.1400579278609144",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.01083185036695105",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.142187541621141",
+    "pcd_shift: point cloud moved by (+0.35, +0.44, -0.22) m"
+  ]
+}

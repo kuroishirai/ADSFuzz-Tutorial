@@ -1,0 +1,20 @@
+{
+  "runs": 949,
+  "ok": 924,
+  "rejected": 13,
+  "error": 12,
+  "failing_runs": 670,
+  "unique_failures": 83,
+  "best_fitness": 16.0,
+  "kinds": {
+    "mrm": 533,
+    "stuck": 380,
+    "goal_not_reached": 437,
+    "hard_brake": 51,
+    "near_miss": 33,
+    "collision": 17,
+    "red_light": 17,
+    "speeding": 5
+  },
+  "elapsed_s": 90100.0
+}

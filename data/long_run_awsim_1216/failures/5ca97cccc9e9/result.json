@@ -1,0 +1,48 @@
+{
+  "id": "000892",
+  "status": "ok",
+  "wall_s": 138.34,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 4.862809446623215,
+  "metrics": {
+    "min_dist": 7.2678550411243386,
+    "min_ttc": 1000.0,
+    "max_decel": 1.2090873718261719,
+    "max_jerk": 9.295654296875,
+    "longest_still_s": 0.3499999999999801,
+    "max_speed_ratio": 0.6694194030761719,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 31.199999999998234,
+    "closest": "pedestrian1"
+  },
+  "violations": [
+    {
+      "kind": "red_light",
+      "time": 10.8,
+      "detail": {
+        "lanelet": 319,
+        "signal": 1350
+      },
+      "signature": "red_light||319"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 31.2,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 3.798677284651853",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.9302480063034357",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.0671036983218632",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9714969543614917",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.004055045555193533",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.0042279935708603045",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.02010518432525249",
+    "pcd_drop: removed 2416 points within 7 m of s=43 m",
+    "warp: 1611 nodes bent by up to 0.69 m around s=18 m (radius 29 m)"
+  ]
+}

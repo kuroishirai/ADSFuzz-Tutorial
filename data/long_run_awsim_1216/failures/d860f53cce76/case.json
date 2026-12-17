@@ -1,0 +1,87 @@
+{
+  "id": "000401",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 19,
+      "start_s": 11.720144561713997,
+      "goal_back_off": 18.280070737461834,
+      "timeout_s": 75.0,
+      "end": "timeout",
+      "end_frac": 0.7620953223893769
+    },
+    "actors": [
+      {
+        "type": "cruise",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "gap": 71.8426302849801,
+          "speed": 10.360452434141255
+        },
+        "appear_t": null,
+        "despawn_t": 18.13
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 0.7921783481701095
+    },
+    "seed": 1684366829,
+    "sensors": {
+      "frame": "sensor_kit_base_link.camera0/camera_link",
+      "dx": -0.02521617875671804,
+      "dy": -0.040349955748734526,
+      "dz": -0.024619324121486375,
+      "droll": 0.004523514271906438,
+      "dpitch": 0.010325946351764356,
+      "dyaw": 0.012345325287532405,
+      "lidar_channels": 28,
+      "lidar_hres_deg": 0.18491652102239975,
+      "imu_noise": 0.001825260873888833
+    },
+    "autoware": {
+      "aeb_t_response": 0.21517874393369057
+    },
+    "map": [
+      {
+        "op": "move_stop_line",
+        "k": 1,
+        "d": -0.13
+      },
+      {
+        "op": "pcd_shift",
+        "dx": 0.07,
+        "dy": 0.13,
+        "dz": -0.139
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 33.32854630089904,
+      "sun_azimuth_deg": 152.48523636806794,
+      "sun_intensity_scale": 0.3345630668399017,
+      "fog_visibility_m": 434.82356281809865,
+      "exposure_bias": 0.8843019135051113,
+      "rain": true,
+      "rain_mmh": 3.2936723156604395
+    }
+  },
+  "seed": 1728544399,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

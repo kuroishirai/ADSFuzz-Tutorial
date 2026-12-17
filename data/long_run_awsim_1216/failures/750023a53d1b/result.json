@@ -1,0 +1,62 @@
+{
+  "id": "000312",
+  "status": "ok",
+  "wall_s": 254.8,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 8.220969392002846,
+  "metrics": {
+    "min_dist": 8.051027302343453,
+    "min_ttc": 4.2685333184878695,
+    "max_decel": 11.928529739379883,
+    "max_jerk": 183.9458465576172,
+    "longest_still_s": 12.749999999999282,
+    "max_speed_ratio": 0.4776382713317871,
+    "goal_reached": 1.0,
+    "mrm_total_s": 3.5499999999999954,
+    "sim_time": 45.64999999999741,
+    "closest": "pedestrian1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 8.0,
+      "detail": {
+        "decel": 8.93,
+        "lanelet": 3001119
+      },
+      "signature": "hard_brake||3001119"
+    },
+    {
+      "kind": "mrm",
+      "time": 4.4,
+      "detail": {
+        "state": "MRM_SUCCEEDED",
+        "episode_s": 0.1,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 25.3,
+      "detail": {
+        "decel": 11.93,
+        "lanelet": 369
+      },
+      "signature": "hard_brake||369"
+    }
+  ],
+  "notes": [
+    "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: a_ego_min: -3.0 -> -1.485953129992148",
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 2.7809572139984082",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> 0.058540355002912714",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.023749257075828353",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.034331341011347855",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.003438720752217069",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> -0.0072017736481772236",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5917139702755465",
+    "pcd_drop: removed 37075 points within 20 m of s=35 m",
+    "pcd_shift: point cloud moved by (+0.02, -0.07, -0.10) m"
+  ]
+}

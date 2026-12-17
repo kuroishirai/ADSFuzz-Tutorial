@@ -1,0 +1,67 @@
+{
+  "id": "000550",
+  "status": "ok",
+  "wall_s": 183.93,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 9.969291783599214,
+  "metrics": {
+    "min_dist": 0.3612000164465294,
+    "min_ttc": 0.0,
+    "max_decel": 19.094972610473633,
+    "max_jerk": 3130.792236328125,
+    "longest_still_s": 32.64999999999815,
+    "max_speed_ratio": 0.62655029296875,
+    "goal_reached": 0.0,
+    "mrm_total_s": 1.3000000000000005,
+    "sim_time": 46.19999999999738,
+    "closest": "vehicle2"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 35.35,
+      "detail": {
+        "decel": 6.76,
+        "lanelet": 36
+      },
+      "signature": "hard_brake||36"
+    },
+    {
+      "kind": "mrm",
+      "time": 35.3,
+      "detail": {
+        "state": "MRM_FAILED",
+        "episode_s": 0.55,
+        "total_s": 0.6
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "stuck",
+      "time": 46.2,
+      "detail": {
+        "still_s": 32.6
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 46.2,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 2.2602258173364147",
+    "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.20287251795050976",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> -0.021453620924954883",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.06217231822875906",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.14552519026725713",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.007456812529198151",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.016214744947374956",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.01564871068704949",
+    "pcd_drop: removed 5394 points within 10 m of s=184 m",
+    "speed_limit x1.48 on 979 lanelets (all)"
+  ]
+}

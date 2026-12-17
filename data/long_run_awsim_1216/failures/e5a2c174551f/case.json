@@ -1,0 +1,105 @@
+{
+  "id": "000650",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 40,
+      "start_s": 23.057177925394132,
+      "goal_back_off": 24.12135243594708,
+      "timeout_s": 75.0,
+      "end": "reach",
+      "end_frac": 0.7335318435928762
+    },
+    "actors": [
+      {
+        "type": "violator",
+        "anchor": 8,
+        "vehicle": "Car",
+        "params": {
+          "speed": 14.05090155247936,
+          "runup": 52.40055813615686,
+          "ttc_margin": -0.5709227468439673
+        },
+        "appear_t": null,
+        "despawn_t": null
+      },
+      {
+        "type": "ped_cross",
+        "anchor": 0,
+        "vehicle": "Bus",
+        "params": {
+          "speed": 1.8372969018945242,
+          "trigger": 36.218577292287236,
+          "reverse": true
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "red",
+          20.94
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 7.229558890483688
+    },
+    "seed": 579976335,
+    "sensors": {
+      "frame": "sensor_kit_base_link.velodyne_top_base_link",
+      "dx": -0.029694195150309285,
+      "dy": -0.06087664549522512,
+      "dz": 0.09474934573704977,
+      "droll": -0.011768924125672662,
+      "dpitch": 0.0011677293697376495,
+      "dyaw": -0.0023532982062335686,
+      "lidar_channels": 18,
+      "lidar_hres_deg": 0.2723873355057188,
+      "imu_noise": 0.021599272916077515
+    },
+    "autoware": {
+      "obstacle_stop_margin": 1.9897525234254898,
+      "limit_min_acc": -1.9642751563938936,
+      "tl_stop_margin": 2.974647995395665
+    },
+    "map": [
+      {
+        "op": "move_stop_line",
+        "k": 1,
+        "d": 0.16
+      },
+      {
+        "op": "speed_limit",
+        "scale": 1.213,
+        "scope": "all"
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 72.61900626700726,
+      "sun_azimuth_deg": 261.75639524889414,
+      "sun_intensity_scale": 0.953946005918908,
+      "fog_visibility_m": 1442.330672005486,
+      "exposure_bias": 0.21402746953406315,
+      "rain": false,
+      "rain_mmh": 30.756864334335994
+    }
+  },
+  "seed": 2146722877,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

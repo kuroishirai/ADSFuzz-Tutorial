@@ -1,0 +1,48 @@
+{
+  "id": "000673",
+  "status": "ok",
+  "wall_s": 140.48,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 4.891756927541482,
+  "metrics": {
+    "min_dist": 4.602670740086381,
+    "min_ttc": 1000.0,
+    "max_decel": 0.3478431701660156,
+    "max_jerk": 13.6138916015625,
+    "longest_still_s": 0.29999999999998295,
+    "max_speed_ratio": 0.6688151550292968,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 22.149999999998748,
+    "closest": "pedestrian1"
+  },
+  "violations": [
+    {
+      "kind": "red_light",
+      "time": 11.5,
+      "detail": {
+        "lanelet": 517,
+        "signal": 1350
+      },
+      "signature": "red_light||517"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 22.15,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> False",
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 1.009990237692346",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.9832497590394769",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.038146267068309814",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9416773980477469",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.019300737252446423",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.002856769259096271",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.06261182313034455",
+    "drop_signal: removed traffic-light regulatory element 1350"
+  ]
+}

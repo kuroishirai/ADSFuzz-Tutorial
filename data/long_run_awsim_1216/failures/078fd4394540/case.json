@@ -1,0 +1,141 @@
+{
+  "id": "000100",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 50,
+      "start_s": 22.93340191493384,
+      "goal_back_off": 7.528719889777777,
+      "timeout_s": 75.0,
+      "end": "reach",
+      "end_frac": 0.5002945109441651
+    },
+    "actors": [
+      {
+        "type": "scripted_vehicle",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "gap": -23.097969226076525,
+          "offset": 0.766925834942608,
+          "speed": 5.310929102345874
+        },
+        "appear_t": null,
+        "despawn_t": null,
+        "steps": [
+          {
+            "trig": "dist",
+            "at": 13.05,
+            "dist": 22.2,
+            "a": "follow_trajectory",
+            "v": 4.48,
+            "acc": -4.99,
+            "dir": "left",
+            "ds": 19.53,
+            "doff": 1.61
+          },
+          {
+            "trig": "dist",
+            "at": 7.38,
+            "dist": 5.39,
+            "a": "drive_straight",
+            "v": 3.7,
+            "acc": 2.9,
+            "dir": "left",
+            "ds": -3.53,
+            "doff": 2.34
+          }
+        ]
+      },
+      {
+        "type": "violator",
+        "anchor": 3,
+        "vehicle": "Bus",
+        "params": {
+          "speed": 11.398392688468505,
+          "runup": 23.01062964684685,
+          "ttc_margin": 1.6650436626600431
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "red",
+          15.97
+        ],
+        [
+          "yellow",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "red",
+          18.13
+        ],
+        [
+          "red",
+          22.59
+        ],
+        [
+          "yellow",
+          18.55
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 3.77626746411715
+    },
+    "seed": 881209643,
+    "sensors": {
+      "frame": "base_link.sensor_kit_base_link",
+      "dx": 0.03822772622094969,
+      "dy": -0.05829888360124105,
+      "dz": 0.03164060100270047,
+      "droll": 0.009469910495630892,
+      "dpitch": -0.0065083481348289455,
+      "dyaw": -0.016313127477424763,
+      "lidar_channels": 63,
+      "lidar_hres_deg": 0.17491936380076056,
+      "imu_noise": 0.01473113933661618
+    },
+    "autoware": {
+      "ndt_score_threshold": 1.9603409005687549,
+      "crosswalk_lost_timeout": 2.2269197328905843,
+      "tl_yellow_lamp_period": 4.0917327339085485
+    },
+    "map": [
+      {
+        "op": "drop_signal",
+        "k": 0
+      },
+      {
+        "op": "pcd_shift",
+        "dx": 0.088,
+        "dy": -0.129,
+        "dz": -0.144
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 25.661670794846962,
+      "sun_azimuth_deg": 135.14470910465238,
+      "sun_intensity_scale": 1.0841377158708128,
+      "fog_visibility_m": 168.85848907965553,
+      "exposure_bias": -0.09631317774764447,
+      "rain": false,
+      "rain_mmh": 42.608774526552054
+    }
+  },
+  "seed": 1855980139,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

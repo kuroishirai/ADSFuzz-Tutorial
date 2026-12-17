@@ -1,0 +1,46 @@
+{
+  "id": "000010",
+  "status": "ok",
+  "wall_s": 123.72,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 12.785020288285562,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.6449391351433164,
+    "max_decel": 0.0,
+    "max_jerk": 0.0,
+    "longest_still_s": 9.399999999999466,
+    "max_speed_ratio": 0.0,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 9.49999999999946,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "collision",
+      "time": 9.5,
+      "detail": {
+        "other": "vehicle1",
+        "other_kind": "vehicle",
+        "ego_speed": 0.0,
+        "lanelet": 223
+      },
+      "signature": "collision|vehicle|223"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 2.809132034336954",
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 0.4229741440389631",
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 5.148379530442542",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.1308505577031001",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.06745817244294522",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.24974458713431974",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.009161040108085466",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.007947146203448744",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.0010140327483390554",
+    "speed_limit x1.42 on 979 lanelets (all)",
+    "warp: 551 nodes bent by up to 0.21 m around s=98 m (radius 12 m)"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "000376",
+  "status": "ok",
+  "wall_s": 233.44,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 6.07788359935788,
+  "metrics": {
+    "min_dist": 30.723180648287027,
+    "min_ttc": 1000.0,
+    "max_decel": 5.148382186889648,
+    "max_jerk": 90.1010513305664,
+    "longest_still_s": 43.59999999999946,
+    "max_speed_ratio": 0.6545203857421875,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.7500000000000001,
+    "sim_time": 75.04999999999768,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "red_light",
+      "time": 16.45,
+      "detail": {
+        "lanelet": 452,
+        "signal": 1536
+      },
+      "signature": "red_light||452"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 43.6
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 1.8822857839228972",
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 5.545432592275075",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.05507961572898006",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.05660466768243194",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.0028745114603596633",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.0021297131341657498",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.008851767722870992",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5924921141576438",
+    "pcd_shift: point cloud moved by (+0.00, +0.12, +0.03) m",
+    "warp: 1357 nodes bent by up to 0.62 m around s=82 m (radius 23 m)"
+  ]
+}

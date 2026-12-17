@@ -1,0 +1,57 @@
+{
+  "id": "000648",
+  "status": "ok",
+  "wall_s": 146.0,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 6.542154763067869,
+  "metrics": {
+    "min_dist": 46.44422348620432,
+    "min_ttc": 1000.0,
+    "max_decel": 21.160259246826172,
+    "max_jerk": 286.1640930175781,
+    "longest_still_s": 8.549999999999521,
+    "max_speed_ratio": 0.8022040328979492,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.9500000000000003,
+    "sim_time": 36.299999999997944,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 35.4,
+      "detail": {
+        "decel": 6.85,
+        "lanelet": 227
+      },
+      "signature": "hard_brake||227"
+    },
+    {
+      "kind": "mrm",
+      "time": 35.4,
+      "detail": {
+        "state": "MRM_FAILED",
+        "episode_s": 0.55,
+        "total_s": 0.6
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 36.3,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> True",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.06979141220646798",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.055268349197375756",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.2590295706805261",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.0013593862227039392",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.00922740813831108",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.012605782867409113",
+    "warp: 1252 nodes bent by up to 0.47 m around s=184 m (radius 26 m)"
+  ]
+}

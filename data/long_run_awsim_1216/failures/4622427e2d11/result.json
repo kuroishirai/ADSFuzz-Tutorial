@@ -1,0 +1,68 @@
+{
+  "id": "000255",
+  "status": "ok",
+  "wall_s": 226.47,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 8.535656057551034,
+  "metrics": {
+    "min_dist": 55.091450860416685,
+    "min_ttc": 1000.0,
+    "max_decel": 34.6974515914917,
+    "max_jerk": 402.0968437194824,
+    "longest_still_s": 1.9999999999998863,
+    "max_speed_ratio": 0.6085835266113281,
+    "goal_reached": 0.0,
+    "mrm_total_s": 6.549999999999985,
+    "sim_time": 25.09999999999858,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 9.0,
+      "detail": {
+        "decel": 9.6,
+        "lanelet": 577
+      },
+      "signature": "hard_brake||577"
+    },
+    {
+      "kind": "mrm",
+      "time": 4.0,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.45,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 19.85,
+      "detail": {
+        "decel": 6.4,
+        "lanelet": 36
+      },
+      "signature": "hard_brake||36"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 25.1,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 4.610073840961776",
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 3.9270600647641642",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.06674811919843651",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.009641878786605967",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1904043683442127",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.0016311373461383692",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.015842426109537077",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.011538113866946316",
+    "pcd_drop: removed 3154 points within 6 m of s=71 m",
+    "move_stop_line: stop line of signal 1361 moved -1.00 m along the lane"
+  ]
+}

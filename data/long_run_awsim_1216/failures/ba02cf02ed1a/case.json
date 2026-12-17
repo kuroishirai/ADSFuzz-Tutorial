@@ -1,0 +1,90 @@
+{
+  "id": "000674",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 28,
+      "start_s": 8.17410636829137,
+      "goal_back_off": 17.292274938409268,
+      "timeout_s": 75.0,
+      "end": "timeout",
+      "end_frac": 0.9113379315004875
+    },
+    "actors": [
+      {
+        "type": "cut_in",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "frac": 0.6847665763093774,
+          "speed": 6.140781394347044,
+          "trigger": 14.503919092935023
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "red",
+          23.96
+        ],
+        [
+          "green",
+          20.9
+        ],
+        [
+          "red",
+          1000000.0
+        ]
+      ],
+      "offset_s": 7.784422850533615
+    },
+    "seed": 1753877650,
+    "sensors": {
+      "frame": "base_link.sensor_kit_base_link",
+      "dx": -0.07360270771882792,
+      "dy": 0.06817979041043451,
+      "dz": -0.02786116250937032,
+      "droll": 0.014390912143934991,
+      "dpitch": 0.01665509463115245,
+      "dyaw": 0.014454581579664554,
+      "lidar_channels": 37,
+      "lidar_hres_deg": 0.1469801380458318,
+      "imu_noise": 0.026600084001836714
+    },
+    "autoware": {
+      "crosswalk_stop_dist_object": 5.327338579994983
+    },
+    "map": [
+      {
+        "op": "move_stop_line",
+        "k": 3,
+        "d": -1.22
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 54.30895497782913,
+      "sun_azimuth_deg": 193.07677563554768,
+      "sun_intensity_scale": 0.5587403995255333,
+      "fog_visibility_m": 2499.880746049194,
+      "exposure_bias": -1.4230585524357238,
+      "rain": true,
+      "rain_mmh": 22.588949579525817
+    }
+  },
+  "seed": 1768438995,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

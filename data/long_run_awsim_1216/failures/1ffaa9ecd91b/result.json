@@ -1,0 +1,53 @@
+{
+  "id": "000024",
+  "status": "ok",
+  "wall_s": 160.03,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 7.895523864878534,
+  "metrics": {
+    "min_dist": 0.05511728818468913,
+    "min_ttc": 1000.0,
+    "max_decel": 0.0,
+    "max_jerk": 0.0,
+    "longest_still_s": 51.0999999999971,
+    "max_speed_ratio": 0.0,
+    "goal_reached": 1.0,
+    "mrm_total_s": 2.1500000000000004,
+    "sim_time": 51.1999999999971,
+    "closest": "vehicle2"
+  },
+  "violations": [
+    {
+      "kind": "mrm",
+      "time": 5.0,
+      "detail": {
+        "state": "MRM_FAILED",
+        "episode_s": 0.55,
+        "total_s": 0.9
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "near_miss",
+      "time": 51.2,
+      "detail": {
+        "other": "vehicle2",
+        "other_kind": "vehicle",
+        "min_dist": 0.055
+      },
+      "signature": "near_miss|vehicle|"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 1.028432675525949",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.0027629187711372405",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.08637406964532363",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> -0.07023834441770752",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.154855846518547",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.007379976537095462",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1228490606273343",
+    "pcd_shift: point cloud moved by (+0.12, -0.32, -0.15) m",
+    "warp: 901 nodes bent by up to 0.25 m around s=104 m (radius 11 m)"
+  ]
+}

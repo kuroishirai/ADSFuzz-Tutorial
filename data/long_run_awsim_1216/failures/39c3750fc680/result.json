@@ -1,0 +1,76 @@
+{
+  "id": "000504",
+  "status": "ok",
+  "wall_s": 191.64,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 12.5,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 1000.0,
+    "max_decel": 21.4078688621521,
+    "max_jerk": 237.76187896728516,
+    "longest_still_s": 60.149999999996595,
+    "max_speed_ratio": 0.31855761337280275,
+    "goal_reached": 0.0,
+    "mrm_total_s": 4.399999999999992,
+    "sim_time": 75.04999999999575,
+    "closest": "pedestrian2"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 8.15,
+      "detail": {
+        "decel": 17.45,
+        "lanelet": 68
+      },
+      "signature": "hard_brake||68"
+    },
+    {
+      "kind": "mrm",
+      "time": 8.1,
+      "detail": {
+        "state": "MRM_SUCCEEDED",
+        "episode_s": 0.55,
+        "total_s": 0.6
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 60.1
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    },
+    {
+      "kind": "near_miss",
+      "time": 75.05,
+      "detail": {
+        "other": "pedestrian2",
+        "other_kind": "pedestrian",
+        "min_dist": 0.0
+      },
+      "signature": "near_miss|pedestrian|"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> False",
+    "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 0.6111782995769051",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.1524925859378229",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.09543269267374227",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1081804262475265",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.007775929399217759",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.013277366935198664",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.014342115207728719",
+    "move_stop_line: stop line of signal 1359 moved +0.58 m along the lane"
+  ]
+}

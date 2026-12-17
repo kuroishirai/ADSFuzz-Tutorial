@@ -1,0 +1,66 @@
+{
+  "id": "000938",
+  "status": "ok",
+  "wall_s": 167.54,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 9.678614648538879,
+  "metrics": {
+    "min_dist": 0.1358618775941372,
+    "min_ttc": 0.811321620411751,
+    "max_decel": 6.882777214050293,
+    "max_jerk": 110.16192436218262,
+    "longest_still_s": 62.84999999999644,
+    "max_speed_ratio": 0.24255738258361814,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 75.04999999999575,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 11.7,
+      "detail": {
+        "decel": 6.88,
+        "lanelet": 3013102
+      },
+      "signature": "hard_brake||3013102"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 62.8
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    },
+    {
+      "kind": "near_miss",
+      "time": 75.05,
+      "detail": {
+        "other": "vehicle1",
+        "other_kind": "vehicle",
+        "min_dist": 0.136
+      },
+      "signature": "near_miss|vehicle|"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: limit.min_acc: -2.5 -> -4.0060563440405295",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.07816219845600475",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.05984385703923683",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.027537356600242507",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.0027225942510394063",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.007599375959674245",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.603539783969117",
+    "pcd_shift: point cloud moved by (+0.25, +0.31, -0.02) m",
+    "drop_signal: removed traffic-light regulatory element 1442"
+  ]
+}

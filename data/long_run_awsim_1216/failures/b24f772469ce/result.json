@@ -1,0 +1,46 @@
+{
+  "id": "000612",
+  "status": "ok",
+  "wall_s": 93.75,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 11.906707643949792,
+  "metrics": {
+    "min_dist": 0.04892850581799266,
+    "min_ttc": 1000.0,
+    "max_decel": 0.0,
+    "max_jerk": 0.0,
+    "longest_still_s": 0.0,
+    "max_speed_ratio": 0.0,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 0.09999999999999432,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "collision",
+      "time": 0.1,
+      "detail": {
+        "other": "vehicle1",
+        "other_kind": "vehicle",
+        "ego_speed": 0.0,
+        "lanelet": 148
+      },
+      "signature": "collision|vehicle|148"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 11.089794381488154",
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 1.5409322567692134",
+    "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 1.388420708853119",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.13652748047442137",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.012585952907353273",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.11143863145097205",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.004696669101641562",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.011577659072488866",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.00010118824096904191",
+    "pcd_shift: point cloud moved by (+0.18, -0.23, -0.08) m",
+    "move_stop_line: stop line of signal 1336 moved +1.71 m along the lane"
+  ]
+}

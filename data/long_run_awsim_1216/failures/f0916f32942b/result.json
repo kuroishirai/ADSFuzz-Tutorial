@@ -1,0 +1,62 @@
+{
+  "id": "000325",
+  "status": "ok",
+  "wall_s": 242.02,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 8.899920313340655,
+  "metrics": {
+    "min_dist": 2.06023961480386,
+    "min_ttc": 2.2608698455462974,
+    "max_decel": 13.570671081542969,
+    "max_jerk": 146.73690795898438,
+    "longest_still_s": 2.9999999999998295,
+    "max_speed_ratio": 0.6321574401855469,
+    "goal_reached": 1.0,
+    "mrm_total_s": 5.349999999999989,
+    "sim_time": 31.899999999998194,
+    "closest": "pedestrian2"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 5.0,
+      "detail": {
+        "decel": 6.0,
+        "lanelet": 319
+      },
+      "signature": "hard_brake||319"
+    },
+    {
+      "kind": "mrm",
+      "time": 3.35,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.0,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 12.25,
+      "detail": {
+        "decel": 7.73,
+        "lanelet": 120
+      },
+      "signature": "hard_brake||120"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 2.7500750727722223",
+    "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 1.820441263973681",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.07797976106230844",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.023140203342401272",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.052714902649624557",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.005390751310016881",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.00021778103648118982",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5660163578002306",
+    "drop_signal: removed traffic-light regulatory element 1350",
+    "move_stop_line: signal 1350 has no stop line"
+  ]
+}

@@ -1,0 +1,1218 @@
+[adsfuzz] run     1 ok       fit=  0.18 uniq=0 best=0.18 120.6s kinds=
+[adsfuzz] run     2 ok       fit=  0.02 uniq=0 best=0.18 160.5s kinds=
+[adsfuzz] NEW failure 6d49b7d3e4cc: ['mrm||', 'stuck||'] (run 000003)
+            選んだもの: ego: route 12, start 18.385 m | actors: Pedestrian[walk_to], Truck[speed→follow_lane], Motorcycle[speed→speed→accel] | signals: ego green | seed 93825718 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=0.083, dy=0.06, dz=-0.077 … | autoware: max_vel=3.345, normal_max_acc=1.458 | map: move_stop_line, pcd_drop | environment: sun_elevation_deg=51.194, sun_azimuth_deg=165.119, sun_intensity_scale=0.692, fog_visibility_m=2620.662 …
+            変えた値: max_vel 16.67→3.345, normal.max_acc 1.0→1.458, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.13277622230794756, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.07746491133025517 ほか 6 件
+[adsfuzz] run     3 ok       fit=  4.56 uniq=1 best=4.56 169.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run     4 ok       fit=  4.85 uniq=1 best=4.85 174.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure a122936206a6: ['hard_brake||3001042', 'mrm||', 'stuck||'] (run 000005)
+            選んだもの: ego: route 45, start 5.53 m | actors: Pedestrian[stop], Pedestrian[stop→walk_to→speed], Car cruise | signals: ego green→red→yellow | seed 1298978690 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.014, dy=-0.033, dz=-0.001 … | autoware: tl_stop_margin=2.188, crosswalk_lost_timeout=1.069, intersection_stuck_detect_dist=9.477 | map: warp, pcd_drop | environment: sun_elevation_deg=29.058, sun_azimuth_deg=220.238, sun_intensity_scale=0.648, fog_visibility_m=188.747 …
+            変えた値: traffic_light.stop_margin 0.0→2.188, common.lost_detection_timeout 1.0→1.069, stuck_vehicle.stuck_vehicle_detect_dist 5.0→9.477, sensor_kit_base_link.gnss_link.x -0.1→-0.086 ほか 7 件
+[adsfuzz] run     5 ok       fit=  7.23 uniq=2 best=7.23 185.2s kinds=mrm,hard_brake,stuck,goal_not_reached
+[adsfuzz] run     6 ok       fit=  4.54 uniq=2 best=7.23 181.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run     7 ok       fit=  0.10 uniq=2 best=7.23 141.9s kinds=
+[adsfuzz] NEW failure cfbdaf4ef04f: ['mrm||', 'near_miss|vehicle|', 'stuck||'] (run 000007)
+            選んだもの: ego: route 41, start 18.896 m | actors: Pedestrian ped_cross, Car lead_brake, Pedestrian ped_cross | signals: ego green→yellow→red | seed 1321829887 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.025, dy=-0.071, dz=-0.075 … | autoware: tl_stop_margin=1.804 | map: speed_limit, warp | environment: sun_elevation_deg=18.313, sun_azimuth_deg=127.643, sun_intensity_scale=0.523, fog_visibility_m=1916.698 …
+            変えた値: traffic_light.stop_margin 0.0→1.804, sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.025, sensor_kit_base_link.velodyne_top_base_link.y 0.0→-0.071, sensor_kit_base_link.velodyne_top_base_link.z 0.0→-0.075 ほか 5 件
+[adsfuzz] run     8 ok       fit= 10.75 uniq=3 best=10.75 179.4s kinds=mrm,stuck,goal_not_reached,near_miss
+[adsfuzz] NEW failure 043dfa8dfd04: ['collision|vehicle|223'] (run 000010)
+            選んだもの: ego: route 49, start 19.055 m | actors: Motorcycle[speed→drive_straight], Pedestrian ped_cross, Motorcycle cruise | signals: ego green→red | seed 900187885 | sensors: frame=sensor_kit_base_link.gnss_link, dx=-0.031, dy=0.067, dz=-0.05 … | autoware: crosswalk_lost_timeout=2.809, normal_max_acc=0.423, intersection_stuck_detect_dist=5.148 | map: speed_limit, warp | environment: sun_elevation_deg=62.717, sun_azimuth_deg=149.045, sun_intensity_scale=1.127, fog_visibility_m=1349.887 …
+            変えた値: common.lost_detection_timeout 1.0→2.809, normal.max_acc 1.0→0.423, stuck_vehicle.stuck_vehicle_detect_dist 5.0→5.148, sensor_kit_base_link.gnss_link.x -0.1→-0.131 ほか 7 件
+[adsfuzz] run     9 ok       fit= 12.79 uniq=4 best=12.79 123.7s kinds=collision
+[adsfuzz] run    10 ok       fit=  4.55 uniq=4 best=12.79 180.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    11 ok       fit=  4.65 uniq=4 best=12.79 179.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    12 ok       fit=  4.55 uniq=4 best=12.79 185.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    13 ok       fit=  4.84 uniq=4 best=12.79 178.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    14 ok       fit=  4.59 uniq=4 best=12.79 188.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    15 ok       fit=  4.60 uniq=4 best=12.79 168.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 0cf4cc640567: ['stuck||'] (run 000016)
+            選んだもの: ego: route 41, start 4.994 m | actors: Pedestrian[speed→follow_trajectory→walk_to] | signals: ego green | seed 1663288703 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.031, dy=0.017, dz=-0.083 … | autoware: ekf_pose_gate_dist=99.869, lane_change_detect_lat_diff=0.197 | map: pcd_shift, move_stop_line | environment: sun_elevation_deg=65.147, sun_azimuth_deg=219.921, sun_intensity_scale=1.031, fog_visibility_m=1590.675 …
+            変えた値: pose_gate_dist 49.5→99.869, lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound 0.29→0.197, sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.031, sensor_kit_base_link.velodyne_top_base_link.y 0.0→0.017 ほか 6 件
+[adsfuzz] run    16 ok       fit=  1.75 uniq=5 best=12.79 198.3s kinds=stuck,goal_not_reached
+[adsfuzz] run    17 ok       fit=  4.63 uniq=5 best=12.79 178.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    18 ok       fit=  4.75 uniq=5 best=12.79 184.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    19 ok       fit=  4.55 uniq=5 best=12.79 181.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    20 ok       fit=  4.52 uniq=5 best=12.79 181.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    21 ok       fit=  4.86 uniq=5 best=12.79 186.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    22 ok       fit=  0.89 uniq=5 best=12.79 149.5s kinds=
+[adsfuzz] run    23 rejected fit= -1.00 uniq=5 best=12.79 386.3s kinds=
+[adsfuzz] NEW failure 1ffaa9ecd91b: ['mrm||', 'near_miss|vehicle|'] (run 000024)
+            選んだもの: ego: route 47, start 21.196 m | actors: Pedestrian ped_cross, Bus[set_pose], Truck cut_in | signals: ego green→green→yellow | seed 1546090013 | sensors: frame=sensor_kit_base_link.tamagawa/imu_link, dx=-0.003, dy=0.086, dz=-0.07 … | autoware: tl_stop_margin=1.028 | map: pcd_shift, warp | environment: sun_elevation_deg=63.355, sun_azimuth_deg=122.027, sun_intensity_scale=0.984, fog_visibility_m=2497.929 …
+            変えた値: traffic_light.stop_margin 0.0→1.028, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.0027629187711372405, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.08637406964532363, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> -0.07023834441770752 ほか 5 件
+[adsfuzz] run    24 ok       fit=  7.90 uniq=6 best=12.79 160.0s kinds=mrm,near_miss
+[adsfuzz] NEW failure f646d9949dee: ['hard_brake||3001052', 'mrm||', 'near_miss|pedestrian|'] (run 000025)
+            選んだもの: ego: route 19, start 16.938 m | actors: Pedestrian[follow_trajectory→stop→stop] | signals: ego green→red→yellow→yellow | seed 2103283761 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.024, dy=0.007, dz=-0.084 … | autoware: max_vel=13.439 | map: pcd_shift | environment: sun_elevation_deg=72.043, sun_azimuth_deg=184.554, sun_intensity_scale=0.438, fog_visibility_m=812.259 …
+            変えた値: max_vel 16.67→13.439, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.026029878175131735, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.0249404300243337, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.184343287937572 ほか 4 件
+[adsfuzz] run    25 ok       fit= 12.50 uniq=7 best=12.79 122.2s kinds=hard_brake,mrm,goal_not_reached,near_miss
+[adsfuzz] run    26 ok       fit=  0.91 uniq=7 best=12.79 146.3s kinds=
+[adsfuzz] NEW failure 87d1bd1cf081: ['mrm||'] (run 000027)
+            選んだもの: ego: route 10, start 17.526 m | actors: Pedestrian ped_cross, Car cut_in | signals: ego green | seed 1156607054 | sensors: frame=base_link.sensor_kit_base_link, dx=0.074, dy=0.032, dz=-0.037 … | autoware: tl_stop_margin=2.358, obstacle_stop_margin=4.767, normal_max_acc=1.29 | map: move_stop_line, pcd_drop | environment: sun_elevation_deg=39.469, sun_azimuth_deg=83.164, sun_intensity_scale=1.027, fog_visibility_m=1181.917 …
+            変えた値: traffic_light.stop_margin 0.0→2.358, stop_planning.stop_margin 5.0→4.767, normal.max_acc 1.0→1.29, base_link.sensor_kit_base_link.x 0.9→0.974 ほか 7 件
+[adsfuzz] run    27 ok       fit=  6.14 uniq=8 best=12.79 140.4s kinds=mrm,goal_not_reached
+[adsfuzz] run    28 ok       fit=  0.15 uniq=8 best=12.79 137.9s kinds=
+[adsfuzz] NEW failure 45bfea31aabb: ['hard_brake||124509', 'mrm||', 'red_light||355'] (run 000029)
+            選んだもの: ego: route 5, start 19.755 m | actors: Pedestrian[walk_to→walk_to] | signals: ego yellow→red→green→yellow | seed 2043785779 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.048, dy=-0.04, dz=0.081 … | autoware: tl_yellow_lamp_period=4.423 | map: drop_signal | environment: sun_elevation_deg=48.725, sun_azimuth_deg=326.597, sun_intensity_scale=0.895, fog_visibility_m=1847.723 …
+            変えた値: traffic_light.yellow_lamp_period 2.75→4.423, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.0017948410413018284, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.022169758891749373, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.018728527947467655 ほか 4 件
+[adsfuzz] run    29 ok       fit= 10.54 uniq=9 best=12.79 139.0s kinds=red_light,mrm,hard_brake
+[adsfuzz] run    30 ok       fit=  6.77 uniq=9 best=12.79 195.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    31 ok       fit=  1.52 uniq=9 best=12.79 178.3s kinds=stuck,goal_not_reached
+[adsfuzz] run    32 ok       fit=  4.66 uniq=9 best=12.79 175.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    33 ok       fit=  4.84 uniq=9 best=12.79 185.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 967ed26d9161: ['hard_brake||245', 'mrm||'] (run 000034)
+            選んだもの: ego: route 40, start 19.079 m | actors: Pedestrian[despawn→stop] | signals: ego green | seed 410063137 | sensors: frame=sensor_kit_base_link.tamagawa/imu_link, dx=-0.038, dy=0.063, dz=0.074 … | autoware: obstacle_stop_margin=3.659 | map: pcd_shift | environment: sun_elevation_deg=73.213, sun_azimuth_deg=92.837, sun_intensity_scale=1.01, fog_visibility_m=478.543 …
+            変えた値: stop_planning.stop_margin 5.0→3.659, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.03758215741592883, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.06315421847715039, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.07406211255698733 ほか 4 件
+[adsfuzz] run    34 ok       fit=  6.04 uniq=10 best=12.79 177.8s kinds=hard_brake,mrm
+[adsfuzz] run    35 ok       fit=  0.48 uniq=10 best=12.79 136.2s kinds=
+[adsfuzz] run    36 ok       fit=  4.56 uniq=10 best=12.79 187.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    37 ok       fit=  4.79 uniq=10 best=12.79 182.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    38 ok       fit=  3.02 uniq=10 best=12.79 132.5s kinds=mrm
+[adsfuzz] run    39 ok       fit=  1.54 uniq=10 best=12.79 180.5s kinds=stuck,goal_not_reached
+[adsfuzz] run    40 rejected fit= -1.00 uniq=10 best=12.79 384.1s kinds=
+[adsfuzz] run    41 ok       fit=  0.05 uniq=10 best=12.79 136.8s kinds=
+[adsfuzz] run    42 ok       fit=  4.59 uniq=10 best=12.79 195.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    43 ok       fit=  6.63 uniq=10 best=12.79 178.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 4bfdaca2ccd8: ['hard_brake||369', 'mrm||', 'stuck||'] (run 000044)
+            選んだもの: ego: route 29, start 17.424 m | actors: Pedestrian ped_cross, Car violator | signals: ego green | seed 1488835728 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.077, dy=0.058, dz=-0.016 … | autoware: aeb_a_ego_min=-2.927, max_vel=9.646, crosswalk_stop_dist_object=4.788 | map: drop_signal | environment: sun_elevation_deg=26.221, sun_azimuth_deg=160.104, sun_intensity_scale=1.165, fog_visibility_m=2176.032 …
+            変えた値: a_ego_min -3.0→-2.927, max_vel 16.67→9.646, stop_position.stop_distance_from_object_preferred 3.0→4.788, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> -0.026593712312902515 ほか 6 件
+[adsfuzz] run    44 ok       fit=  9.26 uniq=11 best=12.79 171.8s kinds=hard_brake,mrm,stuck,goal_not_reached
+[adsfuzz] run    45 ok       fit=  4.55 uniq=11 best=12.79 185.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    46 ok       fit=  4.71 uniq=11 best=12.79 178.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    47 error    fit= -1.00 uniq=11 best=12.79 141.5s kinds=
+[adsfuzz] run    48 ok       fit=  4.67 uniq=11 best=12.79 179.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    49 ok       fit=  5.02 uniq=11 best=12.79 192.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 31c611bedb2c: ['collision|vehicle|66'] (run 000051)
+            選んだもの: ego: route 42, start 17.423 m | actors: Car[follow_trajectory] | signals: ego red | seed 1647829790 | sensors: frame=sensor_kit_base_link.gnss_link, dx=-0.065, dy=-0.056, dz=0.01 … | autoware: min_curve_velocity=4.654, aeb_use_pointcloud=False, crosswalk_stop_dist_object=3.979 | map: warp | environment: sun_elevation_deg=22.138, sun_azimuth_deg=262.058, sun_intensity_scale=0.811, fog_visibility_m=676.463 …
+            変えた値: min_curve_velocity 2.0→4.654, stop_position.stop_distance_from_object_preferred 3.0→3.979, use_pointcloud_data True→False, sensor_kit_base_link.gnss_link.x -0.1→-0.165 ほか 6 件
+[adsfuzz] run    50 ok       fit= 13.46 uniq=12 best=13.46 120.9s kinds=collision
+[adsfuzz] run    51 ok       fit=  4.54 uniq=12 best=13.46 171.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    52 ok       fit=  4.73 uniq=12 best=13.46 174.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    53 ok       fit=  3.03 uniq=12 best=13.46 152.8s kinds=mrm
+[adsfuzz] run    54 ok       fit=  3.20 uniq=12 best=13.46 160.4s kinds=mrm
+[adsfuzz] run    55 ok       fit=  5.62 uniq=12 best=13.46 178.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    56 ok       fit=  3.08 uniq=12 best=13.46 161.4s kinds=mrm
+[adsfuzz] run    57 ok       fit=  4.78 uniq=12 best=13.46 181.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    58 ok       fit=  3.03 uniq=12 best=13.46 123.8s kinds=mrm
+[adsfuzz] run    59 ok       fit=  3.17 uniq=12 best=13.46 156.8s kinds=mrm
+[adsfuzz] NEW failure 5e7a5f5390d1: ['hard_brake||323', 'mrm||'] (run 000060)
+            選んだもの: ego: route 20, start 15.655 m | actors: Pedestrian[speed→speed→set_pose] | signals: ego green | seed 1035543420 | sensors: frame=sensor_kit_base_link.camera0/camera_link, dx=0.062, dy=0.089, dz=0.039 … | autoware: aeb_use_pointcloud=True, tl_yellow_lamp_period=1.603, intersection_stuck_detect_dist=2.884 | map: drop_signal | environment: sun_elevation_deg=9.868, sun_azimuth_deg=207.697, sun_intensity_scale=1.019, fog_visibility_m=226.97 …
+            変えた値: traffic_light.yellow_lamp_period 2.75→1.603, stuck_vehicle.stuck_vehicle_detect_dist 5.0→2.884, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.16888642443618956, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.6527787590581857 ほか 5 件
+[adsfuzz] run    60 ok       fit=  6.60 uniq=13 best=13.46 121.3s kinds=hard_brake,mrm,goal_not_reached
+[adsfuzz] run    61 ok       fit=  0.03 uniq=13 best=13.46 154.7s kinds=
+[adsfuzz] run    62 ok       fit=  1.05 uniq=13 best=13.46 123.8s kinds=goal_not_reached
+[adsfuzz] run    63 ok       fit=  4.74 uniq=13 best=13.46 189.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    64 ok       fit=  3.31 uniq=13 best=13.46 155.8s kinds=mrm
+[adsfuzz] run    65 ok       fit=  4.65 uniq=13 best=13.46 178.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    66 ok       fit=  3.03 uniq=13 best=13.46 148.2s kinds=mrm
+[adsfuzz] run    67 ok       fit=  0.17 uniq=13 best=13.46 133.2s kinds=
+[adsfuzz] run    68 ok       fit=  4.53 uniq=13 best=13.46 193.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    69 error    fit= -1.00 uniq=13 best=13.46 120.6s kinds=
+[adsfuzz] run    70 ok       fit=  4.79 uniq=13 best=13.46 204.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    71 ok       fit=  4.78 uniq=13 best=13.46 176.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    72 ok       fit=  4.57 uniq=13 best=13.46 200.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    73 ok       fit=  4.75 uniq=13 best=13.46 198.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    74 ok       fit=  4.60 uniq=13 best=13.46 179.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    75 ok       fit=  3.65 uniq=13 best=13.46 143.6s kinds=mrm
+[adsfuzz] run    76 ok       fit=  3.06 uniq=13 best=13.46 146.0s kinds=mrm
+[adsfuzz] run    77 ok       fit=  4.66 uniq=13 best=13.46 177.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure fc1d74e4bea3: ['hard_brake||453', 'mrm||'] (run 000077)
+            選んだもの: ego: route 40, start 3.388 m | actors: Pedestrian ped_cross, Pedestrian ped_cross | signals: ego green→green | seed 904497000 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.049, dy=-0.09, dz=-0.079 … | autoware: ekf_pose_gate_dist=32.357 | map: warp | environment: sun_elevation_deg=24.436, sun_azimuth_deg=196.04, sun_intensity_scale=0.301, fog_visibility_m=1952.179 …
+            変えた値: pose_gate_dist 49.5→32.357, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.000554489764937216, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.07284467061503702, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.17860565063986844 ほか 4 件
+[adsfuzz] run    78 ok       fit=  6.82 uniq=14 best=13.46 192.3s kinds=hard_brake,mrm
+[adsfuzz] run    79 ok       fit=  3.07 uniq=14 best=13.46 146.6s kinds=mrm
+[adsfuzz] NEW failure b9a73a9d2ec5: ['near_miss|vehicle|'] (run 000080)
+            選んだもの: ego: route 4, start 23.543 m | actors: Car[follow_trajectory], Motorcycle static_obstacle, Motorcycle violator | signals: ego green→green | seed 1313554849 | sensors: frame=sensor_kit_base_link.gnss_link, dx=-0.079, dy=-0.059, dz=-0.027 … | autoware: normal_max_acc=0.792, aeb_a_ego_min=-4.653, obstacle_stop_margin=6.637 | map: pcd_shift | environment: sun_elevation_deg=74.428, sun_azimuth_deg=0.286, sun_intensity_scale=0.951, fog_visibility_m=1784.854 …
+            変えた値: normal.max_acc 1.0→0.792, stop_planning.stop_margin 5.0→6.637, a_ego_min -3.0→-4.653, sensor_kit_base_link.gnss_link.x -0.1→-0.179 ほか 6 件
+[adsfuzz] run    80 ok       fit=  6.00 uniq=15 best=13.46 150.2s kinds=near_miss
+[adsfuzz] run    81 ok       fit=  3.15 uniq=15 best=13.46 182.8s kinds=mrm
+[adsfuzz] run    82 ok       fit=  4.54 uniq=15 best=13.46 190.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    83 ok       fit=  3.04 uniq=15 best=13.46 141.1s kinds=mrm
+[adsfuzz] run    84 ok       fit=  3.14 uniq=15 best=13.46 147.4s kinds=mrm
+[adsfuzz] NEW failure 64a489e298ed: ['mrm||', 'red_light||503'] (run 000086)
+            選んだもの: ego: route 11, start 5.852 m | actors: Pedestrian ped_cross | signals: ego red→green→red→yellow | seed 512634194 | sensors: frame=sensor_kit_base_link.gnss_link, dx=-0.071, dy=-0.069, dz=0.02 … | autoware: loc_error_warn_ellipse=2.731, aeb_use_pointcloud=True | map: drop_signal, speed_limit | environment: sun_elevation_deg=1.596, sun_azimuth_deg=131.01, sun_intensity_scale=0.868, fog_visibility_m=1974.347 …
+            変えた値: warn_ellipse_size 1.2→2.731, sensor_kit_base_link.gnss_link.x -0.1→-0.171, sensor_kit_base_link.gnss_link.y 0.0→-0.069, sensor_kit_base_link.gnss_link.z -0.2→-0.18 ほか 5 件
+[adsfuzz] run    85 ok       fit=  7.57 uniq=16 best=13.46 152.4s kinds=mrm,red_light
+[adsfuzz] run    86 ok       fit=  4.86 uniq=16 best=13.46 196.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    87 ok       fit=  3.03 uniq=16 best=13.46 137.8s kinds=mrm
+[adsfuzz] run    88 ok       fit=  4.52 uniq=16 best=13.46 183.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    89 ok       fit=  5.66 uniq=16 best=13.46 195.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    90 ok       fit=  4.97 uniq=16 best=13.46 198.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    91 ok       fit=  3.26 uniq=16 best=13.46 172.3s kinds=mrm
+[adsfuzz] run    92 ok       fit=  2.31 uniq=16 best=13.46 174.5s kinds=
+[adsfuzz] run    93 ok       fit=  4.66 uniq=16 best=13.46 188.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run    94 ok       fit=  3.03 uniq=16 best=13.46 146.5s kinds=mrm
+[adsfuzz] run    95 ok       fit=  3.27 uniq=16 best=13.46 163.6s kinds=mrm
+[adsfuzz] run    96 ok       fit=  3.04 uniq=16 best=13.46 150.4s kinds=mrm
+[adsfuzz] run    97 ok       fit=  3.69 uniq=16 best=13.46 129.5s kinds=mrm
+[adsfuzz] run    98 ok       fit=  3.11 uniq=16 best=13.46 175.9s kinds=mrm
+[adsfuzz] NEW failure 078fd4394540: ['collision|vehicle|319'] (run 000100)
+            選んだもの: ego: route 50, start 22.933 m | actors: Car[follow_trajectory→drive_straight], Bus violator | signals: ego red→yellow | seed 881209643 | sensors: frame=base_link.sensor_kit_base_link, dx=0.038, dy=-0.058, dz=0.032 … | autoware: ndt_score_threshold=1.96, crosswalk_lost_timeout=2.227, tl_yellow_lamp_period=4.092 | map: drop_signal, pcd_shift | environment: sun_elevation_deg=25.662, sun_azimuth_deg=135.145, sun_intensity_scale=1.084, fog_visibility_m=168.858 …
+            変えた値: converged_param_nearest_voxel_transformation_likelihood 2.3→1.96, common.lost_detection_timeout 1.0→2.227, traffic_light.yellow_lamp_period 2.75→4.092, base_link.sensor_kit_base_link.x 0.9→0.938 ほか 7 件
+[adsfuzz] run    99 ok       fit= 12.92 uniq=17 best=13.46 132.7s kinds=collision
+[adsfuzz] run   100 ok       fit=  5.27 uniq=17 best=13.46 184.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   101 ok       fit=  3.06 uniq=17 best=13.46 164.8s kinds=mrm
+[adsfuzz] run   102 ok       fit=  3.02 uniq=17 best=13.46 163.0s kinds=mrm
+[adsfuzz] run   103 ok       fit=  5.39 uniq=17 best=13.46 196.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   104 ok       fit=  4.54 uniq=17 best=13.46 197.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   105 ok       fit=  3.22 uniq=17 best=13.46 160.7s kinds=mrm
+[adsfuzz] run   106 ok       fit=  5.02 uniq=17 best=13.46 189.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   107 ok       fit=  3.37 uniq=17 best=13.46 152.9s kinds=mrm
+[adsfuzz] run   108 ok       fit=  4.52 uniq=17 best=13.46 201.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   109 ok       fit=  3.79 uniq=17 best=13.46 163.2s kinds=mrm
+[adsfuzz] run   110 ok       fit=  2.34 uniq=17 best=13.46 181.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   111 ok       fit=  3.01 uniq=17 best=13.46 140.4s kinds=mrm
+[adsfuzz] run   112 ok       fit=  4.90 uniq=17 best=13.46 187.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   113 ok       fit=  4.55 uniq=17 best=13.46 172.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   114 ok       fit=  0.40 uniq=17 best=13.46 159.5s kinds=
+[adsfuzz] run   115 ok       fit=  4.60 uniq=17 best=13.46 188.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   116 ok       fit=  3.01 uniq=17 best=13.46 139.9s kinds=mrm
+[adsfuzz] run   117 ok       fit=  0.37 uniq=17 best=13.46 150.3s kinds=
+[adsfuzz] run   118 ok       fit=  4.87 uniq=17 best=13.46 209.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   119 ok       fit=  4.95 uniq=17 best=13.46 181.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   120 ok       fit=  3.04 uniq=17 best=13.46 152.0s kinds=mrm
+[adsfuzz] run   121 ok       fit=  1.05 uniq=17 best=13.46 123.2s kinds=goal_not_reached
+[adsfuzz] run   122 ok       fit=  1.68 uniq=17 best=13.46 203.0s kinds=stuck,goal_not_reached
+[adsfuzz] run   123 rejected fit= -1.00 uniq=17 best=13.46 397.0s kinds=
+[adsfuzz] run   124 ok       fit=  0.10 uniq=17 best=13.46 126.2s kinds=
+[adsfuzz] run   125 ok       fit=  4.57 uniq=17 best=13.46 188.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   126 ok       fit=  3.51 uniq=17 best=13.46 194.9s kinds=stuck,goal_not_reached
+[adsfuzz] run   127 ok       fit=  3.25 uniq=17 best=13.46 163.3s kinds=mrm
+[adsfuzz] run   128 ok       fit=  0.06 uniq=17 best=13.46 166.9s kinds=
+[adsfuzz] run   129 ok       fit=  4.65 uniq=17 best=13.46 200.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   130 ok       fit=  0.98 uniq=17 best=13.46 193.2s kinds=goal_not_reached
+[adsfuzz] run   131 ok       fit=  0.05 uniq=17 best=13.46 135.5s kinds=
+[adsfuzz] NEW failure 37b4de45e702: ['hard_brake||3001082', 'mrm||', 'red_light||358'] (run 000132)
+            選んだもの: ego: route 19, start 21.662 m | actors: Pedestrian ped_cross | signals: ego green→green→green→red | seed 1537013919 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=0.063, dy=-0.046, dz=-0.026 … | autoware: crosswalk_stop_dist_object=1.654 | map: pcd_shift, pcd_shift | environment: sun_elevation_deg=12.024, sun_azimuth_deg=273.251, sun_intensity_scale=1.075, fog_visibility_m=2157.855 …
+            変えた値: stop_position.stop_distance_from_object_preferred 3.0→1.654, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.11254139345874305, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.02817619621458594, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.12641002917267946 ほか 5 件
+[adsfuzz] run   132 ok       fit= 10.25 uniq=18 best=13.46 171.9s kinds=red_light,hard_brake,mrm
+[adsfuzz] run   133 ok       fit=  0.04 uniq=18 best=13.46 156.4s kinds=
+[adsfuzz] run   134 ok       fit=  5.22 uniq=18 best=13.46 178.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   135 ok       fit=  2.10 uniq=18 best=13.46 185.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   136 ok       fit=  5.70 uniq=18 best=13.46 140.8s kinds=near_miss
+[adsfuzz] run   137 ok       fit=  0.67 uniq=18 best=13.46 135.7s kinds=
+[adsfuzz] run   138 ok       fit=  4.59 uniq=18 best=13.46 223.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   139 rejected fit= -1.00 uniq=18 best=13.46 396.2s kinds=
+[adsfuzz] run   140 ok       fit=  0.03 uniq=18 best=13.46 155.6s kinds=
+[adsfuzz] run   141 ok       fit=  3.48 uniq=18 best=13.46 183.8s kinds=mrm
+[adsfuzz] run   142 ok       fit=  4.55 uniq=18 best=13.46 205.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   143 ok       fit=  4.56 uniq=18 best=13.46 221.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   144 ok       fit=  0.09 uniq=18 best=13.46 182.4s kinds=
+[adsfuzz] run   145 ok       fit=  4.67 uniq=18 best=13.46 196.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   146 ok       fit=  5.00 uniq=18 best=13.46 204.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   147 ok       fit=  4.59 uniq=18 best=13.46 216.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   148 ok       fit=  4.94 uniq=18 best=13.46 230.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   149 ok       fit=  4.40 uniq=18 best=13.46 198.3s kinds=mrm
+[adsfuzz] run   150 ok       fit=  3.06 uniq=18 best=13.46 162.0s kinds=mrm
+[adsfuzz] run   151 ok       fit=  4.67 uniq=18 best=13.46 207.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   152 ok       fit=  4.58 uniq=18 best=13.46 215.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   153 ok       fit=  3.17 uniq=18 best=13.46 179.0s kinds=mrm
+[adsfuzz] run   154 ok       fit=  5.37 uniq=18 best=13.46 231.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   155 ok       fit=  0.32 uniq=18 best=13.46 172.8s kinds=
+[adsfuzz] run   156 ok       fit=  0.20 uniq=18 best=13.46 199.3s kinds=
+[adsfuzz] run   157 ok       fit=  0.06 uniq=18 best=13.46 204.8s kinds=
+[adsfuzz] run   158 ok       fit=  0.66 uniq=18 best=13.46 177.4s kinds=
+[adsfuzz] run   159 ok       fit=  4.87 uniq=18 best=13.46 254.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   160 ok       fit=  3.25 uniq=18 best=13.46 196.3s kinds=mrm
+[adsfuzz] run   161 ok       fit=  3.65 uniq=18 best=13.46 193.9s kinds=mrm
+[adsfuzz] run   162 ok       fit=  4.80 uniq=18 best=13.46 240.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   163 ok       fit=  9.00 uniq=18 best=13.46 192.5s kinds=mrm,near_miss
+[adsfuzz] run   164 ok       fit=  4.52 uniq=18 best=13.46 267.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   165 ok       fit=  3.05 uniq=18 best=13.46 197.1s kinds=mrm
+[adsfuzz] run   166 ok       fit=  4.74 uniq=18 best=13.46 270.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   167 ok       fit=  3.30 uniq=18 best=13.46 186.9s kinds=mrm
+[adsfuzz] run   168 ok       fit=  3.05 uniq=18 best=13.46 176.4s kinds=mrm
+[adsfuzz] run   169 ok       fit=  0.15 uniq=18 best=13.46 162.6s kinds=
+[adsfuzz] run   170 ok       fit=  3.67 uniq=18 best=13.46 173.5s kinds=mrm
+[adsfuzz] run   171 ok       fit=  3.02 uniq=18 best=13.46 188.4s kinds=mrm
+[adsfuzz] run   172 rejected fit= -1.00 uniq=18 best=13.46 425.3s kinds=
+[adsfuzz] run   173 ok       fit=  3.10 uniq=18 best=13.46 200.0s kinds=mrm
+[adsfuzz] NEW failure 347e2203dca2: ['mrm||', 'red_light||577'] (run 000174)
+            選んだもの: ego: route 47, start 21.54 m | actors: Car violator, Pedestrian[set_pose] | signals: ego red | seed 1098259646 | sensors: frame=sensor_kit_base_link.camera0/camera_link, dx=0.04, dy=-0.078, dz=-0.001 … | autoware: tl_stop_margin=1.868 | map: drop_signal | environment: sun_elevation_deg=47.678, sun_azimuth_deg=289.793, sun_intensity_scale=0.883, fog_visibility_m=2721.446 …
+            変えた値: traffic_light.stop_margin 0.0→1.868, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.14747101958527098, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.4859093203198519, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.2775605609125411 ほか 4 件
+[adsfuzz] run   174 ok       fit= 10.04 uniq=19 best=13.46 175.0s kinds=red_light,mrm,goal_not_reached
+[adsfuzz] run   175 error    fit= -1.00 uniq=19 best=13.46 187.8s kinds=
+[adsfuzz] NEW failure 457c1bbd7cf7: ['hard_brake||159', 'mrm||'] (run 000176)
+            選んだもの: ego: route 48, start 9.44 m | actors: Car cut_in | signals: ego green→yellow→red | seed 2066190438 | sensors: frame=base_link.sensor_kit_base_link, dx=0.034, dy=0.025, dz=0.043 … | autoware: min_curve_velocity=4.541 | map: pcd_drop, warp | environment: sun_elevation_deg=-3.163, sun_azimuth_deg=30.36, sun_intensity_scale=0.683, fog_visibility_m=101.491 …
+            変えた値: min_curve_velocity 2.0→4.541, base_link.sensor_kit_base_link.x 0.9→0.934, base_link.sensor_kit_base_link.y 0.0→0.025, base_link.sensor_kit_base_link.z 2.0→2.043 ほか 5 件
+[adsfuzz] run   176 ok       fit=  7.08 uniq=20 best=13.46 241.7s kinds=mrm,hard_brake,goal_not_reached
+[adsfuzz] run   177 ok       fit=  3.08 uniq=20 best=13.46 196.7s kinds=mrm
+[adsfuzz] run   178 ok       fit=  9.08 uniq=20 best=13.46 183.2s kinds=mrm,near_miss
+[adsfuzz] run   179 ok       fit=  3.35 uniq=20 best=13.46 270.5s kinds=mrm
+[adsfuzz] run   180 error    fit= -1.00 uniq=20 best=13.46 148.9s kinds=
+[adsfuzz] run   181 ok       fit=  3.05 uniq=20 best=13.46 246.4s kinds=mrm
+[adsfuzz] run   182 ok       fit=  3.03 uniq=20 best=13.46 222.6s kinds=mrm
+[adsfuzz] run   183 ok       fit=  5.10 uniq=20 best=13.46 254.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   184 ok       fit=  4.55 uniq=20 best=13.46 297.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 720032a27ca1: ['hard_brake||174', 'mrm||', 'stuck||'] (run 000185)
+            選んだもの: ego: route 9, start 5.531 m | actors: Car[drive_straight→follow_trajectory→follow_trajectory] | signals: ego red | seed 892636491 | sensors: frame=sensor_kit_base_link.gnss_link, dx=-0.066, dy=0.025, dz=0.008 … | autoware: lane_change_detect_lat_diff=0.92, aeb_t_response=1.785, ekf_pose_gate_dist=70.31 | map: speed_limit, warp | environment: sun_elevation_deg=48.654, sun_azimuth_deg=314.079, sun_intensity_scale=0.918, fog_visibility_m=148.935 …
+            変えた値: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound 0.29→0.92, t_response 1.0→1.785, pose_gate_dist 49.5→70.31, sensor_kit_base_link.gnss_link.x -0.1→-0.166 ほか 7 件
+[adsfuzz] run   185 ok       fit=  9.40 uniq=21 best=13.46 258.5s kinds=mrm,hard_brake,stuck,goal_not_reached
+[adsfuzz] run   186 ok       fit=  3.02 uniq=21 best=13.46 291.4s kinds=mrm
+[adsfuzz] run   187 ok       fit=  0.07 uniq=21 best=13.46 182.3s kinds=
+[adsfuzz] run   188 ok       fit=  0.06 uniq=21 best=13.46 199.5s kinds=
+[adsfuzz] run   189 ok       fit=  4.55 uniq=21 best=13.46 266.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   190 ok       fit=  3.18 uniq=21 best=13.46 236.9s kinds=mrm
+[adsfuzz] run   191 ok       fit=  3.31 uniq=21 best=13.46 187.4s kinds=mrm
+[adsfuzz] NEW failure 321514da8160: ['hard_brake||398', 'mrm||'] (run 000192)
+            選んだもの: ego: route 8, start 6.296 m | actors: Pedestrian ped_cross | signals: ego green | seed 1668229477 | sensors: frame=base_link.sensor_kit_base_link, dx=-0.099, dy=-0.057, dz=-0.003 … | autoware: intersection_stuck_detect_dist=3.702 | map: warp, pcd_drop | environment: sun_elevation_deg=33.546, sun_azimuth_deg=150.415, sun_intensity_scale=0.754, fog_visibility_m=908.963 …
+            変えた値: stuck_vehicle.stuck_vehicle_detect_dist 5.0→3.702, base_link.sensor_kit_base_link.x 0.9→0.801, base_link.sensor_kit_base_link.y 0.0→-0.057, base_link.sensor_kit_base_link.z 2.0→1.997 ほか 5 件
+[adsfuzz] run   192 ok       fit=  6.41 uniq=22 best=13.46 203.8s kinds=mrm,hard_brake,goal_not_reached
+[adsfuzz] run   193 ok       fit=  3.04 uniq=22 best=13.46 303.9s kinds=mrm
+[adsfuzz] run   194 ok       fit=  4.60 uniq=22 best=13.46 255.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   195 ok       fit=  3.10 uniq=22 best=13.46 195.6s kinds=mrm
+[adsfuzz] run   196 ok       fit=  1.66 uniq=22 best=13.46 251.5s kinds=stuck,goal_not_reached
+[adsfuzz] run   197 ok       fit=  8.69 uniq=22 best=13.46 148.3s kinds=mrm,near_miss
+[adsfuzz] run   198 ok       fit=  4.59 uniq=22 best=13.46 260.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   199 ok       fit=  4.52 uniq=22 best=13.46 261.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   200 ok       fit=  4.58 uniq=22 best=13.46 232.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   201 ok       fit=  4.54 uniq=22 best=13.46 275.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   202 ok       fit=  0.01 uniq=22 best=13.46 198.6s kinds=
+[adsfuzz] run   203 ok       fit=  0.03 uniq=22 best=13.46 153.5s kinds=
+[adsfuzz] NEW failure 5b4afcec6bc6: ['hard_brake||360', 'mrm||'] (run 000205)
+            選んだもの: ego: route 4, start 18.875 m | actors: Pedestrian ped_cross | signals: ego green→yellow→red | seed 897539707 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.006, dy=-0.077, dz=0.07 … | autoware: tl_yellow_lamp_period=1.437 | map: drop_signal | environment: sun_elevation_deg=16.652, sun_azimuth_deg=119.116, sun_intensity_scale=0.655, fog_visibility_m=2110.591 …
+            変えた値: traffic_light.yellow_lamp_period 2.75→1.437, sensor_kit_base_link.gnss_link.x -0.1→-0.094, sensor_kit_base_link.gnss_link.y 0.0→-0.077, sensor_kit_base_link.gnss_link.z -0.2→-0.13 ほか 4 件
+[adsfuzz] run   204 ok       fit=  7.02 uniq=23 best=13.46 181.1s kinds=mrm,hard_brake
+[adsfuzz] run   205 ok       fit=  4.96 uniq=23 best=13.46 257.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   206 ok       fit=  3.03 uniq=23 best=13.46 155.5s kinds=mrm
+[adsfuzz] run   207 ok       fit=  4.70 uniq=23 best=13.46 234.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   208 ok       fit=  3.05 uniq=23 best=13.46 180.1s kinds=mrm
+[adsfuzz] run   209 ok       fit=  3.12 uniq=23 best=13.46 178.1s kinds=mrm
+[adsfuzz] run   210 ok       fit=  0.87 uniq=23 best=13.46 160.1s kinds=
+[adsfuzz] run   211 ok       fit=  3.12 uniq=23 best=13.46 168.8s kinds=mrm
+[adsfuzz] run   212 ok       fit=  3.06 uniq=23 best=13.46 161.6s kinds=mrm
+[adsfuzz] NEW failure 07760af5b554: ['red_light||450'] (run 000213)
+            選んだもの: ego: route 6, start 18.85 m | actors: Motorcycle[despawn], Pedestrian[walk_to→follow_trajectory] | signals: ego yellow→yellow→red→green | seed 49906866 | sensors: frame=sensor_kit_base_link.tamagawa/imu_link, dx=0.042, dy=-0.098, dz=0.074 … | autoware: tl_enable_pass_judge=True, limit_min_acc=-1.946, ekf_pose_gate_dist=42.973 | map: pcd_drop | environment: sun_elevation_deg=-4.566, sun_azimuth_deg=221.547, sun_intensity_scale=0.304, fog_visibility_m=318.293 …
+            変えた値: limit.min_acc -2.5→-1.946, pose_gate_dist 49.5→42.973, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.041644133025534186, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.09834874917945269 ほか 5 件
+[adsfuzz] run   213 ok       fit=  5.07 uniq=24 best=13.46 179.2s kinds=red_light,goal_not_reached
+[adsfuzz] run   214 ok       fit=  4.52 uniq=24 best=13.46 248.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   215 ok       fit=  4.54 uniq=24 best=13.46 282.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   216 ok       fit=  4.90 uniq=24 best=13.46 192.4s kinds=near_miss
+[adsfuzz] run   217 ok       fit=  3.06 uniq=24 best=13.46 193.3s kinds=mrm
+[adsfuzz] run   218 ok       fit=  5.23 uniq=24 best=13.46 271.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure c26db989a51e: ['hard_brake||114', 'mrm||'] (run 000220)
+            選んだもの: ego: route 5, start 11.958 m | actors: Pedestrian ped_cross | signals: ego red→red→yellow→green | seed 1011987375 | sensors: frame=sensor_kit_base_link.tamagawa/imu_link, dx=-0.093, dy=0.009, dz=0.05 … | autoware: tl_stop_margin=0.517, obstacle_stop_margin=4.907 | map: move_stop_line | environment: sun_elevation_deg=62.037, sun_azimuth_deg=224.487, sun_intensity_scale=0.829, fog_visibility_m=617.375 …
+            変えた値: traffic_light.stop_margin 0.0→0.517, stop_planning.stop_margin 5.0→4.907, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.09331932712885645, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.008530586964809753 ほか 5 件
+[adsfuzz] run   219 ok       fit=  5.76 uniq=25 best=13.46 236.4s kinds=hard_brake,mrm
+[adsfuzz] run   220 rejected fit= -1.00 uniq=25 best=13.46 302.5s kinds=
+[adsfuzz] NEW failure 6e79fd26758f: ['hard_brake||121', 'mrm||'] (run 000221)
+            選んだもの: ego: route 50, start 11.703 m | actors: Car violator, Car[despawn→drive_to], Car lead_brake | signals: ego yellow→yellow→green | seed 425916999 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.044, dy=-0.007, dz=0.03 … | autoware: crosswalk_lost_timeout=0.92 | map: warp | environment: sun_elevation_deg=27.345, sun_azimuth_deg=31.677, sun_intensity_scale=0.455, fog_visibility_m=1506.201 …
+            変えた値: common.lost_detection_timeout 1.0→0.92, sensor_kit_base_link.gnss_link.x -0.1→-0.056, sensor_kit_base_link.gnss_link.y 0.0→-0.007, sensor_kit_base_link.gnss_link.z -0.2→-0.17 ほか 4 件
+[adsfuzz] run   221 ok       fit=  6.67 uniq=26 best=13.46 207.6s kinds=mrm,hard_brake,goal_not_reached
+[adsfuzz] run   222 ok       fit=  4.54 uniq=26 best=13.46 232.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure ca27f0bd7231: ['hard_brake||278', 'mrm||', 'red_light||453'] (run 000224)
+            選んだもの: ego: route 40, start 11.706 m | actors: Car violator, Pedestrian[despawn→set_pose→speed] | signals: ego green→red→red→red | seed 797908328 | sensors: frame=sensor_kit_base_link.tamagawa/imu_link, dx=-0.034, dy=0.01, dz=0.047 … | autoware: tl_enable_pass_judge=True, aeb_a_ego_min=-4.718, ndt_score_threshold=2.44 | map: pcd_shift, speed_limit | environment: sun_elevation_deg=63.857, sun_azimuth_deg=92.911, sun_intensity_scale=0.602, fog_visibility_m=1699.901 …
+            変えた値: a_ego_min -3.0→-4.718, converged_param_nearest_voxel_transformation_likelihood 2.3→2.44, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.0339393833878118, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.010052838577403467 ほか 6 件
+[adsfuzz] run   223 ok       fit= 10.63 uniq=27 best=13.46 208.1s kinds=mrm,hard_brake,red_light,goal_not_reached
+[adsfuzz] run   224 ok       fit=  4.61 uniq=27 best=13.46 296.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   225 ok       fit=  3.07 uniq=27 best=13.46 182.2s kinds=mrm
+[adsfuzz] run   226 ok       fit=  4.52 uniq=27 best=13.46 252.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   227 ok       fit=  3.20 uniq=27 best=13.46 189.5s kinds=mrm
+[adsfuzz] run   228 ok       fit=  5.02 uniq=27 best=13.46 241.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   229 ok       fit=  3.08 uniq=27 best=13.46 183.4s kinds=mrm
+[adsfuzz] run   230 ok       fit=  4.67 uniq=27 best=13.46 305.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   231 ok       fit=  4.53 uniq=27 best=13.46 243.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   232 ok       fit=  4.54 uniq=27 best=13.46 279.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   233 ok       fit=  3.03 uniq=27 best=13.46 172.1s kinds=mrm
+[adsfuzz] run   234 ok       fit=  5.10 uniq=27 best=13.46 245.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   235 ok       fit=  3.12 uniq=27 best=13.46 206.5s kinds=mrm
+[adsfuzz] run   236 ok       fit=  0.04 uniq=27 best=13.46 150.7s kinds=
+[adsfuzz] run   237 ok       fit=  3.04 uniq=27 best=13.46 169.0s kinds=mrm
+[adsfuzz] run   238 ok       fit=  4.92 uniq=27 best=13.46 288.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   239 ok       fit=  6.32 uniq=27 best=13.46 255.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   240 ok       fit=  3.02 uniq=27 best=13.46 260.9s kinds=mrm
+[adsfuzz] run   241 ok       fit=  3.05 uniq=27 best=13.46 187.6s kinds=mrm
+[adsfuzz] NEW failure b2e2f736a693: ['mrm||', 'near_miss|pedestrian|'] (run 000242)
+            選んだもの: ego: route 6, start 4.076 m | actors: Pedestrian ped_cross | signals: ego green | seed 389213492 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.081, dy=0.023, dz=-0.043 … | autoware: loc_error_warn_ellipse=1.926 | map: pcd_shift, move_stop_line | environment: sun_elevation_deg=41.591, sun_azimuth_deg=300.894, sun_intensity_scale=1.004, fog_visibility_m=1328.762 …
+            変えた値: warn_ellipse_size 1.2→1.926, sensor_kit_base_link.gnss_link.x -0.1→-0.019, sensor_kit_base_link.gnss_link.y 0.0→0.023, sensor_kit_base_link.gnss_link.z -0.2→-0.243 ほか 5 件
+[adsfuzz] run   242 ok       fit=  9.87 uniq=28 best=13.46 200.1s kinds=mrm,goal_not_reached,near_miss
+[adsfuzz] run   243 ok       fit=  3.04 uniq=28 best=13.46 179.7s kinds=mrm
+[adsfuzz] run   244 ok       fit=  3.07 uniq=28 best=13.46 215.4s kinds=mrm
+[adsfuzz] run   245 ok       fit=  3.04 uniq=28 best=13.46 171.6s kinds=mrm
+[adsfuzz] run   246 ok       fit=  3.21 uniq=28 best=13.46 189.5s kinds=mrm
+[adsfuzz] run   247 ok       fit=  3.03 uniq=28 best=13.46 167.4s kinds=mrm
+[adsfuzz] NEW failure 37d5bcc8f680: ['hard_brake||245', 'mrm||', 'red_light||463'] (run 000248)
+            選んだもの: ego: route 14, start 24.785 m | actors: Car lead_brake | signals: ego red | seed 569942489 | sensors: frame=sensor_kit_base_link.camera0/camera_link, dx=0.022, dy=-0.083, dz=-0.014 … | autoware: obstacle_stop_margin=7.671, aeb_use_pointcloud=False, aeb_a_ego_min=-3.063 | map: speed_limit, drop_signal | environment: sun_elevation_deg=75.547, sun_azimuth_deg=124.042, sun_intensity_scale=1.098, fog_visibility_m=2478.892 …
+            変えた値: stop_planning.stop_margin 5.0→7.671, use_pointcloud_data True→False, a_ego_min -3.0→-3.063, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.12929423180319127 ほか 7 件
+[adsfuzz] run   248 ok       fit= 10.47 uniq=29 best=13.46 157.9s kinds=red_light,hard_brake,mrm,goal_not_reached
+[adsfuzz] run   249 ok       fit=  3.14 uniq=29 best=13.46 164.6s kinds=mrm
+[adsfuzz] run   250 ok       fit=  4.91 uniq=29 best=13.46 175.3s kinds=mrm
+[adsfuzz] NEW failure 865bc789cccb: ['hard_brake||27', 'mrm||', 'stuck||'] (run 000251)
+            選んだもの: ego: route 43, start 9.192 m | actors: Car cruise | signals: ego yellow→yellow→yellow | seed 1290282557 | sensors: frame=sensor_kit_base_link.tamagawa/imu_link, dx=0.033, dy=0.079, dz=-0.059 … | autoware: aeb_use_pointcloud=True | map: move_stop_line | environment: sun_elevation_deg=17.972, sun_azimuth_deg=89.197, sun_intensity_scale=0.487, fog_visibility_m=218.932 …
+            変えた値: awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.03344261888370681, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.0786749591622837, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> -0.05882967416575766, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.1315739333938453 ほか 3 件
+[adsfuzz] run   251 ok       fit=  7.53 uniq=30 best=13.46 258.5s kinds=hard_brake,mrm,stuck,goal_not_reached
+[adsfuzz] run   252 ok       fit=  5.11 uniq=30 best=13.46 316.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   253 ok       fit=  3.07 uniq=30 best=13.46 181.3s kinds=mrm
+[adsfuzz] run   254 ok       fit=  0.30 uniq=30 best=13.46 196.4s kinds=
+[adsfuzz] NEW failure 4622427e2d11: ['hard_brake||36', 'hard_brake||577', 'mrm||'] (run 000255)
+            選んだもの: ego: route 47, start 12.507 m | actors: Car violator | signals: ego green | seed 1289690298 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.033, dy=0.01, dz=0.01 … | autoware: min_curve_velocity=4.61, tl_yellow_lamp_period=3.927 | map: move_stop_line, pcd_drop | environment: sun_elevation_deg=3.327, sun_azimuth_deg=175.94, sun_intensity_scale=0.804, fog_visibility_m=253.763 …
+            変えた値: min_curve_velocity 2.0→4.61, traffic_light.yellow_lamp_period 2.75→3.927, sensor_kit_base_link.gnss_link.x -0.1→-0.067, sensor_kit_base_link.gnss_link.y 0.0→0.01 ほか 6 件
+[adsfuzz] run   255 ok       fit=  8.54 uniq=31 best=13.46 226.5s kinds=hard_brake,mrm,hard_brake,goal_not_reached
+[adsfuzz] run   256 ok       fit=  4.96 uniq=31 best=13.46 259.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   257 ok       fit=  1.42 uniq=31 best=13.46 182.0s kinds=goal_not_reached
+[adsfuzz] run   258 ok       fit=  3.05 uniq=31 best=13.46 177.5s kinds=mrm
+[adsfuzz] run   259 ok       fit=  0.18 uniq=31 best=13.46 188.2s kinds=
+[adsfuzz] run   260 ok       fit=  3.07 uniq=31 best=13.46 181.0s kinds=mrm
+[adsfuzz] run   261 ok       fit=  4.56 uniq=31 best=13.46 254.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   262 ok       fit=  4.75 uniq=31 best=13.46 249.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   263 ok       fit=  5.28 uniq=31 best=13.46 279.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   264 ok       fit=  9.56 uniq=31 best=13.46 213.6s kinds=mrm,near_miss
+[adsfuzz] run   265 ok       fit=  3.12 uniq=31 best=13.46 184.1s kinds=mrm
+[adsfuzz] NEW failure 59aeca9e7c14: ['mrm||', 'red_light||575'] (run 000266)
+            選んだもの: ego: route 24, start 16.89 m | actors: Pedestrian[despawn→set_pose→stop] | signals: ego green→red | seed 937560524 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=0.062, dy=-0.01, dz=-0.04 … | autoware: obstacle_stop_margin=9.653 | map: drop_signal | environment: sun_elevation_deg=4.769, sun_azimuth_deg=305.382, sun_intensity_scale=0.31, fog_visibility_m=133.264 …
+            変えた値: stop_planning.stop_margin 5.0→9.653, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.11217788040064179, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.007052660251671589, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.13986893457132177 ほか 4 件
+[adsfuzz] run   266 ok       fit=  7.85 uniq=32 best=13.46 231.9s kinds=mrm,red_light
+[adsfuzz] run   267 ok       fit=  0.05 uniq=32 best=13.46 173.4s kinds=
+[adsfuzz] run   268 ok       fit=  3.12 uniq=32 best=13.46 188.5s kinds=mrm
+[adsfuzz] run   269 ok       fit=  4.64 uniq=32 best=13.46 293.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   270 ok       fit=  6.93 uniq=32 best=13.46 283.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   271 ok       fit=  3.79 uniq=32 best=13.46 175.7s kinds=mrm
+[adsfuzz] run   272 ok       fit=  6.83 uniq=32 best=13.46 270.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   273 ok       fit=  3.04 uniq=32 best=13.46 223.3s kinds=mrm
+[adsfuzz] run   274 ok       fit=  3.04 uniq=32 best=13.46 186.4s kinds=mrm
+[adsfuzz] run   275 ok       fit=  6.63 uniq=32 best=13.46 295.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   276 ok       fit=  4.58 uniq=32 best=13.46 303.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   277 rejected fit= -1.00 uniq=32 best=13.46 420.0s kinds=
+[adsfuzz] run   278 ok       fit=  0.72 uniq=32 best=13.46 224.5s kinds=goal_not_reached
+[adsfuzz] run   279 ok       fit=  0.10 uniq=32 best=13.46 194.2s kinds=
+[adsfuzz] run   280 ok       fit=  3.03 uniq=32 best=13.46 225.6s kinds=mrm
+[adsfuzz] run   281 ok       fit=  3.06 uniq=32 best=13.46 201.5s kinds=mrm
+[adsfuzz] run   282 ok       fit=  5.26 uniq=32 best=13.46 191.6s kinds=mrm
+[adsfuzz] run   283 ok       fit=  0.04 uniq=32 best=13.46 196.0s kinds=
+[adsfuzz] run   284 ok       fit=  4.62 uniq=32 best=13.46 283.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   285 rejected fit= -1.00 uniq=32 best=13.46 469.8s kinds=
+[adsfuzz] run   286 ok       fit=  0.10 uniq=32 best=13.46 211.9s kinds=
+[adsfuzz] run   287 ok       fit=  4.86 uniq=32 best=13.46 299.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   288 ok       fit=  5.96 uniq=32 best=13.46 319.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   289 ok       fit=  3.58 uniq=32 best=13.46 203.1s kinds=mrm
+[adsfuzz] run   290 ok       fit=  0.37 uniq=32 best=13.46 167.2s kinds=
+[adsfuzz] run   291 error    fit= -1.00 uniq=32 best=13.46 180.4s kinds=
+[adsfuzz] run   292 ok       fit=  4.81 uniq=32 best=13.46 271.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   293 ok       fit=  4.64 uniq=32 best=13.46 272.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   294 ok       fit=  0.75 uniq=32 best=13.46 165.1s kinds=goal_not_reached
+[adsfuzz] run   295 ok       fit=  4.57 uniq=32 best=13.46 252.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   296 ok       fit=  0.06 uniq=32 best=13.46 202.6s kinds=
+[adsfuzz] run   297 ok       fit=  3.02 uniq=32 best=13.46 219.5s kinds=mrm
+[adsfuzz] run   298 ok       fit=  3.03 uniq=32 best=13.46 168.2s kinds=mrm
+[adsfuzz] run   299 ok       fit=  3.03 uniq=32 best=13.46 245.3s kinds=mrm
+[adsfuzz] run   300 ok       fit=  4.52 uniq=32 best=13.46 264.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   301 ok       fit=  3.09 uniq=32 best=13.46 204.6s kinds=mrm
+[adsfuzz] run   302 ok       fit=  3.38 uniq=32 best=13.46 185.0s kinds=mrm
+[adsfuzz] run   303 ok       fit=  3.02 uniq=32 best=13.46 175.6s kinds=mrm
+[adsfuzz] run   304 ok       fit=  0.32 uniq=32 best=13.46 234.9s kinds=
+[adsfuzz] run   305 ok       fit=  4.54 uniq=32 best=13.46 303.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   306 ok       fit=  4.60 uniq=32 best=13.46 287.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   307 ok       fit=  4.57 uniq=32 best=13.46 286.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   308 ok       fit=  4.85 uniq=32 best=13.46 299.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   309 ok       fit=  3.41 uniq=32 best=13.46 181.3s kinds=mrm
+[adsfuzz] run   310 ok       fit=  3.06 uniq=32 best=13.46 221.1s kinds=mrm
+[adsfuzz] run   311 ok       fit=  6.97 uniq=32 best=13.46 330.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 750023a53d1b: ['hard_brake||3001119', 'hard_brake||369', 'mrm||'] (run 000312)
+            選んだもの: ego: route 29, start 24.003 m | actors: Pedestrian ped_cross | signals: ego green→red→green | seed 570791918 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=0.059, dy=-0.024, dz=-0.034 … | autoware: aeb_a_ego_min=-1.486, crosswalk_stop_dist_object=2.781 | map: pcd_drop, pcd_shift | environment: sun_elevation_deg=-8.301, sun_azimuth_deg=61.318, sun_intensity_scale=0.989, fog_visibility_m=1078.329 …
+            変えた値: a_ego_min -3.0→-1.486, stop_position.stop_distance_from_object_preferred 3.0→2.781, sensor_kit_base_link.velodyne_top_base_link.x 0.0→0.059, sensor_kit_base_link.velodyne_top_base_link.y 0.0→-0.024 ほか 6 件
+[adsfuzz] run   312 ok       fit=  8.22 uniq=33 best=13.46 254.8s kinds=hard_brake,mrm,hard_brake
+[adsfuzz] run   313 ok       fit=  3.34 uniq=33 best=13.46 202.8s kinds=mrm
+[adsfuzz] NEW failure edfefc7f6ecd: ['hard_brake||66', 'mrm||', 'stuck||'] (run 000314)
+            選んだもの: ego: route 42, start 11.999 m | actors: Car[accel→speed] | signals: ego green→red | seed 1522633346 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.02, dy=-0.057, dz=-0.075 … | autoware: aeb_use_pointcloud=True | map: warp | environment: sun_elevation_deg=20.084, sun_azimuth_deg=317.423, sun_intensity_scale=0.662, fog_visibility_m=1401.123 …
+            変えた値: awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.029606602615162042, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.0393126338667265, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.1746127030401219, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.012354879183607191 ほか 3 件
+[adsfuzz] run   314 ok       fit=  7.91 uniq=34 best=13.46 275.6s kinds=hard_brake,mrm,stuck,goal_not_reached
+[adsfuzz] run   315 ok       fit=  3.15 uniq=34 best=13.46 194.8s kinds=mrm
+[adsfuzz] run   316 ok       fit=  4.55 uniq=34 best=13.46 349.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   317 ok       fit=  4.58 uniq=34 best=13.46 265.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   318 ok       fit=  4.55 uniq=34 best=13.46 353.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure f69438f6112f: ['collision|vehicle|68'] (run 000319)
+            選んだもの: ego: route 20, start 11.443 m | actors: Truck[follow_trajectory] | signals: ego green | seed 1512128666 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=0.039, dy=0.091, dz=-0.095 … | autoware: normal_max_acc=1.546, loc_error_warn_ellipse=2.005 | map: drop_signal, warp | environment: sun_elevation_deg=63.829, sun_azimuth_deg=181.339, sun_intensity_scale=1.075, fog_visibility_m=383.338 …
+            変えた値: normal.max_acc 1.0→1.546, warn_ellipse_size 1.2→2.005, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.08940696345483014, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.1080274404011319 ほか 6 件
+[adsfuzz] run   319 ok       fit= 12.89 uniq=35 best=13.46 159.0s kinds=collision
+[adsfuzz] run   320 ok       fit=  3.50 uniq=35 best=13.46 225.0s kinds=mrm
+[adsfuzz] run   321 ok       fit=  4.56 uniq=35 best=13.46 245.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   322 ok       fit=  4.66 uniq=35 best=13.46 349.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 4ca9cc68e232: ['mrm||', 'speeding||3001271', 'stuck||'] (run 000322)
+            選んだもの: ego: route 28, start 16.461 m | actors: Car cut_in | signals: ego red→yellow→yellow→red | seed 1994239792 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=0.081, dy=0.048, dz=-0.021 … | autoware: obstacle_stop_margin=2.15 | map: pcd_drop, pcd_drop | environment: sun_elevation_deg=32.693, sun_azimuth_deg=26.787, sun_intensity_scale=1.103, fog_visibility_m=680.601 …
+            変えた値: stop_planning.stop_margin 5.0→2.15, sensor_kit_base_link.velodyne_top_base_link.x 0.0→0.081, sensor_kit_base_link.velodyne_top_base_link.y 0.0→0.048, sensor_kit_base_link.velodyne_top_base_link.z 0.0→-0.021 ほか 5 件
+[adsfuzz] run   323 ok       fit=  5.88 uniq=36 best=13.46 404.3s kinds=speeding,mrm,stuck,goal_not_reached
+[adsfuzz] run   324 ok       fit=  3.02 uniq=36 best=13.46 218.3s kinds=mrm
+[adsfuzz] NEW failure f0916f32942b: ['hard_brake||120', 'hard_brake||319', 'mrm||'] (run 000325)
+            選んだもの: ego: route 25, start 14.87 m | actors: Pedestrian[follow_trajectory], Pedestrian ped_cross, Pedestrian[follow_trajectory→stop→set_pose] | signals: ego green→green→green | seed 2130168796 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.078, dy=0.023, dz=0.053 … | autoware: tl_stop_margin=2.75, ndt_score_threshold=1.82 | map: drop_signal, move_stop_line | environment: sun_elevation_deg=-6.176, sun_azimuth_deg=357.002, sun_intensity_scale=1.159, fog_visibility_m=2649.107 …
+            変えた値: traffic_light.stop_margin 0.0→2.75, converged_param_nearest_voxel_transformation_likelihood 2.3→1.82, sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.078, sensor_kit_base_link.velodyne_top_base_link.y 0.0→0.023 ほか 6 件
+[adsfuzz] run   325 ok       fit=  8.90 uniq=37 best=13.46 242.0s kinds=hard_brake,mrm,hard_brake
+[adsfuzz] NEW failure e03ec75ccfb3: ['hard_brake||203', 'hard_brake||415', 'mrm||'] (run 000326)
+            選んだもの: ego: route 0, start 19.199 m | actors: Car[drive_to] | signals: ego green | seed 2098185073 | sensors: frame=sensor_kit_base_link.camera0/camera_link, dx=0.07, dy=-0.08, dz=0.001 … | autoware: aeb_a_ego_min=-1.237 | map: pcd_shift | environment: sun_elevation_deg=73.299, sun_azimuth_deg=40.499, sun_intensity_scale=0.932, fog_visibility_m=490.764 …
+            変えた値: a_ego_min -3.0→-1.237, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.17698498918081135, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.48360752984044514, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.27592981335165767 ほか 4 件
+[adsfuzz] run   326 ok       fit=  9.50 uniq=38 best=13.46 225.0s kinds=mrm,hard_brake,hard_brake,goal_not_reached
+[adsfuzz] run   327 ok       fit=  3.00 uniq=38 best=13.46 217.7s kinds=mrm
+[adsfuzz] run   328 ok       fit=  3.03 uniq=38 best=13.46 177.3s kinds=mrm
+[adsfuzz] run   329 ok       fit=  9.40 uniq=38 best=13.46 340.8s kinds=mrm,stuck,goal_not_reached,near_miss
+[adsfuzz] run   330 ok       fit=  3.05 uniq=38 best=13.46 213.5s kinds=mrm
+[adsfuzz] run   331 ok       fit=  3.36 uniq=38 best=13.46 251.1s kinds=mrm
+[adsfuzz] run   332 ok       fit=  4.56 uniq=38 best=13.46 302.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   333 ok       fit=  3.02 uniq=38 best=13.46 240.9s kinds=mrm
+[adsfuzz] run   334 ok       fit=  3.17 uniq=38 best=13.46 212.0s kinds=mrm
+[adsfuzz] run   335 rejected fit= -1.00 uniq=38 best=13.46 454.4s kinds=
+[adsfuzz] run   336 ok       fit=  3.63 uniq=38 best=13.46 258.4s kinds=mrm
+[adsfuzz] run   337 ok       fit=  4.88 uniq=38 best=13.46 313.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   338 ok       fit=  3.04 uniq=38 best=13.46 193.4s kinds=mrm
+[adsfuzz] run   339 ok       fit=  3.10 uniq=38 best=13.46 231.8s kinds=mrm
+[adsfuzz] run   340 ok       fit=  6.19 uniq=38 best=13.46 229.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   341 ok       fit=  4.77 uniq=38 best=13.46 230.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   342 ok       fit=  0.05 uniq=38 best=13.46 176.1s kinds=
+[adsfuzz] run   343 ok       fit=  4.61 uniq=38 best=13.46 233.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   344 ok       fit=  4.52 uniq=38 best=13.46 231.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   345 ok       fit=  4.56 uniq=38 best=13.46 239.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   346 ok       fit=  0.03 uniq=38 best=13.46 191.4s kinds=
+[adsfuzz] run   347 ok       fit=  3.06 uniq=38 best=13.46 206.3s kinds=mrm
+[adsfuzz] run   348 ok       fit=  4.54 uniq=38 best=13.46 282.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   349 ok       fit=  3.22 uniq=38 best=13.46 192.5s kinds=mrm
+[adsfuzz] run   350 ok       fit=  2.04 uniq=38 best=13.46 232.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   351 ok       fit=  0.05 uniq=38 best=13.46 165.6s kinds=
+[adsfuzz] run   352 ok       fit=  0.00 uniq=38 best=13.46 171.7s kinds=
+[adsfuzz] run   353 ok       fit=  4.54 uniq=38 best=13.46 241.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   354 ok       fit=  3.99 uniq=38 best=13.46 178.5s kinds=mrm,goal_not_reached
+[adsfuzz] run   355 ok       fit=  3.19 uniq=38 best=13.46 181.0s kinds=mrm
+[adsfuzz] run   356 ok       fit=  5.04 uniq=38 best=13.46 206.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   357 ok       fit=  4.54 uniq=38 best=13.46 213.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   358 ok       fit=  4.46 uniq=38 best=13.46 184.7s kinds=mrm,goal_not_reached
+[adsfuzz] NEW failure 078d1c1a46a1: ['collision|vehicle|272'] (run 000359)
+            選んだもの: ego: route 40, start 13.29 m | actors: Pedestrian ped_cross, Motorcycle cruise, Truck[despawn→follow_lane→despawn] | signals: ego red | seed 2070659256 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=0.047, dy=-0.041, dz=0.013 … | autoware: min_curve_velocity=2.05, aeb_use_pointcloud=False, ekf_pose_gate_dist=38.056 | map: pcd_shift, pcd_shift | environment: sun_elevation_deg=49.755, sun_azimuth_deg=222.444, sun_intensity_scale=0.967, fog_visibility_m=2103.89 …
+            変えた値: min_curve_velocity 2.0→2.05, use_pointcloud_data True→False, pose_gate_dist 49.5→38.056, sensor_kit_base_link.velodyne_top_base_link.x 0.0→0.047 ほか 7 件
+[adsfuzz] run   359 ok       fit= 12.71 uniq=39 best=13.46 158.4s kinds=collision
+[adsfuzz] run   360 ok       fit=  3.02 uniq=39 best=13.46 170.1s kinds=mrm
+[adsfuzz] run   361 ok       fit=  3.16 uniq=39 best=13.46 166.3s kinds=mrm
+[adsfuzz] run   362 ok       fit=  1.98 uniq=39 best=13.46 237.5s kinds=stuck,goal_not_reached
+[adsfuzz] run   363 ok       fit=  0.01 uniq=39 best=13.46 208.4s kinds=
+[adsfuzz] run   364 ok       fit=  0.79 uniq=39 best=13.46 188.8s kinds=goal_not_reached
+[adsfuzz] run   365 ok       fit=  0.57 uniq=39 best=13.46 182.3s kinds=
+[adsfuzz] run   366 ok       fit=  3.76 uniq=39 best=13.46 225.5s kinds=stuck,goal_not_reached
+[adsfuzz] run   367 ok       fit=  0.54 uniq=39 best=13.46 211.7s kinds=
+[adsfuzz] run   368 ok       fit=  5.06 uniq=39 best=13.46 223.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   369 ok       fit=  1.54 uniq=39 best=13.46 211.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   370 ok       fit=  0.07 uniq=39 best=13.46 158.9s kinds=
+[adsfuzz] NEW failure a78ffbf45e76: ['hard_brake||215', 'near_miss|pedestrian|'] (run 000371)
+            選んだもの: ego: route 10, start 17.292 m | actors: Pedestrian ped_cross | signals: ego green→red | seed 650660470 | sensors: frame=base_link.sensor_kit_base_link, dx=-0.049, dy=0.046, dz=-0.009 … | autoware: intersection_stuck_detect_dist=1.493, obstacle_stop_margin=3.319 | map: pcd_drop | environment: sun_elevation_deg=50.626, sun_azimuth_deg=355.772, sun_intensity_scale=0.755, fog_visibility_m=2837.818 …
+            変えた値: stuck_vehicle.stuck_vehicle_detect_dist 5.0→1.493, stop_planning.stop_margin 5.0→3.319, base_link.sensor_kit_base_link.x 0.9→0.851, base_link.sensor_kit_base_link.y 0.0→0.046 ほか 5 件
+[adsfuzz] run   371 ok       fit=  9.00 uniq=40 best=13.46 188.2s kinds=hard_brake,near_miss
+[adsfuzz] run   372 ok       fit=  1.94 uniq=40 best=13.46 222.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   373 ok       fit=  4.58 uniq=40 best=13.46 214.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   374 ok       fit=  0.03 uniq=40 best=13.46 178.3s kinds=
+[adsfuzz] run   375 ok       fit=  3.01 uniq=40 best=13.46 232.0s kinds=mrm
+[adsfuzz] NEW failure 45c7fedd14c7: ['red_light||452', 'stuck||'] (run 000376)
+            選んだもの: ego: route 30, start 4.793 m | actors: Car cruise | signals: ego green→red→red | seed 1284021684 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.055, dy=0.057, dz=0.003 … | autoware: ndt_score_threshold=1.882, crosswalk_stop_dist_object=5.545 | map: warp, pcd_shift | environment: sun_elevation_deg=60.163, sun_azimuth_deg=352.548, sun_intensity_scale=0.38, fog_visibility_m=584.563 …
+            変えた値: converged_param_nearest_voxel_transformation_likelihood 2.3→1.882, stop_position.stop_distance_from_object_preferred 3.0→5.545, sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.055, sensor_kit_base_link.velodyne_top_base_link.y 0.0→0.057 ほか 6 件
+[adsfuzz] run   376 ok       fit=  6.08 uniq=41 best=13.46 233.4s kinds=red_light,stuck,goal_not_reached
+[adsfuzz] run   377 ok       fit=  3.04 uniq=41 best=13.46 196.6s kinds=mrm
+[adsfuzz] run   378 ok       fit=  0.01 uniq=41 best=13.46 187.6s kinds=
+[adsfuzz] run   379 ok       fit=  0.09 uniq=41 best=13.46 148.0s kinds=
+[adsfuzz] run   380 ok       fit=  4.58 uniq=41 best=13.46 227.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   381 ok       fit=  1.70 uniq=41 best=13.46 221.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   382 rejected fit= -1.00 uniq=41 best=13.46 431.4s kinds=
+[adsfuzz] run   383 ok       fit=  0.04 uniq=41 best=13.46 179.9s kinds=
+[adsfuzz] run   384 ok       fit=  0.18 uniq=41 best=13.46 171.0s kinds=
+[adsfuzz] run   385 ok       fit=  4.96 uniq=41 best=13.46 217.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   386 ok       fit=  3.04 uniq=41 best=13.46 185.3s kinds=mrm
+[adsfuzz] run   387 ok       fit=  3.12 uniq=41 best=13.46 142.5s kinds=mrm
+[adsfuzz] run   388 ok       fit=  4.02 uniq=41 best=13.46 190.7s kinds=mrm
+[adsfuzz] run   389 ok       fit=  4.55 uniq=41 best=13.46 174.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   390 ok       fit=  4.57 uniq=41 best=13.46 208.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   391 ok       fit=  4.69 uniq=41 best=13.46 171.0s kinds=mrm
+[adsfuzz] run   392 ok       fit=  4.52 uniq=41 best=13.46 187.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   393 ok       fit=  5.26 uniq=41 best=13.46 135.9s kinds=mrm
+[adsfuzz] run   394 ok       fit=  3.08 uniq=41 best=13.46 159.0s kinds=mrm
+[adsfuzz] run   395 ok       fit=  0.33 uniq=41 best=13.46 144.7s kinds=
+[adsfuzz] run   396 ok       fit=  4.54 uniq=41 best=13.46 201.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   397 ok       fit=  3.07 uniq=41 best=13.46 174.4s kinds=mrm
+[adsfuzz] run   398 ok       fit=  4.52 uniq=41 best=13.46 190.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   399 ok       fit=  3.04 uniq=41 best=13.46 155.7s kinds=mrm
+[adsfuzz] run   400 ok       fit=  0.04 uniq=41 best=13.46 156.5s kinds=
+[adsfuzz] NEW failure d860f53cce76: ['hard_brake||3001052', 'hard_brake||3001082', 'mrm||'] (run 000401)
+            選んだもの: ego: route 19, start 11.72 m | actors: Car cruise | signals: ego green | seed 1684366829 | sensors: frame=sensor_kit_base_link.camera0/camera_link, dx=-0.025, dy=-0.04, dz=-0.025 … | autoware: aeb_t_response=0.215 | map: move_stop_line, pcd_shift | environment: sun_elevation_deg=33.329, sun_azimuth_deg=152.485, sun_intensity_scale=0.335, fog_visibility_m=434.824 …
+            変えた値: t_response 1.0→0.215, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.08209382124328196, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.5230800442512654, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.30158932412148637 ほか 5 件
+[adsfuzz] run   401 ok       fit=  8.04 uniq=42 best=13.46 173.9s kinds=hard_brake,mrm,hard_brake
+[adsfuzz] run   402 ok       fit=  0.06 uniq=42 best=13.46 156.4s kinds=
+[adsfuzz] run   403 ok       fit=  8.00 uniq=42 best=13.46 177.3s kinds=mrm,near_miss
+[adsfuzz] run   404 ok       fit=  1.53 uniq=42 best=13.46 211.8s kinds=stuck,goal_not_reached
+[adsfuzz] run   405 ok       fit=  4.57 uniq=42 best=13.46 199.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   406 ok       fit=  0.05 uniq=42 best=13.46 158.6s kinds=
+[adsfuzz] run   407 ok       fit=  5.00 uniq=42 best=13.46 145.3s kinds=mrm
+[adsfuzz] run   408 ok       fit=  4.52 uniq=42 best=13.46 194.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   409 ok       fit=  4.55 uniq=42 best=13.46 184.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   410 ok       fit=  4.73 uniq=42 best=13.46 205.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   411 ok       fit=  3.25 uniq=42 best=13.46 150.4s kinds=mrm
+[adsfuzz] run   412 ok       fit=  1.51 uniq=42 best=13.46 221.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   413 ok       fit=  0.72 uniq=42 best=13.46 147.0s kinds=goal_not_reached
+[adsfuzz] run   414 ok       fit=  4.53 uniq=42 best=13.46 211.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   415 ok       fit=  5.59 uniq=42 best=13.46 163.0s kinds=mrm
+[adsfuzz] NEW failure 6e9183fc1ac3: ['hard_brake||197', 'mrm||'] (run 000416)
+            選んだもの: ego: route 12, start 24.951 m | actors: Car lead_brake | signals: ego red→green→green→yellow | seed 821630670 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.077, dy=-0.056, dz=-0.03 … | autoware: ndt_score_threshold=2.603 | map: move_stop_line | environment: sun_elevation_deg=67.48, sun_azimuth_deg=213.491, sun_intensity_scale=0.815, fog_visibility_m=2059.052 …
+            変えた値: converged_param_nearest_voxel_transformation_likelihood 2.3→2.603, sensor_kit_base_link.gnss_link.x -0.1→-0.023, sensor_kit_base_link.gnss_link.y 0.0→-0.056, sensor_kit_base_link.gnss_link.z -0.2→-0.23 ほか 4 件
+[adsfuzz] run   416 ok       fit=  6.07 uniq=43 best=13.46 144.7s kinds=hard_brake,mrm
+[adsfuzz] run   417 ok       fit=  0.51 uniq=43 best=13.46 179.9s kinds=
+[adsfuzz] run   418 ok       fit=  4.89 uniq=43 best=13.46 188.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   419 ok       fit=  4.51 uniq=43 best=13.46 199.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   420 ok       fit=  0.09 uniq=43 best=13.46 160.8s kinds=
+[adsfuzz] NEW failure 20430de59064: ['hard_brake||203', 'mrm||'] (run 000421)
+            選んだもの: ego: route 0, start 5.936 m | actors: Truck[despawn], Car violator, Pedestrian ped_cross | signals: ego green→yellow→green→yellow | seed 1176183691 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.089, dy=0.009, dz=0.02 … | autoware: lane_change_detect_lat_diff=0.485, normal_max_acc=0.907 | map: warp | environment: sun_elevation_deg=58.782, sun_azimuth_deg=306.851, sun_intensity_scale=0.869, fog_visibility_m=1906.595 …
+            変えた値: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound 0.29→0.485, normal.max_acc 1.0→0.907, sensor_kit_base_link.gnss_link.x -0.1→-0.011, sensor_kit_base_link.gnss_link.y 0.0→0.009 ほか 5 件
+[adsfuzz] run   421 ok       fit=  6.77 uniq=44 best=13.46 177.4s kinds=hard_brake,mrm
+[adsfuzz] run   422 ok       fit=  4.57 uniq=44 best=13.46 225.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   423 ok       fit=  1.96 uniq=44 best=13.46 206.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   424 ok       fit=  4.73 uniq=44 best=13.46 243.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   425 ok       fit=  4.76 uniq=44 best=13.46 192.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   426 ok       fit=  0.70 uniq=44 best=13.46 155.7s kinds=
+[adsfuzz] run   427 ok       fit=  3.05 uniq=44 best=13.46 167.8s kinds=mrm
+[adsfuzz] run   428 ok       fit=  3.10 uniq=44 best=13.46 153.9s kinds=mrm
+[adsfuzz] run   429 ok       fit=  0.88 uniq=44 best=13.46 204.3s kinds=
+[adsfuzz] run   430 ok       fit=  0.24 uniq=44 best=13.46 166.0s kinds=
+[adsfuzz] run   431 ok       fit=  4.60 uniq=44 best=13.46 214.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   432 ok       fit=  3.08 uniq=44 best=13.46 179.5s kinds=mrm
+[adsfuzz] NEW failure b995b422adee: ['hard_brake||3013118', 'mrm||', 'stuck||'] (run 000433)
+            選んだもの: ego: route 52, start 18.547 m | actors: Car[drive_to], Car cruise, Pedestrian ped_cross | signals: ego yellow | seed 783475300 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=0.05, dy=0.071, dz=0.026 … | autoware: crosswalk_lost_timeout=0.498, max_vel=5.883, aeb_use_pointcloud=True | map: drop_signal | environment: sun_elevation_deg=10.289, sun_azimuth_deg=294.24, sun_intensity_scale=0.306, fog_visibility_m=2138.588 …
+            変えた値: common.lost_detection_timeout 1.0→0.498, max_vel 16.67→5.883, sensor_kit_base_link.velodyne_top_base_link.x 0.0→0.05, sensor_kit_base_link.velodyne_top_base_link.y 0.0→0.071 ほか 5 件
+[adsfuzz] run   433 ok       fit=  7.89 uniq=45 best=13.46 219.0s kinds=hard_brake,mrm,stuck,goal_not_reached
+[adsfuzz] run   434 ok       fit=  2.13 uniq=45 best=13.46 199.5s kinds=stuck,goal_not_reached
+[adsfuzz] run   435 ok       fit=  4.53 uniq=45 best=13.46 201.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   436 ok       fit=  4.72 uniq=45 best=13.46 200.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   437 ok       fit=  7.71 uniq=45 best=13.46 153.9s kinds=mrm,near_miss
+[adsfuzz] run   438 ok       fit=  0.37 uniq=45 best=13.46 170.4s kinds=
+[adsfuzz] run   439 ok       fit=  4.54 uniq=45 best=13.46 194.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   440 ok       fit=  4.71 uniq=45 best=13.46 196.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   441 ok       fit=  3.58 uniq=45 best=13.46 138.3s kinds=mrm
+[adsfuzz] run   442 ok       fit=  4.77 uniq=45 best=13.46 201.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   443 ok       fit=  1.56 uniq=45 best=13.46 194.0s kinds=stuck,goal_not_reached
+[adsfuzz] run   444 ok       fit=  6.52 uniq=45 best=13.46 190.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   445 ok       fit=  0.54 uniq=45 best=13.46 180.5s kinds=
+[adsfuzz] run   446 ok       fit=  0.04 uniq=45 best=13.46 160.4s kinds=
+[adsfuzz] run   447 ok       fit=  0.42 uniq=45 best=13.46 174.6s kinds=
+[adsfuzz] run   448 ok       fit=  0.07 uniq=45 best=13.46 159.7s kinds=
+[adsfuzz] run   449 ok       fit=  4.56 uniq=45 best=13.46 204.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   450 ok       fit=  3.02 uniq=45 best=13.46 185.6s kinds=mrm
+[adsfuzz] run   451 ok       fit=  4.57 uniq=45 best=13.46 186.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   452 ok       fit=  4.55 uniq=45 best=13.46 210.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   453 ok       fit=  3.02 uniq=45 best=13.46 180.8s kinds=mrm
+[adsfuzz] run   454 ok       fit=  2.01 uniq=45 best=13.46 192.8s kinds=stuck,goal_not_reached
+[adsfuzz] run   455 ok       fit=  1.20 uniq=45 best=13.46 158.4s kinds=
+[adsfuzz] run   456 ok       fit=  0.39 uniq=45 best=13.46 143.4s kinds=
+[adsfuzz] run   457 ok       fit=  3.02 uniq=45 best=13.46 156.5s kinds=mrm
+[adsfuzz] run   458 ok       fit=  4.73 uniq=45 best=13.46 213.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   459 ok       fit=  0.05 uniq=45 best=13.46 162.3s kinds=
+[adsfuzz] run   460 rejected fit= -1.00 uniq=45 best=13.46 412.1s kinds=
+[adsfuzz] run   461 ok       fit=  5.13 uniq=45 best=13.46 195.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   462 ok       fit=  3.03 uniq=45 best=13.46 194.1s kinds=mrm
+[adsfuzz] run   463 ok       fit=  3.03 uniq=45 best=13.46 161.5s kinds=mrm
+[adsfuzz] run   464 ok       fit=  3.16 uniq=45 best=13.46 166.8s kinds=mrm
+[adsfuzz] run   465 ok       fit=  4.59 uniq=45 best=13.46 211.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   466 ok       fit=  0.08 uniq=45 best=13.46 160.1s kinds=
+[adsfuzz] run   467 ok       fit=  4.55 uniq=45 best=13.46 206.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   468 ok       fit=  1.61 uniq=45 best=13.46 199.0s kinds=stuck,goal_not_reached
+[adsfuzz] run   469 ok       fit=  0.03 uniq=45 best=13.46 168.7s kinds=
+[adsfuzz] run   470 ok       fit=  4.54 uniq=45 best=13.46 211.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   471 ok       fit=  1.80 uniq=45 best=13.46 209.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   472 ok       fit=  2.61 uniq=45 best=13.46 158.3s kinds=
+[adsfuzz] run   473 ok       fit=  0.00 uniq=45 best=13.46 156.2s kinds=
+[adsfuzz] run   474 ok       fit=  6.04 uniq=45 best=13.46 213.9s kinds=speeding,mrm,stuck,goal_not_reached
+[adsfuzz] run   475 ok       fit=  0.25 uniq=45 best=13.46 163.2s kinds=
+[adsfuzz] run   476 ok       fit=  3.03 uniq=45 best=13.46 149.8s kinds=mrm
+[adsfuzz] run   477 ok       fit=  3.16 uniq=45 best=13.46 167.5s kinds=mrm
+[adsfuzz] run   478 ok       fit=  4.60 uniq=45 best=13.46 195.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   479 ok       fit=  1.53 uniq=45 best=13.46 189.9s kinds=stuck,goal_not_reached
+[adsfuzz] run   480 ok       fit=  4.57 uniq=45 best=13.46 177.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   481 ok       fit=  4.85 uniq=45 best=13.46 152.6s kinds=mrm
+[adsfuzz] run   482 ok       fit=  0.06 uniq=45 best=13.46 145.0s kinds=
+[adsfuzz] run   483 ok       fit=  4.57 uniq=45 best=13.46 189.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   484 error    fit= -1.00 uniq=45 best=13.46 123.6s kinds=
+[adsfuzz] run   485 ok       fit=  4.57 uniq=45 best=13.46 189.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   486 ok       fit=  3.12 uniq=45 best=13.46 155.7s kinds=mrm
+[adsfuzz] run   487 ok       fit=  1.58 uniq=45 best=13.46 186.8s kinds=stuck,goal_not_reached
+[adsfuzz] run   488 ok       fit=  4.56 uniq=45 best=13.46 201.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   489 ok       fit=  3.02 uniq=45 best=13.46 172.6s kinds=mrm
+[adsfuzz] run   490 ok       fit=  3.63 uniq=45 best=13.46 154.6s kinds=mrm,goal_not_reached
+[adsfuzz] run   491 ok       fit=  0.19 uniq=45 best=13.46 169.6s kinds=
+[adsfuzz] run   492 ok       fit=  0.31 uniq=45 best=13.46 148.4s kinds=
+[adsfuzz] run   493 ok       fit=  4.55 uniq=45 best=13.46 206.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   494 ok       fit=  0.11 uniq=45 best=13.46 141.5s kinds=
+[adsfuzz] run   495 ok       fit=  4.27 uniq=45 best=13.46 154.2s kinds=mrm,goal_not_reached
+[adsfuzz] run   496 ok       fit=  0.06 uniq=45 best=13.46 148.7s kinds=
+[adsfuzz] run   497 ok       fit=  4.70 uniq=45 best=13.46 200.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 427350f24e3e: ['hard_brake||281', 'mrm||'] (run 000498)
+            選んだもの: ego: route 36, start 24.434 m | actors: Pedestrian[speed→despawn→despawn] | signals: ego green | seed 596962551 | sensors: frame=base_link.sensor_kit_base_link, dx=-0.055, dy=-0.093, dz=-0.008 … | autoware: loc_error_warn_ellipse=0.302, intersection_stuck_detect_dist=2.989 | map: pcd_shift | environment: sun_elevation_deg=54.056, sun_azimuth_deg=210.55, sun_intensity_scale=0.695, fog_visibility_m=1734.884 …
+            変えた値: warn_ellipse_size 1.2→0.302, stuck_vehicle.stuck_vehicle_detect_dist 5.0→2.989, base_link.sensor_kit_base_link.x 0.9→0.845, base_link.sensor_kit_base_link.y 0.0→-0.093 ほか 5 件
+[adsfuzz] run   498 ok       fit=  6.15 uniq=46 best=13.46 142.8s kinds=hard_brake,mrm
+[adsfuzz] run   499 ok       fit=  5.68 uniq=46 best=13.46 192.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   500 ok       fit=  1.63 uniq=46 best=13.46 181.2s kinds=stuck,goal_not_reached
+[adsfuzz] run   501 ok       fit=  0.29 uniq=46 best=13.46 167.1s kinds=
+[adsfuzz] run   502 ok       fit=  4.55 uniq=46 best=13.46 190.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   503 ok       fit=  2.43 uniq=46 best=13.46 149.3s kinds=
+[adsfuzz] NEW failure 39c3750fc680: ['hard_brake||68', 'mrm||', 'near_miss|pedestrian|', 'stuck||'] (run 000504)
+            選んだもの: ego: route 20, start 3.788 m | actors: Pedestrian ped_cross, Pedestrian[stop→speed] | signals: ego green→yellow→yellow | seed 603215737 | sensors: frame=sensor_kit_base_link.gnss_link, dx=-0.052, dy=0.095, dz=0.092 … | autoware: tl_enable_pass_judge=False, loc_error_warn_ellipse=0.611 | map: move_stop_line | environment: sun_elevation_deg=3.841, sun_azimuth_deg=104.333, sun_intensity_scale=0.417, fog_visibility_m=1701.374 …
+            変えた値: traffic_light.enable_pass_judge True→False, warn_ellipse_size 1.2→0.611, sensor_kit_base_link.gnss_link.x -0.1→-0.152, sensor_kit_base_link.gnss_link.y 0.0→0.095 ほか 5 件
+[adsfuzz] run   504 ok       fit= 12.50 uniq=47 best=13.46 191.6s kinds=hard_brake,mrm,stuck,goal_not_reached,near_miss
+[adsfuzz] run   505 ok       fit=  3.28 uniq=47 best=13.46 172.3s kinds=mrm
+[adsfuzz] run   506 ok       fit=  0.05 uniq=47 best=13.46 147.7s kinds=
+[adsfuzz] run   507 ok       fit=  5.19 uniq=47 best=13.46 149.6s kinds=mrm
+[adsfuzz] run   508 ok       fit=  3.04 uniq=47 best=13.46 151.9s kinds=mrm
+[adsfuzz] run   509 ok       fit= 10.10 uniq=47 best=13.46 210.1s kinds=mrm,stuck,goal_not_reached,near_miss
+[adsfuzz] run   510 ok       fit=  0.14 uniq=47 best=13.46 152.4s kinds=
+[adsfuzz] run   511 ok       fit=  0.19 uniq=47 best=13.46 149.1s kinds=
+[adsfuzz] run   512 ok       fit=  4.77 uniq=47 best=13.46 198.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   513 ok       fit=  3.03 uniq=47 best=13.46 177.8s kinds=mrm
+[adsfuzz] run   514 ok       fit=  2.55 uniq=47 best=13.46 156.7s kinds=goal_not_reached
+[adsfuzz] run   515 ok       fit=  3.04 uniq=47 best=13.46 153.4s kinds=mrm
+[adsfuzz] run   516 ok       fit=  3.23 uniq=47 best=13.46 173.4s kinds=mrm
+[adsfuzz] run   517 ok       fit=  1.61 uniq=47 best=13.46 197.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   518 ok       fit=  3.05 uniq=47 best=13.46 158.9s kinds=mrm
+[adsfuzz] run   519 ok       fit=  0.11 uniq=47 best=13.46 152.8s kinds=
+[adsfuzz] run   520 ok       fit=  4.61 uniq=47 best=13.46 198.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   521 ok       fit=  0.65 uniq=47 best=13.46 173.7s kinds=
+[adsfuzz] run   522 ok       fit=  0.03 uniq=47 best=13.46 180.3s kinds=
+[adsfuzz] run   523 ok       fit=  4.58 uniq=47 best=13.46 188.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   524 ok       fit=  4.67 uniq=47 best=13.46 138.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   525 ok       fit=  2.11 uniq=47 best=13.46 166.0s kinds=
+[adsfuzz] run   526 ok       fit=  4.91 uniq=47 best=13.46 179.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   527 ok       fit=  3.07 uniq=47 best=13.46 163.0s kinds=mrm
+[adsfuzz] run   528 ok       fit=  3.06 uniq=47 best=13.46 147.6s kinds=mrm
+[adsfuzz] run   529 ok       fit=  0.05 uniq=47 best=13.46 155.6s kinds=
+[adsfuzz] NEW failure 1483786397ec: ['hard_brake||315', 'mrm||'] (run 000530)
+            選んだもの: ego: route 59, start 9.339 m | actors: Pedestrian ped_cross | signals: ego green→yellow→green→green | seed 2035291470 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.077, dy=0.033, dz=0.075 … | autoware: aeb_a_ego_min=-1.557, crosswalk_lost_timeout=0.395 | map: pcd_drop, speed_limit | environment: sun_elevation_deg=80.144, sun_azimuth_deg=80.373, sun_intensity_scale=0.682, fog_visibility_m=2505.952 …
+            変えた値: a_ego_min -3.0→-1.557, common.lost_detection_timeout 1.0→0.395, sensor_kit_base_link.gnss_link.x -0.1→-0.023, sensor_kit_base_link.gnss_link.y 0.0→0.033 ほか 6 件
+[adsfuzz] run   530 ok       fit=  6.15 uniq=48 best=13.46 165.0s kinds=hard_brake,mrm
+[adsfuzz] run   531 ok       fit=  1.66 uniq=48 best=13.46 195.5s kinds=stuck,goal_not_reached
+[adsfuzz] NEW failure 0a82e072e461: ['collision|vehicle|517'] (run 000532)
+            選んだもの: ego: route 46, start 13.183 m | actors: Car violator | signals: ego green | seed 1484614255 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.08, dy=-0.075, dz=0.086 … | autoware: max_vel=5.08 | map: speed_limit, warp | environment: sun_elevation_deg=72.276, sun_azimuth_deg=339.14, sun_intensity_scale=0.632, fog_visibility_m=1303.927 …
+            変えた値: max_vel 16.67→5.08, sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.08, sensor_kit_base_link.velodyne_top_base_link.y 0.0→-0.075, sensor_kit_base_link.velodyne_top_base_link.z 0.0→0.086 ほか 5 件
+[adsfuzz] run   532 ok       fit= 13.13 uniq=49 best=13.46 134.6s kinds=collision
+[adsfuzz] run   533 ok       fit=  0.05 uniq=49 best=13.46 139.7s kinds=
+[adsfuzz] run   534 ok       fit=  4.53 uniq=49 best=13.46 199.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   535 ok       fit=  1.88 uniq=49 best=13.46 203.3s kinds=stuck,goal_not_reached
+[adsfuzz] run   536 ok       fit=  1.90 uniq=49 best=13.46 165.1s kinds=
+[adsfuzz] run   537 ok       fit=  0.80 uniq=49 best=13.46 181.4s kinds=
+[adsfuzz] run   538 ok       fit=  1.54 uniq=49 best=13.46 200.3s kinds=stuck,goal_not_reached
+[adsfuzz] run   539 ok       fit=  1.70 uniq=49 best=13.46 206.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   540 ok       fit=  0.52 uniq=49 best=13.46 176.4s kinds=
+[adsfuzz] run   541 rejected fit= -1.00 uniq=49 best=13.46 317.9s kinds=
+[adsfuzz] run   542 ok       fit=  3.06 uniq=49 best=13.46 164.5s kinds=mrm
+[adsfuzz] run   543 ok       fit=  4.54 uniq=49 best=13.46 194.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   544 ok       fit=  0.05 uniq=49 best=13.46 148.3s kinds=
+[adsfuzz] run   545 ok       fit=  0.66 uniq=49 best=13.46 137.6s kinds=goal_not_reached
+[adsfuzz] run   546 ok       fit=  3.21 uniq=49 best=13.46 174.7s kinds=mrm
+[adsfuzz] run   547 ok       fit=  0.09 uniq=49 best=13.46 172.8s kinds=
+[adsfuzz] run   548 ok       fit=  4.54 uniq=49 best=13.46 189.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 364b7780d0ff: ['near_miss|vehicle|', 'stuck||'] (run 000549)
+            選んだもの: ego: route 48, start 7.774 m | actors: Bus[despawn→set_pose→lane_change] | signals: ego green→yellow | seed 1865699825 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.006, dy=-0.052, dz=-0.078 … | autoware: lane_change_detect_lat_diff=0.93 | map: move_stop_line, warp | environment: sun_elevation_deg=-9.274, sun_azimuth_deg=181.982, sun_intensity_scale=1.174, fog_visibility_m=363.615 …
+            変えた値: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound 0.29→0.93, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.044080014051621194, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.034729106727548434, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.17753323533480345 ほか 5 件
+[adsfuzz] run   549 ok       fit=  6.55 uniq=50 best=13.46 217.7s kinds=stuck,goal_not_reached,near_miss
+[adsfuzz] NEW failure c07163cd8173: ['hard_brake||36', 'mrm||', 'stuck||'] (run 000550)
+            選んだもの: ego: route 47, start 22.158 m | actors: Pedestrian[walk_to→stop], Truck[set_pose], Pedestrian[speed] | signals: ego green | seed 669897622 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.071, dy=0.045, dz=-0.046 … | autoware: ndt_score_threshold=2.26, lane_change_detect_lat_diff=0.203 | map: speed_limit, pcd_drop | environment: sun_elevation_deg=65.366, sun_azimuth_deg=90.07, sun_intensity_scale=0.461, fog_visibility_m=1401.743 …
+            変えた値: converged_param_nearest_voxel_transformation_likelihood 2.3→2.26, lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound 0.29→0.203, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> -0.021453620924954883, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.06217231822875906 ほか 6 件
+[adsfuzz] run   550 ok       fit=  9.97 uniq=51 best=13.46 183.9s kinds=hard_brake,mrm,stuck,goal_not_reached
+[adsfuzz] run   551 ok       fit=  3.04 uniq=51 best=13.46 188.8s kinds=mrm
+[adsfuzz] run   552 ok       fit=  4.73 uniq=51 best=13.46 191.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   553 ok       fit=  3.79 uniq=51 best=13.46 206.2s kinds=stuck,goal_not_reached
+[adsfuzz] run   554 error    fit= -1.00 uniq=51 best=13.46 139.2s kinds=
+[adsfuzz] run   555 ok       fit=  3.03 uniq=51 best=13.46 170.9s kinds=mrm
+[adsfuzz] run   556 ok       fit=  1.55 uniq=51 best=13.46 211.2s kinds=stuck,goal_not_reached
+[adsfuzz] run   557 ok       fit=  0.81 uniq=51 best=13.46 144.1s kinds=goal_not_reached
+[adsfuzz] run   558 ok       fit=  3.46 uniq=51 best=13.46 176.1s kinds=mrm
+[adsfuzz] run   559 ok       fit=  0.17 uniq=51 best=13.46 159.4s kinds=
+[adsfuzz] run   560 ok       fit=  0.19 uniq=51 best=13.46 138.3s kinds=
+[adsfuzz] run   561 ok       fit=  0.08 uniq=51 best=13.46 166.2s kinds=
+[adsfuzz] run   562 ok       fit=  4.65 uniq=51 best=13.46 206.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   563 ok       fit=  1.75 uniq=51 best=13.46 208.5s kinds=stuck,goal_not_reached
+[adsfuzz] run   564 ok       fit=  4.55 uniq=51 best=13.46 199.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 623f18f37b42: ['hard_brake||262', 'red_light||463'] (run 000565)
+            選んだもの: ego: route 14, start 6.78 m | actors: Pedestrian ped_cross, Pedestrian[walk_to→set_pose] | signals: ego red→red | seed 2046998330 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.008, dy=0.013, dz=-0.019 … | autoware: tl_enable_pass_judge=True | map: drop_signal, pcd_shift | environment: sun_elevation_deg=76.944, sun_azimuth_deg=184.274, sun_intensity_scale=0.788, fog_visibility_m=1694.673 …
+            変えた値: sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.008, sensor_kit_base_link.velodyne_top_base_link.y 0.0→0.013, sensor_kit_base_link.velodyne_top_base_link.z 0.0→-0.019, sensor_kit_base_link.velodyne_top_base_link.roll 0.0→0.016 ほか 4 件
+[adsfuzz] run   565 ok       fit=  8.08 uniq=52 best=13.46 167.2s kinds=hard_brake,red_light,goal_not_reached
+[adsfuzz] run   566 ok       fit=  3.05 uniq=52 best=13.46 204.4s kinds=mrm
+[adsfuzz] run   567 ok       fit=  3.04 uniq=52 best=13.46 175.0s kinds=mrm
+[adsfuzz] run   568 ok       fit=  1.55 uniq=52 best=13.46 172.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   569 ok       fit=  4.68 uniq=52 best=13.46 175.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure b61c32d0a321: ['collision|vehicle|199'] (run 000571)
+            選んだもの: ego: route 0, start 13.774 m | actors: Car[drive_to→speed→lane_change], Truck violator | signals: ego red→yellow | seed 555580575 | sensors: frame=sensor_kit_base_link.camera0/camera_link, dx=-0.016, dy=0.072, dz=-0.001 … | autoware: normal_max_acc=1.8 | map: drop_signal | environment: sun_elevation_deg=54.565, sun_azimuth_deg=347.469, sun_intensity_scale=0.315, fog_visibility_m=968.177 …
+            変えた値: normal.max_acc 1.0→1.8, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.09090640548384815, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.6354761241464214, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.2776152211489279 ほか 4 件
+[adsfuzz] run   570 ok       fit= 12.93 uniq=53 best=13.46 125.7s kinds=collision
+[adsfuzz] run   571 ok       fit=  4.53 uniq=53 best=13.46 192.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   572 ok       fit=  4.76 uniq=53 best=13.46 166.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   573 ok       fit=  0.02 uniq=53 best=13.46 128.9s kinds=
+[adsfuzz] run   574 ok       fit=  0.17 uniq=53 best=13.46 132.5s kinds=
+[adsfuzz] run   575 ok       fit=  1.52 uniq=53 best=13.46 160.5s kinds=stuck,goal_not_reached
+[adsfuzz] run   576 ok       fit=  0.53 uniq=53 best=13.46 124.8s kinds=
+[adsfuzz] run   577 ok       fit=  3.03 uniq=53 best=13.46 130.2s kinds=mrm
+[adsfuzz] run   578 ok       fit=  0.03 uniq=53 best=13.46 145.7s kinds=
+[adsfuzz] run   579 ok       fit=  1.61 uniq=53 best=13.46 156.8s kinds=stuck,goal_not_reached
+[adsfuzz] run   580 ok       fit=  6.02 uniq=53 best=13.46 169.9s kinds=speeding,mrm,stuck,goal_not_reached
+[adsfuzz] run   581 ok       fit=  3.06 uniq=53 best=13.46 155.7s kinds=mrm
+[adsfuzz] run   582 ok       fit=  2.02 uniq=53 best=13.46 132.1s kinds=
+[adsfuzz] run   583 ok       fit=  0.10 uniq=53 best=13.46 146.6s kinds=
+[adsfuzz] run   584 ok       fit=  1.53 uniq=53 best=13.46 162.9s kinds=stuck,goal_not_reached
+[adsfuzz] run   585 ok       fit=  2.37 uniq=53 best=13.46 144.2s kinds=
+[adsfuzz] run   586 ok       fit=  1.55 uniq=53 best=13.46 161.0s kinds=stuck,goal_not_reached
+[adsfuzz] run   587 ok       fit=  4.53 uniq=53 best=13.46 166.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   588 ok       fit=  0.18 uniq=53 best=13.46 137.4s kinds=
+[adsfuzz] run   589 ok       fit=  1.53 uniq=53 best=13.46 166.3s kinds=stuck,goal_not_reached
+[adsfuzz] run   590 ok       fit=  3.27 uniq=53 best=13.46 125.9s kinds=mrm
+[adsfuzz] run   591 ok       fit=  1.53 uniq=53 best=13.46 168.7s kinds=stuck,goal_not_reached
+[adsfuzz] NEW failure 76f7a0b0be7a: ['mrm||', 'red_light||322', 'stuck||'] (run 000592)
+            選んだもの: ego: route 42, start 21.906 m | actors: Truck cruise | signals: ego green→red→red→red | seed 1866047939 | sensors: frame=sensor_kit_base_link.camera0/camera_link, dx=0.032, dy=-0.097, dz=-0.066 … | autoware: loc_error_warn_ellipse=1.236 | map: pcd_drop | environment: sun_elevation_deg=3.349, sun_azimuth_deg=5.386, sun_intensity_scale=0.764, fog_visibility_m=2198.586 …
+            変えた値: warn_ellipse_size 1.2→1.236, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.1392902596256706, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.4662606000678168, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.34252207595285966 ほか 4 件
+[adsfuzz] run   592 ok       fit=  8.69 uniq=54 best=13.46 169.1s kinds=red_light,mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure f8dcfc5309da: ['collision|vehicle|262'] (run 000593)
+            選んだもの: ego: route 14, start 11.289 m | actors: Pedestrian[stop], Bus[set_pose] | signals: ego green→red→green | seed 1340820071 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.014, dy=0.097, dz=0.026 … | autoware: loc_error_warn_ellipse=2.166 | map: speed_limit | environment: sun_elevation_deg=11.427, sun_azimuth_deg=167.054, sun_intensity_scale=0.842, fog_visibility_m=2839.627 …
+            変えた値: warn_ellipse_size 1.2→2.166, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.036402780206129456, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.11443894874879106, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.0739221260976062 ほか 4 件
+[adsfuzz] run   593 ok       fit= 12.95 uniq=55 best=13.46 108.3s kinds=collision
+[adsfuzz] run   594 ok       fit=  1.64 uniq=55 best=13.46 167.1s kinds=stuck,goal_not_reached
+[adsfuzz] run   595 ok       fit= 10.35 uniq=55 best=13.46 168.6s kinds=mrm,stuck,goal_not_reached,near_miss
+[adsfuzz] run   596 ok       fit=  0.27 uniq=55 best=13.46 129.3s kinds=
+[adsfuzz] run   597 ok       fit=  4.52 uniq=55 best=13.46 173.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   598 ok       fit=  4.62 uniq=55 best=13.46 168.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   599 ok       fit=  0.06 uniq=55 best=13.46 154.5s kinds=
+[adsfuzz] NEW failure 41563e37a531: ['hard_brake||97', 'mrm||'] (run 000600)
+            選んだもの: ego: route 56, start 15.576 m | actors: Pedestrian ped_cross | signals: ego green→green→green→yellow | seed 1489617907 | sensors: frame=sensor_kit_base_link.camera0/camera_link, dx=0.087, dy=0.028, dz=-0.003 … | autoware: normal_max_acc=1.224 | map: warp, drop_signal | environment: sun_elevation_deg=45.54, sun_azimuth_deg=34.852, sun_intensity_scale=0.547, fog_visibility_m=302.515 …
+            変えた値: normal.max_acc 1.0→1.224, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.19444714107533828, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.5909562341123271, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.2799079063062859 ほか 5 件
+[adsfuzz] run   600 ok       fit=  6.03 uniq=56 best=13.46 124.2s kinds=hard_brake,mrm
+[adsfuzz] run   601 ok       fit=  0.09 uniq=56 best=13.46 129.1s kinds=
+[adsfuzz] run   602 ok       fit=  3.04 uniq=56 best=13.46 124.7s kinds=mrm
+[adsfuzz] run   603 ok       fit=  1.55 uniq=56 best=13.46 169.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   604 ok       fit=  0.13 uniq=56 best=13.46 149.9s kinds=
+[adsfuzz] run   605 ok       fit=  4.54 uniq=56 best=13.46 172.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   606 ok       fit=  6.59 uniq=56 best=13.46 120.7s kinds=goal_not_reached,near_miss
+[adsfuzz] NEW failure c1e505cca2b7: ['mrm||', 'near_miss|pedestrian|', 'red_light||463'] (run 000608)
+            選んだもの: ego: route 14, start 17.834 m | actors: Pedestrian ped_cross | signals: ego green→red | seed 9087015 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=0.065, dy=-0.087, dz=-0.042 … | autoware: loc_error_warn_ellipse=2.788, ekf_pose_gate_dist=19.527 | map: pcd_shift, move_stop_line | environment: sun_elevation_deg=49.216, sun_azimuth_deg=286.125, sun_intensity_scale=0.593, fog_visibility_m=2975.462 …
+            変えた値: warn_ellipse_size 1.2→2.788, pose_gate_dist 49.5→19.527, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.11486306750244209, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.06981130650588077 ほか 6 件
+[adsfuzz] run   607 ok       fit= 13.30 uniq=57 best=13.46 146.8s kinds=mrm,red_light,near_miss
+[adsfuzz] run   608 ok       fit=  1.56 uniq=57 best=13.46 169.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   609 error    fit= -1.00 uniq=57 best=13.46 115.9s kinds=
+[adsfuzz] NEW failure f5008bc439bc: ['hard_brake||159', 'mrm||', 'stuck||'] (run 000610)
+            選んだもの: ego: route 37, start 18.197 m | actors: Car[despawn], Pedestrian[set_pose→set_pose→stop] | signals: ego yellow→yellow→red→green | seed 416001161 | sensors: frame=base_link.sensor_kit_base_link, dx=0.084, dy=0.073, dz=-0.084 … | autoware: limit_min_acc=-1.412, crosswalk_stop_dist_object=5.114 | map: warp | environment: sun_elevation_deg=-6.608, sun_azimuth_deg=175.858, sun_intensity_scale=0.903, fog_visibility_m=978.578 …
+            変えた値: limit.min_acc -2.5→-1.412, stop_position.stop_distance_from_object_preferred 3.0→5.114, base_link.sensor_kit_base_link.x 0.9→0.984, base_link.sensor_kit_base_link.y 0.0→0.073 ほか 5 件
+[adsfuzz] run   610 ok       fit=  7.56 uniq=58 best=13.46 173.3s kinds=hard_brake,mrm,stuck,goal_not_reached
+[adsfuzz] run   611 ok       fit=  2.73 uniq=58 best=13.46 127.8s kinds=goal_not_reached
+[adsfuzz] NEW failure b24f772469ce: ['collision|vehicle|148'] (run 000612)
+            選んだもの: ego: route 29, start 20.069 m | actors: Bus[despawn→speed→lane_change], Pedestrian ped_cross | signals: ego red→green→green | seed 7681387 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=0.087, dy=-0.005, dz=-0.011 … | autoware: max_vel=11.09, crosswalk_lost_timeout=1.541, loc_error_warn_ellipse=1.388 | map: pcd_shift, move_stop_line | environment: sun_elevation_deg=47.079, sun_azimuth_deg=146.515, sun_intensity_scale=1.081, fog_visibility_m=2812.072 …
+            変えた値: max_vel 16.67→11.09, common.lost_detection_timeout 1.0→1.541, warn_ellipse_size 1.2→1.388, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.13652748047442137 ほか 7 件
+[adsfuzz] run   612 ok       fit= 11.91 uniq=59 best=13.46  93.7s kinds=collision
+[adsfuzz] run   613 ok       fit=  1.58 uniq=59 best=13.46 165.0s kinds=stuck,goal_not_reached
+[adsfuzz] run   614 ok       fit=  1.53 uniq=59 best=13.46 173.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   615 ok       fit=  3.46 uniq=59 best=13.46 146.7s kinds=mrm
+[adsfuzz] run   616 ok       fit=  0.09 uniq=59 best=13.46 173.9s kinds=
+[adsfuzz] run   617 ok       fit=  0.04 uniq=59 best=13.46 119.3s kinds=
+[adsfuzz] run   618 ok       fit=  3.26 uniq=59 best=13.46 148.8s kinds=mrm
+[adsfuzz] run   619 ok       fit=  0.04 uniq=59 best=13.46 137.1s kinds=
+[adsfuzz] run   620 ok       fit=  4.15 uniq=59 best=13.46 165.0s kinds=mrm,goal_not_reached
+[adsfuzz] run   621 ok       fit=  4.51 uniq=59 best=13.46 183.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   622 ok       fit=  3.07 uniq=59 best=13.46 167.4s kinds=mrm
+[adsfuzz] NEW failure 91ee1c2b2d7d: ['collision|vehicle|49'] (run 000623)
+            選んだもの: ego: route 47, start 24.915 m | actors: Car cut_in, Truck violator, Truck violator | signals: ego green→yellow→green→red | seed 267007252 | sensors: frame=base_link.sensor_kit_base_link, dx=-0.007, dy=0.058, dz=-0.064 … | autoware: tl_enable_pass_judge=False, tl_stop_margin=0.386, aeb_use_pointcloud=False | map: speed_limit, move_stop_line | environment: sun_elevation_deg=-7.109, sun_azimuth_deg=173.222, sun_intensity_scale=0.451, fog_visibility_m=322.165 …
+            変えた値: traffic_light.enable_pass_judge True→False, traffic_light.stop_margin 0.0→0.386, use_pointcloud_data True→False, base_link.sensor_kit_base_link.x 0.9→0.893 ほか 7 件
+[adsfuzz] run   623 ok       fit= 12.87 uniq=60 best=13.46 110.7s kinds=collision
+[adsfuzz] run   624 ok       fit=  0.05 uniq=60 best=13.46 152.5s kinds=
+[adsfuzz] run   625 ok       fit=  5.16 uniq=60 best=13.46 178.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   626 ok       fit=  2.32 uniq=60 best=13.46 160.0s kinds=
+[adsfuzz] run   627 ok       fit=  0.73 uniq=60 best=13.46 177.4s kinds=goal_not_reached
+[adsfuzz] run   628 ok       fit=  0.09 uniq=60 best=13.46 144.0s kinds=
+[adsfuzz] run   629 ok       fit=  4.83 uniq=60 best=13.46 176.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   630 ok       fit=  3.11 uniq=60 best=13.46 161.2s kinds=mrm
+[adsfuzz] run   631 ok       fit=  0.75 uniq=60 best=13.46 140.4s kinds=
+[adsfuzz] run   632 ok       fit=  1.68 uniq=60 best=13.46 178.1s kinds=stuck,goal_not_reached
+[adsfuzz] run   633 ok       fit=  0.78 uniq=60 best=13.46 157.3s kinds=
+[adsfuzz] run   634 ok       fit=  0.13 uniq=60 best=13.46 142.8s kinds=
+[adsfuzz] run   635 ok       fit=  0.12 uniq=60 best=13.46 155.3s kinds=
+[adsfuzz] run   636 ok       fit=  2.42 uniq=60 best=13.46 134.3s kinds=
+[adsfuzz] run   637 ok       fit=  4.66 uniq=60 best=13.46 178.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   638 ok       fit=  3.09 uniq=60 best=13.46 150.2s kinds=mrm
+[adsfuzz] run   639 ok       fit=  1.59 uniq=60 best=13.46 189.2s kinds=stuck,goal_not_reached
+[adsfuzz] run   640 ok       fit=  2.06 uniq=60 best=13.46 138.6s kinds=
+[adsfuzz] NEW failure f7bfa1505eb7: ['hard_brake||231'] (run 000641)
+            選んだもの: ego: route 62, start 18.932 m | actors: Pedestrian ped_cross, Bus lead_brake | signals: ego green→yellow→yellow→yellow | seed 55597554 | sensors: frame=base_link.sensor_kit_base_link, dx=0.059, dy=0.1, dz=0.026 … | autoware: min_curve_velocity=3.937, lane_change_detect_lat_diff=0.523 | map: drop_signal, drop_signal | environment: sun_elevation_deg=36.408, sun_azimuth_deg=68.177, sun_intensity_scale=0.433, fog_visibility_m=735.145 …
+            変えた値: min_curve_velocity 2.0→3.937, lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound 0.29→0.523, base_link.sensor_kit_base_link.x 0.9→0.959, base_link.sensor_kit_base_link.y 0.0→0.1 ほか 6 件
+[adsfuzz] run   641 ok       fit=  3.13 uniq=61 best=13.46 167.1s kinds=hard_brake
+[adsfuzz] run   642 ok       fit=  1.89 uniq=61 best=13.46 185.1s kinds=stuck,goal_not_reached
+[adsfuzz] run   643 ok       fit=  1.60 uniq=61 best=13.46 184.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   644 ok       fit=  0.05 uniq=61 best=13.46 168.6s kinds=
+[adsfuzz] run   645 ok       fit=  0.53 uniq=61 best=13.46 153.1s kinds=
+[adsfuzz] run   646 ok       fit=  4.57 uniq=61 best=13.46 180.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   647 ok       fit=  0.45 uniq=61 best=13.46 155.6s kinds=
+[adsfuzz] NEW failure cf6b860e24c0: ['hard_brake||227', 'mrm||'] (run 000648)
+            選んだもの: ego: route 38, start 11.75 m | actors: Car lead_brake | signals: ego yellow→yellow→green | seed 1201693157 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.03, dy=-0.055, dz=-0.059 … | autoware: tl_enable_pass_judge=True | map: warp | environment: sun_elevation_deg=35.496, sun_azimuth_deg=25.344, sun_intensity_scale=0.387, fog_visibility_m=1259.806 …
+            変えた値: sensor_kit_base_link.gnss_link.x -0.1→-0.07, sensor_kit_base_link.gnss_link.y 0.0→-0.055, sensor_kit_base_link.gnss_link.z -0.2→-0.259, sensor_kit_base_link.gnss_link.roll 0.0→0.001 ほか 3 件
+[adsfuzz] run   648 ok       fit=  6.54 uniq=62 best=13.46 146.0s kinds=hard_brake,mrm,goal_not_reached
+[adsfuzz] run   649 ok       fit=  4.87 uniq=62 best=13.46 180.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure e5a2c174551f: ['collision|pedestrian|453'] (run 000650)
+            選んだもの: ego: route 40, start 23.057 m | actors: Car violator, Pedestrian ped_cross | signals: ego green | seed 579976335 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.03, dy=-0.061, dz=0.095 … | autoware: obstacle_stop_margin=1.99, limit_min_acc=-1.964, tl_stop_margin=2.975 | map: move_stop_line, speed_limit | environment: sun_elevation_deg=72.619, sun_azimuth_deg=261.756, sun_intensity_scale=0.954, fog_visibility_m=1442.331 …
+            変えた値: stop_planning.stop_margin 5.0→1.99, limit.min_acc -2.5→-1.964, traffic_light.stop_margin 0.0→2.975, sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.03 ほか 7 件
+[adsfuzz] run   650 ok       fit= 13.45 uniq=63 best=13.46 127.2s kinds=collision
+[adsfuzz] NEW failure 2220c8b43664: ['hard_brake||140', 'mrm||', 'stuck||'] (run 000651)
+            選んだもの: ego: route 39, start 24.582 m | actors: Motorcycle[despawn] | signals: ego green→green→green→yellow | seed 1674430280 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.059, dy=0.012, dz=0.086 … | autoware: tl_yellow_lamp_period=2.955 | map: speed_limit, pcd_drop | environment: sun_elevation_deg=7.183, sun_azimuth_deg=117.055, sun_intensity_scale=1.113, fog_visibility_m=1304.736 …
+            変えた値: traffic_light.yellow_lamp_period 2.75→2.955, sensor_kit_base_link.gnss_link.x -0.1→-0.041, sensor_kit_base_link.gnss_link.y 0.0→0.012, sensor_kit_base_link.gnss_link.z -0.2→-0.114 ほか 5 件
+[adsfuzz] run   651 ok       fit=  7.36 uniq=64 best=13.46 173.8s kinds=hard_brake,mrm,stuck,goal_not_reached
+[adsfuzz] run   652 ok       fit=  1.56 uniq=64 best=13.46 183.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   653 ok       fit=  4.09 uniq=64 best=13.46 144.2s kinds=mrm
+[adsfuzz] run   654 ok       fit=  1.55 uniq=64 best=13.46 178.8s kinds=stuck,goal_not_reached
+[adsfuzz] run   655 ok       fit=  0.05 uniq=64 best=13.46 152.2s kinds=
+[adsfuzz] run   656 ok       fit=  0.65 uniq=64 best=13.46 134.8s kinds=goal_not_reached
+[adsfuzz] NEW failure 47f56fe453de: ['collision|vehicle|3001271'] (run 000657)
+            選んだもの: ego: route 28, start 11.11 m | actors: Bus cruise, Pedestrian[stop], Truck static_obstacle | signals: ego red | seed 76077613 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.041, dy=-0.079, dz=-0.04 … | autoware: tl_yellow_lamp_period=3.452, tl_stop_margin=1.869, crosswalk_lost_timeout=2.522 | map: pcd_drop, move_stop_line | environment: sun_elevation_deg=57.704, sun_azimuth_deg=142.446, sun_intensity_scale=0.691, fog_visibility_m=1961.516 …
+            変えた値: traffic_light.yellow_lamp_period 2.75→3.452, traffic_light.stop_margin 0.0→1.869, common.lost_detection_timeout 1.0→2.522, sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.041 ほか 7 件
+[adsfuzz] run   657 ok       fit= 12.00 uniq=65 best=13.46 110.3s kinds=collision
+[adsfuzz] run   658 ok       fit=  3.04 uniq=65 best=13.46 133.5s kinds=mrm
+[adsfuzz] run   659 ok       fit=  0.01 uniq=65 best=13.46 150.9s kinds=
+[adsfuzz] run   660 ok       fit=  4.53 uniq=65 best=13.46 183.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   661 ok       fit=  1.55 uniq=65 best=13.46 185.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   662 ok       fit=  4.54 uniq=65 best=13.46 188.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   663 ok       fit=  0.09 uniq=65 best=13.46 141.0s kinds=
+[adsfuzz] run   664 ok       fit=  3.05 uniq=65 best=13.46 156.1s kinds=mrm
+[adsfuzz] run   665 ok       fit=  5.19 uniq=65 best=13.46 144.9s kinds=mrm
+[adsfuzz] run   666 ok       fit=  0.26 uniq=65 best=13.46 156.5s kinds=
+[adsfuzz] run   667 ok       fit=  3.05 uniq=65 best=13.46 180.7s kinds=goal_not_reached
+[adsfuzz] run   668 ok       fit=  0.71 uniq=65 best=13.46 143.9s kinds=
+[adsfuzz] run   669 ok       fit=  3.46 uniq=65 best=13.46 181.7s kinds=mrm
+[adsfuzz] run   670 ok       fit=  3.16 uniq=65 best=13.46 150.8s kinds=mrm
+[adsfuzz] run   671 ok       fit=  9.40 uniq=65 best=13.46 195.7s kinds=mrm,stuck,goal_not_reached,near_miss
+[adsfuzz] run   672 ok       fit=  4.55 uniq=65 best=13.46 190.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure ecc82e0a6132: ['red_light||517'] (run 000673)
+            選んだもの: ego: route 50, start 23.318 m | actors: Pedestrian ped_cross | signals: ego green→red→red→red | seed 1102702962 | sensors: frame=base_link.sensor_kit_base_link, dx=0.083, dy=-0.038, dz=-0.058 … | autoware: tl_enable_pass_judge=False, tl_yellow_lamp_period=1.01 | map: drop_signal | environment: sun_elevation_deg=31.617, sun_azimuth_deg=254.806, sun_intensity_scale=0.988, fog_visibility_m=907.477 …
+            変えた値: traffic_light.enable_pass_judge True→False, traffic_light.yellow_lamp_period 2.75→1.01, base_link.sensor_kit_base_link.x 0.9→0.983, base_link.sensor_kit_base_link.y 0.0→-0.038 ほか 5 件
+[adsfuzz] run   673 ok       fit=  4.89 uniq=66 best=13.46 140.5s kinds=red_light,goal_not_reached
+[adsfuzz] NEW failure ba02cf02ed1a: ['speeding||3001271'] (run 000674)
+            選んだもの: ego: route 28, start 8.174 m | actors: Car cut_in | signals: ego green | seed 1753877650 | sensors: frame=base_link.sensor_kit_base_link, dx=-0.074, dy=0.068, dz=-0.028 … | autoware: crosswalk_stop_dist_object=5.327 | map: move_stop_line | environment: sun_elevation_deg=54.309, sun_azimuth_deg=193.077, sun_intensity_scale=0.559, fog_visibility_m=2499.881 …
+            変えた値: stop_position.stop_distance_from_object_preferred 3.0→5.327, base_link.sensor_kit_base_link.x 0.9→0.826, base_link.sensor_kit_base_link.y 0.0→0.068, base_link.sensor_kit_base_link.z 2.0→1.972 ほか 4 件
+[adsfuzz] run   674 ok       fit=  1.22 uniq=67 best=13.46 185.7s kinds=speeding
+[adsfuzz] run   675 ok       fit=  4.57 uniq=67 best=13.46 184.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   676 ok       fit=  4.65 uniq=67 best=13.46 184.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   677 ok       fit=  1.52 uniq=67 best=13.46 189.0s kinds=stuck,goal_not_reached
+[adsfuzz] run   678 ok       fit=  0.54 uniq=67 best=13.46 163.8s kinds=goal_not_reached
+[adsfuzz] run   679 ok       fit=  4.58 uniq=67 best=13.46 196.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   680 ok       fit=  0.11 uniq=67 best=13.46 147.1s kinds=
+[adsfuzz] run   681 ok       fit=  0.06 uniq=67 best=13.46 153.9s kinds=
+[adsfuzz] run   682 ok       fit=  3.15 uniq=67 best=13.46 139.9s kinds=mrm
+[adsfuzz] run   683 ok       fit=  1.53 uniq=67 best=13.46 191.3s kinds=stuck,goal_not_reached
+[adsfuzz] run   684 ok       fit=  3.04 uniq=67 best=13.46 140.0s kinds=mrm
+[adsfuzz] run   685 ok       fit=  0.49 uniq=67 best=13.46 172.6s kinds=
+[adsfuzz] run   686 ok       fit=  0.09 uniq=67 best=13.46 167.1s kinds=
+[adsfuzz] run   687 ok       fit=  4.71 uniq=67 best=13.46 200.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 6ca42a17ebd9: ['near_miss|pedestrian|'] (run 000688)
+            選んだもの: ego: route 4, start 19.527 m | actors: Pedestrian ped_cross, Pedestrian[speed→set_pose] | signals: ego red | seed 182234303 | sensors: frame=sensor_kit_base_link.tamagawa/imu_link, dx=0.031, dy=-0.076, dz=0.073 … | autoware: max_vel=7.563, ekf_pose_gate_dist=78.768 | map: pcd_shift | environment: sun_elevation_deg=61.407, sun_azimuth_deg=299.231, sun_intensity_scale=0.736, fog_visibility_m=2751.869 …
+            変えた値: max_vel 16.67→7.563, pose_gate_dist 49.5→78.768, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.03063657432516015, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.07642057296822409 ほか 5 件
+[adsfuzz] run   688 ok       fit=  6.64 uniq=68 best=13.46 145.0s kinds=goal_not_reached,near_miss
+[adsfuzz] run   689 ok       fit=  3.51 uniq=68 best=13.46 160.2s kinds=mrm
+[adsfuzz] run   690 ok       fit=  0.31 uniq=68 best=13.46 197.8s kinds=
+[adsfuzz] run   691 ok       fit=  4.51 uniq=68 best=13.46 201.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   692 ok       fit=  0.64 uniq=68 best=13.46 172.7s kinds=
+[adsfuzz] run   693 ok       fit=  4.68 uniq=68 best=13.46 188.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   694 ok       fit=  3.77 uniq=68 best=13.46 178.0s kinds=mrm
+[adsfuzz] NEW failure 2de1cc55800d: ['hard_brake||281', 'mrm||', 'near_miss|pedestrian|', 'red_light||454'] (run 000695)
+            選んだもの: ego: route 36, start 15.307 m | actors: Pedestrian ped_cross | signals: ego green→red | seed 328387446 | sensors: frame=sensor_kit_base_link.gnss_link, dx=-0.081, dy=0.027, dz=-0.021 … | autoware: tl_yellow_lamp_period=4.429, ekf_pose_gate_dist=78.306 | map: warp, pcd_shift | environment: sun_elevation_deg=55.927, sun_azimuth_deg=40.046, sun_intensity_scale=0.883, fog_visibility_m=1338.112 …
+            変えた値: traffic_light.yellow_lamp_period 2.75→4.429, pose_gate_dist 49.5→78.306, sensor_kit_base_link.gnss_link.x -0.1→-0.181, sensor_kit_base_link.gnss_link.y 0.0→0.027 ほか 6 件
+[adsfuzz] run   695 ok       fit= 16.00 uniq=69 best=16.00 158.7s kinds=red_light,hard_brake,mrm,near_miss
+[adsfuzz] run   696 ok       fit=  0.12 uniq=69 best=16.00 187.0s kinds=
+[adsfuzz] run   697 ok       fit=  0.08 uniq=69 best=16.00 142.0s kinds=
+[adsfuzz] run   698 ok       fit=  0.13 uniq=69 best=16.00 157.6s kinds=
+[adsfuzz] run   699 ok       fit=  0.06 uniq=69 best=16.00 172.0s kinds=
+[adsfuzz] run   700 ok       fit=  0.02 uniq=69 best=16.00 158.8s kinds=
+[adsfuzz] run   701 ok       fit=  4.93 uniq=69 best=16.00 200.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure bd7b7743be01: ['mrm||', 'near_miss|pedestrian|', 'stuck||'] (run 000702)
+            選んだもの: ego: route 41, start 14.866 m | actors: Pedestrian[stop→walk_to], Pedestrian[stop→follow_trajectory→walk_to], Pedestrian ped_cross | signals: ego green→green→green | seed 1851613700 | sensors: frame=base_link.sensor_kit_base_link, dx=0.073, dy=0.073, dz=-0.093 … | autoware: loc_error_warn_ellipse=2.452, min_curve_velocity=2.488, max_vel=4.136 | map: warp | environment: sun_elevation_deg=80.326, sun_azimuth_deg=210.406, sun_intensity_scale=0.912, fog_visibility_m=2967.469 …
+            変えた値: warn_ellipse_size 1.2→2.452, min_curve_velocity 2.0→2.488, max_vel 16.67→4.136, base_link.sensor_kit_base_link.x 0.9→0.973 ほか 6 件
+[adsfuzz] run   702 ok       fit= 10.91 uniq=70 best=16.00 192.8s kinds=mrm,stuck,goal_not_reached,near_miss
+[adsfuzz] run   703 ok       fit=  3.03 uniq=70 best=16.00 175.8s kinds=mrm
+[adsfuzz] run   704 ok       fit=  0.08 uniq=70 best=16.00 171.2s kinds=
+[adsfuzz] run   705 ok       fit=  4.70 uniq=70 best=16.00 200.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   706 ok       fit=  1.56 uniq=70 best=16.00 212.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   707 ok       fit=  0.02 uniq=70 best=16.00 172.1s kinds=
+[adsfuzz] run   708 ok       fit=  4.59 uniq=70 best=16.00 213.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   709 ok       fit=  1.69 uniq=70 best=16.00 208.2s kinds=stuck,goal_not_reached
+[adsfuzz] run   710 ok       fit=  6.59 uniq=70 best=16.00 214.6s kinds=hard_brake,mrm,goal_not_reached
+[adsfuzz] run   711 ok       fit=  0.86 uniq=70 best=16.00 212.3s kinds=goal_not_reached
+[adsfuzz] run   712 ok       fit=  0.67 uniq=70 best=16.00 166.5s kinds=
+[adsfuzz] run   713 ok       fit=  0.03 uniq=70 best=16.00 167.3s kinds=
+[adsfuzz] run   714 ok       fit=  0.04 uniq=70 best=16.00 142.3s kinds=
+[adsfuzz] run   715 ok       fit=  1.00 uniq=70 best=16.00 135.0s kinds=goal_not_reached
+[adsfuzz] run   716 ok       fit=  4.71 uniq=70 best=16.00 198.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   717 ok       fit=  0.03 uniq=70 best=16.00 159.1s kinds=
+[adsfuzz] run   718 ok       fit=  4.52 uniq=70 best=16.00 186.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   719 ok       fit=  0.13 uniq=70 best=16.00 170.8s kinds=
+[adsfuzz] run   720 ok       fit=  0.97 uniq=70 best=16.00 132.7s kinds=goal_not_reached
+[adsfuzz] run   721 ok       fit=  2.42 uniq=70 best=16.00 197.1s kinds=stuck,goal_not_reached
+[adsfuzz] run   722 ok       fit=  0.16 uniq=70 best=16.00 164.9s kinds=
+[adsfuzz] run   723 ok       fit=  9.23 uniq=70 best=16.00 207.2s kinds=mrm,stuck,goal_not_reached,near_miss
+[adsfuzz] run   724 ok       fit=  1.56 uniq=70 best=16.00 214.8s kinds=stuck,goal_not_reached
+[adsfuzz] run   725 ok       fit=  6.67 uniq=70 best=16.00 206.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   726 ok       fit=  1.54 uniq=70 best=16.00 200.8s kinds=stuck,goal_not_reached
+[adsfuzz] run   727 ok       fit=  0.41 uniq=70 best=16.00 156.8s kinds=
+[adsfuzz] run   728 ok       fit=  0.05 uniq=70 best=16.00 156.2s kinds=
+[adsfuzz] run   729 ok       fit=  0.05 uniq=70 best=16.00 158.6s kinds=
+[adsfuzz] run   730 ok       fit=  1.42 uniq=70 best=16.00 137.8s kinds=
+[adsfuzz] run   731 ok       fit=  4.54 uniq=70 best=16.00 204.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   732 ok       fit=  4.86 uniq=70 best=16.00 222.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   733 ok       fit=  4.59 uniq=70 best=16.00 204.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   734 ok       fit=  0.29 uniq=70 best=16.00 174.8s kinds=
+[adsfuzz] run   735 ok       fit=  3.06 uniq=70 best=16.00 195.4s kinds=mrm
+[adsfuzz] run   736 ok       fit=  0.30 uniq=70 best=16.00 197.8s kinds=
+[adsfuzz] run   737 ok       fit=  3.49 uniq=70 best=16.00 165.2s kinds=mrm
+[adsfuzz] run   738 ok       fit=  1.53 uniq=70 best=16.00 201.9s kinds=stuck,goal_not_reached
+[adsfuzz] run   739 ok       fit=  3.25 uniq=70 best=16.00 180.1s kinds=mrm
+[adsfuzz] run   740 ok       fit=  0.16 uniq=70 best=16.00 159.8s kinds=
+[adsfuzz] run   741 ok       fit=  4.86 uniq=70 best=16.00 199.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   742 ok       fit=  4.68 uniq=70 best=16.00 205.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   743 ok       fit=  3.17 uniq=70 best=16.00 173.0s kinds=mrm
+[adsfuzz] run   744 ok       fit=  1.64 uniq=70 best=16.00 200.9s kinds=stuck,goal_not_reached
+[adsfuzz] run   745 ok       fit=  0.10 uniq=70 best=16.00 158.0s kinds=
+[adsfuzz] run   746 ok       fit=  0.07 uniq=70 best=16.00 159.0s kinds=
+[adsfuzz] NEW failure 4a3d6ae286e1: ['collision|vehicle|165'] (run 000747)
+            選んだもの: ego: route 9, start 3.269 m | actors: Pedestrian ped_cross, Bus[follow_trajectory], Motorcycle lead_brake | signals: ego green | seed 1653059740 | sensors: frame=base_link.sensor_kit_base_link, dx=-0.026, dy=-0.015, dz=-0.002 … | autoware: limit_min_acc=-2.224, crosswalk_lost_timeout=0.175, min_curve_velocity=1.014 | map: speed_limit | environment: sun_elevation_deg=80.414, sun_azimuth_deg=342.454, sun_intensity_scale=0.529, fog_visibility_m=780.028 …
+            変えた値: limit.min_acc -2.5→-2.224, common.lost_detection_timeout 1.0→0.175, min_curve_velocity 2.0→1.014, base_link.sensor_kit_base_link.x 0.9→0.874 ほか 6 件
+[adsfuzz] run   747 ok       fit= 12.00 uniq=71 best=16.00 125.7s kinds=collision
+[adsfuzz] run   748 ok       fit=  3.02 uniq=71 best=16.00 185.6s kinds=mrm
+[adsfuzz] NEW failure 158f0fbce298: ['hard_brake||176', 'near_miss|vehicle|', 'stuck||'] (run 000749)
+            選んだもの: ego: route 8, start 5.663 m | actors: Car[speed→drive_to→follow_trajectory] | signals: ego yellow | seed 1520061549 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.021, dy=-0.09, dz=0.017 … | autoware: tl_yellow_lamp_period=1.362 | map: move_stop_line, pcd_shift | environment: sun_elevation_deg=52.103, sun_azimuth_deg=259.017, sun_intensity_scale=0.876, fog_visibility_m=1326.244 …
+            変えた値: traffic_light.yellow_lamp_period 2.75→1.362, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.029408299440575353, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.0725891533377332, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.08328369841125094 ほか 5 件
+[adsfuzz] run   749 ok       fit= 10.23 uniq=72 best=16.00 200.1s kinds=hard_brake,stuck,goal_not_reached,near_miss
+[adsfuzz] run   750 ok       fit=  4.54 uniq=72 best=16.00 197.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   751 ok       fit=  4.69 uniq=72 best=16.00 199.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   752 ok       fit=  0.21 uniq=72 best=16.00 160.1s kinds=
+[adsfuzz] run   753 ok       fit=  0.06 uniq=72 best=16.00 156.7s kinds=
+[adsfuzz] run   754 ok       fit=  4.54 uniq=72 best=16.00 194.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   755 ok       fit=  3.09 uniq=72 best=16.00 167.1s kinds=mrm
+[adsfuzz] run   756 ok       fit=  0.07 uniq=72 best=16.00 171.8s kinds=
+[adsfuzz] run   757 ok       fit=  3.01 uniq=72 best=16.00 165.9s kinds=mrm
+[adsfuzz] run   758 ok       fit=  0.05 uniq=72 best=16.00 156.2s kinds=
+[adsfuzz] run   759 ok       fit=  3.06 uniq=72 best=16.00 169.0s kinds=mrm
+[adsfuzz] run   760 ok       fit=  0.02 uniq=72 best=16.00 162.2s kinds=
+[adsfuzz] run   761 ok       fit=  3.04 uniq=72 best=16.00 161.8s kinds=mrm
+[adsfuzz] run   762 ok       fit=  0.20 uniq=72 best=16.00 164.4s kinds=
+[adsfuzz] run   763 ok       fit=  3.72 uniq=72 best=16.00 153.7s kinds=mrm
+[adsfuzz] run   764 ok       fit=  0.03 uniq=72 best=16.00 165.4s kinds=
+[adsfuzz] run   765 ok       fit=  9.32 uniq=72 best=16.00 162.4s kinds=mrm,near_miss
+[adsfuzz] run   766 ok       fit=  3.46 uniq=72 best=16.00 171.7s kinds=mrm
+[adsfuzz] run   767 ok       fit=  1.74 uniq=72 best=16.00 202.3s kinds=stuck,goal_not_reached
+[adsfuzz] run   768 ok       fit=  0.12 uniq=72 best=16.00 182.8s kinds=
+[adsfuzz] run   769 ok       fit=  3.01 uniq=72 best=16.00 188.5s kinds=mrm
+[adsfuzz] run   770 ok       fit=  1.61 uniq=72 best=16.00 186.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   771 ok       fit=  1.52 uniq=72 best=16.00 192.3s kinds=stuck,goal_not_reached
+[adsfuzz] run   772 ok       fit=  3.09 uniq=72 best=16.00 129.1s kinds=mrm
+[adsfuzz] run   773 ok       fit=  0.05 uniq=72 best=16.00 134.7s kinds=
+[adsfuzz] run   774 error    fit= -1.00 uniq=72 best=16.00 115.8s kinds=
+[adsfuzz] run   775 ok       fit=  0.29 uniq=72 best=16.00 140.0s kinds=
+[adsfuzz] run   776 ok       fit=  4.56 uniq=72 best=16.00 179.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   777 ok       fit=  0.12 uniq=72 best=16.00 161.1s kinds=
+[adsfuzz] NEW failure 78a4e7d68168: ['hard_brake||38', 'mrm||'] (run 000778)
+            選んだもの: ego: route 59, start 22.316 m | actors: Car violator | signals: ego green | seed 60406872 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=0.067, dy=0.008, dz=0.077 … | autoware: crosswalk_stop_dist_object=4.049, limit_min_acc=-2.145, tl_yellow_lamp_period=1.228 | map: move_stop_line | environment: sun_elevation_deg=65.438, sun_azimuth_deg=249.988, sun_intensity_scale=0.451, fog_visibility_m=560.679 …
+            変えた値: stop_position.stop_distance_from_object_preferred 3.0→4.049, limit.min_acc -2.5→-2.145, traffic_light.yellow_lamp_period 2.75→1.228, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.1165442744723204 ほか 6 件
+[adsfuzz] run   778 ok       fit=  6.51 uniq=73 best=16.00 140.2s kinds=mrm,hard_brake
+[adsfuzz] run   779 ok       fit=  0.06 uniq=73 best=16.00 172.5s kinds=
+[adsfuzz] run   780 ok       fit=  5.01 uniq=73 best=16.00 170.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   781 ok       fit=  4.57 uniq=73 best=16.00 181.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   782 ok       fit=  2.06 uniq=73 best=16.00 177.8s kinds=stuck,goal_not_reached
+[adsfuzz] run   783 ok       fit=  0.17 uniq=73 best=16.00 143.1s kinds=
+[adsfuzz] run   784 ok       fit=  3.03 uniq=73 best=16.00 136.4s kinds=mrm
+[adsfuzz] run   785 ok       fit=  4.58 uniq=73 best=16.00 183.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   786 ok       fit=  6.75 uniq=73 best=16.00 196.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   787 ok       fit=  0.04 uniq=73 best=16.00 143.4s kinds=
+[adsfuzz] run   788 ok       fit=  6.11 uniq=73 best=16.00 170.7s kinds=mrm,goal_not_reached
+[adsfuzz] run   789 ok       fit=  0.03 uniq=73 best=16.00 153.4s kinds=
+[adsfuzz] run   790 ok       fit=  0.07 uniq=73 best=16.00 134.2s kinds=
+[adsfuzz] run   791 ok       fit=  1.54 uniq=73 best=16.00 172.0s kinds=stuck,goal_not_reached
+[adsfuzz] run   792 ok       fit=  0.06 uniq=73 best=16.00 129.8s kinds=
+[adsfuzz] run   793 ok       fit=  1.13 uniq=73 best=16.00 157.4s kinds=goal_not_reached
+[adsfuzz] run   794 ok       fit=  3.78 uniq=73 best=16.00 144.4s kinds=mrm
+[adsfuzz] run   795 ok       fit=  4.67 uniq=73 best=16.00 184.0s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   796 ok       fit=  3.09 uniq=73 best=16.00 173.3s kinds=mrm
+[adsfuzz] run   797 ok       fit=  3.07 uniq=73 best=16.00 159.3s kinds=mrm
+[adsfuzz] run   798 ok       fit=  0.14 uniq=73 best=16.00 173.6s kinds=
+[adsfuzz] run   799 ok       fit=  4.61 uniq=73 best=16.00 201.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   800 ok       fit=  4.55 uniq=73 best=16.00 180.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   801 ok       fit=  0.16 uniq=73 best=16.00 146.8s kinds=
+[adsfuzz] run   802 ok       fit=  0.01 uniq=73 best=16.00 156.4s kinds=
+[adsfuzz] run   803 ok       fit=  4.55 uniq=73 best=16.00 180.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   804 ok       fit=  0.30 uniq=73 best=16.00 150.3s kinds=
+[adsfuzz] run   805 ok       fit=  4.55 uniq=73 best=16.00 171.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   806 ok       fit=  0.25 uniq=73 best=16.00 124.9s kinds=
+[adsfuzz] run   807 ok       fit=  3.42 uniq=73 best=16.00 132.0s kinds=mrm
+[adsfuzz] run   808 ok       fit=  0.03 uniq=73 best=16.00 125.5s kinds=
+[adsfuzz] run   809 ok       fit=  0.25 uniq=73 best=16.00 129.4s kinds=
+[adsfuzz] run   810 ok       fit=  1.52 uniq=73 best=16.00 170.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   811 ok       fit=  4.80 uniq=73 best=16.00 173.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 3495b0bbfcd7: ['red_light||507'] (run 000812)
+            選んだもの: ego: route 39, start 8.276 m | actors: Motorcycle[follow_lane→drive_straight], Pedestrian ped_cross | signals: ego green→yellow→red→green | seed 1633131007 | sensors: frame=sensor_kit_base_link.tamagawa/imu_link, dx=0.013, dy=-0.041, dz=0.088 … | autoware: aeb_use_pointcloud=False | map: warp | environment: sun_elevation_deg=70.513, sun_azimuth_deg=166.847, sun_intensity_scale=0.338, fog_visibility_m=1093.788 …
+            変えた値: use_pointcloud_data True→False, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.013288467696678158, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.040600620440486825, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.08755110903688437 ほか 4 件
+[adsfuzz] run   812 ok       fit=  5.02 uniq=74 best=16.00 137.4s kinds=red_light,goal_not_reached
+[adsfuzz] run   813 ok       fit=  4.55 uniq=74 best=16.00 176.3s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   814 ok       fit=  4.54 uniq=74 best=16.00 167.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   815 ok       fit=  0.73 uniq=74 best=16.00 153.4s kinds=
+[adsfuzz] run   816 ok       fit=  0.62 uniq=74 best=16.00 152.9s kinds=
+[adsfuzz] run   817 ok       fit=  0.68 uniq=74 best=16.00 113.0s kinds=goal_not_reached
+[adsfuzz] run   818 rejected fit= -1.00 uniq=74 best=16.00 375.7s kinds=
+[adsfuzz] run   819 ok       fit=  1.99 uniq=74 best=16.00 172.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   820 ok       fit=  1.62 uniq=74 best=16.00 192.5s kinds=stuck,goal_not_reached
+[adsfuzz] NEW failure 3bfd6b03f419: ['collision|vehicle|3001097'] (run 000821)
+            選んだもの: ego: route 25, start 15.66 m | actors: Pedestrian[stop→follow_trajectory], Truck[set_pose] | signals: ego green→yellow→red→red | seed 13880334 | sensors: frame=sensor_kit_base_link.tamagawa/imu_link, dx=-0.064, dy=-0.074, dz=-0.096 … | autoware: ekf_pose_gate_dist=21.106 | map: pcd_drop, pcd_drop | environment: sun_elevation_deg=-2.19, sun_azimuth_deg=156.353, sun_intensity_scale=0.827, fog_visibility_m=634.958 …
+            変えた値: pose_gate_dist 49.5→21.106, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.06436474441915771, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.07378569758220949, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> -0.09596809824576379 ほか 5 件
+[adsfuzz] run   821 ok       fit= 12.00 uniq=75 best=16.00 113.9s kinds=collision
+[adsfuzz] run   822 ok       fit=  3.04 uniq=75 best=16.00 126.3s kinds=mrm
+[adsfuzz] run   823 ok       fit=  0.04 uniq=75 best=16.00 146.8s kinds=
+[adsfuzz] run   824 ok       fit=  3.02 uniq=75 best=16.00 142.7s kinds=mrm
+[adsfuzz] run   825 ok       fit=  4.62 uniq=75 best=16.00 189.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   826 ok       fit=  4.52 uniq=75 best=16.00 184.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   827 ok       fit=  0.11 uniq=75 best=16.00 187.2s kinds=
+[adsfuzz] run   828 ok       fit=  4.78 uniq=75 best=16.00 200.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   829 ok       fit=  0.30 uniq=75 best=16.00 147.5s kinds=
+[adsfuzz] run   830 ok       fit=  4.75 uniq=75 best=16.00 174.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   831 ok       fit=  3.66 uniq=75 best=16.00 166.0s kinds=mrm,goal_not_reached
+[adsfuzz] run   832 ok       fit=  0.23 uniq=75 best=16.00 149.8s kinds=
+[adsfuzz] run   833 ok       fit=  1.00 uniq=75 best=16.00 141.1s kinds=goal_not_reached
+[adsfuzz] run   834 error    fit= -1.00 uniq=75 best=16.00 115.4s kinds=
+[adsfuzz] run   835 ok       fit=  1.21 uniq=75 best=16.00 137.0s kinds=goal_not_reached
+[adsfuzz] run   836 ok       fit=  4.52 uniq=75 best=16.00 186.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   837 ok       fit=  4.53 uniq=75 best=16.00 192.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   838 ok       fit=  4.80 uniq=75 best=16.00 183.8s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   839 ok       fit=  1.59 uniq=75 best=16.00 190.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   840 ok       fit=  0.70 uniq=75 best=16.00 159.3s kinds=
+[adsfuzz] run   841 ok       fit=  1.70 uniq=75 best=16.00 186.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   842 ok       fit=  0.08 uniq=75 best=16.00 168.2s kinds=
+[adsfuzz] run   843 ok       fit=  4.54 uniq=75 best=16.00 189.4s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   844 ok       fit=  1.78 uniq=75 best=16.00 193.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   845 ok       fit=  0.17 uniq=75 best=16.00 139.2s kinds=
+[adsfuzz] run   846 ok       fit=  3.92 uniq=75 best=16.00 153.7s kinds=mrm,goal_not_reached
+[adsfuzz] run   847 ok       fit=  4.54 uniq=75 best=16.00 188.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   848 error    fit= -1.00 uniq=75 best=16.00 129.0s kinds=
+[adsfuzz] run   849 ok       fit=  0.14 uniq=75 best=16.00 135.6s kinds=
+[adsfuzz] run   850 ok       fit=  5.58 uniq=75 best=16.00 192.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   851 ok       fit=  3.03 uniq=75 best=16.00 139.6s kinds=mrm
+[adsfuzz] run   852 ok       fit=  6.14 uniq=75 best=16.00 138.8s kinds=near_miss
+[adsfuzz] NEW failure e2ec29ddcb80: ['hard_brake||54', 'mrm||', 'stuck||'] (run 000853)
+            選んだもの: ego: route 47, start 8.301 m | actors: Pedestrian[stop→set_pose→walk_to] | signals: ego green→yellow | seed 856371566 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.044, dy=-0.091, dz=-0.077 … | autoware: min_curve_velocity=2.218 | map: speed_limit | environment: sun_elevation_deg=43.525, sun_azimuth_deg=341.857, sun_intensity_scale=0.331, fog_visibility_m=1944.146 …
+            変えた値: min_curve_velocity 2.0→2.218, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.006082028277536497, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.07320030507838692, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.1768870968929864 ほか 4 件
+[adsfuzz] run   853 ok       fit=  7.55 uniq=76 best=16.00 162.5s kinds=hard_brake,mrm,stuck,goal_not_reached
+[adsfuzz] run   854 ok       fit=  0.04 uniq=76 best=16.00 148.6s kinds=
+[adsfuzz] run   855 ok       fit=  0.89 uniq=76 best=16.00 124.9s kinds=goal_not_reached
+[adsfuzz] run   856 ok       fit=  3.08 uniq=76 best=16.00 149.1s kinds=mrm
+[adsfuzz] run   857 ok       fit=  0.03 uniq=76 best=16.00 118.7s kinds=
+[adsfuzz] run   858 ok       fit=  4.82 uniq=76 best=16.00 166.6s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   859 ok       fit=  3.59 uniq=76 best=16.00 135.9s kinds=mrm
+[adsfuzz] run   860 ok       fit=  0.06 uniq=76 best=16.00 139.3s kinds=
+[adsfuzz] run   861 ok       fit=  3.06 uniq=76 best=16.00 125.2s kinds=mrm
+[adsfuzz] run   862 ok       fit=  0.15 uniq=76 best=16.00 160.5s kinds=
+[adsfuzz] run   863 ok       fit= 12.75 uniq=76 best=16.00  99.0s kinds=collision
+[adsfuzz] run   864 ok       fit=  4.58 uniq=76 best=16.00 167.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   865 ok       fit=  0.08 uniq=76 best=16.00 141.1s kinds=
+[adsfuzz] run   866 ok       fit=  0.01 uniq=76 best=16.00 135.0s kinds=
+[adsfuzz] run   867 ok       fit=  3.03 uniq=76 best=16.00 142.2s kinds=mrm
+[adsfuzz] run   868 ok       fit=  0.34 uniq=76 best=16.00 132.8s kinds=
+[adsfuzz] run   869 ok       fit=  1.97 uniq=76 best=16.00 184.2s kinds=stuck,goal_not_reached
+[adsfuzz] run   870 ok       fit=  1.71 uniq=76 best=16.00 167.0s kinds=stuck,goal_not_reached
+[adsfuzz] run   871 ok       fit=  0.05 uniq=76 best=16.00 154.7s kinds=
+[adsfuzz] run   872 ok       fit=  0.05 uniq=76 best=16.00 157.9s kinds=
+[adsfuzz] run   873 ok       fit=  1.58 uniq=76 best=16.00 178.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   874 ok       fit=  3.17 uniq=76 best=16.00 159.7s kinds=mrm
+[adsfuzz] run   875 ok       fit=  1.85 uniq=76 best=16.00 174.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   876 ok       fit=  0.22 uniq=76 best=16.00 135.0s kinds=
+[adsfuzz] run   877 ok       fit=  0.03 uniq=76 best=16.00 135.9s kinds=
+[adsfuzz] run   878 ok       fit=  0.74 uniq=76 best=16.00 127.4s kinds=goal_not_reached
+[adsfuzz] run   879 ok       fit=  1.56 uniq=76 best=16.00 177.2s kinds=stuck,goal_not_reached
+[adsfuzz] run   880 ok       fit=  1.42 uniq=76 best=16.00 131.7s kinds=
+[adsfuzz] run   881 ok       fit=  1.56 uniq=76 best=16.00 180.5s kinds=stuck,goal_not_reached
+[adsfuzz] run   882 ok       fit=  0.05 uniq=76 best=16.00 174.6s kinds=
+[adsfuzz] run   883 ok       fit=  4.76 uniq=76 best=16.00 179.2s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   884 ok       fit=  0.10 uniq=76 best=16.00 143.0s kinds=
+[adsfuzz] run   885 ok       fit=  5.08 uniq=76 best=16.00 167.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   886 ok       fit=  0.60 uniq=76 best=16.00 147.5s kinds=goal_not_reached
+[adsfuzz] NEW failure 7e4fc91425d9: ['collision|vehicle|82'] (run 000887)
+            選んだもの: ego: route 46, start 17.722 m | actors: Car cut_in, Truck[follow_trajectory→despawn] | signals: ego green→yellow | seed 1992180276 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.077, dy=-0.059, dz=0.069 … | autoware: crosswalk_stop_dist_object=5.55, crosswalk_lost_timeout=0.91, ekf_pose_gate_dist=67.53 | map: move_stop_line, drop_signal | environment: sun_elevation_deg=6.968, sun_azimuth_deg=208.781, sun_intensity_scale=0.318, fog_visibility_m=1653.567 …
+            変えた値: stop_position.stop_distance_from_object_preferred 3.0→5.55, common.lost_detection_timeout 1.0→0.91, pose_gate_dist 49.5→67.53, sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.077 ほか 7 件
+[adsfuzz] run   887 ok       fit= 12.97 uniq=77 best=16.00  95.1s kinds=collision
+[adsfuzz] run   888 ok       fit=  0.33 uniq=77 best=16.00 129.4s kinds=
+[adsfuzz] run   889 ok       fit=  3.16 uniq=77 best=16.00 127.1s kinds=mrm
+[adsfuzz] run   890 ok       fit=  0.05 uniq=77 best=16.00 139.0s kinds=
+[adsfuzz] run   891 ok       fit=  1.53 uniq=77 best=16.00 175.1s kinds=stuck,goal_not_reached
+[adsfuzz] NEW failure 5ca97cccc9e9: ['red_light||319'] (run 000892)
+            選んだもの: ego: route 25, start 23.752 m | actors: Pedestrian ped_cross | signals: ego red→red | seed 276658430 | sensors: frame=base_link.sensor_kit_base_link, dx=0.03, dy=-0.067, dz=-0.029 … | autoware: intersection_stuck_detect_dist=3.799 | map: pcd_drop, warp | environment: sun_elevation_deg=32.888, sun_azimuth_deg=313.157, sun_intensity_scale=0.86, fog_visibility_m=2271.9 …
+            変えた値: stuck_vehicle.stuck_vehicle_detect_dist 5.0→3.799, base_link.sensor_kit_base_link.x 0.9→0.93, base_link.sensor_kit_base_link.y 0.0→-0.067, base_link.sensor_kit_base_link.z 2.0→1.971 ほか 5 件
+[adsfuzz] run   892 ok       fit=  4.86 uniq=78 best=16.00 138.3s kinds=red_light,goal_not_reached
+[adsfuzz] run   893 ok       fit=  0.02 uniq=78 best=16.00 117.5s kinds=
+[adsfuzz] run   894 ok       fit=  3.04 uniq=78 best=16.00 161.4s kinds=mrm
+[adsfuzz] run   895 ok       fit=  1.57 uniq=78 best=16.00 167.3s kinds=stuck,goal_not_reached
+[adsfuzz] run   896 ok       fit=  1.55 uniq=78 best=16.00 172.3s kinds=stuck,goal_not_reached
+[adsfuzz] run   897 ok       fit=  0.02 uniq=78 best=16.00 136.3s kinds=
+[adsfuzz] run   898 ok       fit=  3.08 uniq=78 best=16.00 139.1s kinds=mrm
+[adsfuzz] run   899 ok       fit=  0.06 uniq=78 best=16.00 154.4s kinds=
+[adsfuzz] run   900 ok       fit=  1.62 uniq=78 best=16.00 168.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   901 ok       fit=  3.83 uniq=78 best=16.00 173.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   902 ok       fit=  4.55 uniq=78 best=16.00 170.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   903 ok       fit=  2.27 uniq=78 best=16.00 168.1s kinds=stuck,goal_not_reached
+[adsfuzz] run   904 ok       fit=  1.57 uniq=78 best=16.00 165.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   905 ok       fit=  0.04 uniq=78 best=16.00 142.7s kinds=
+[adsfuzz] run   906 ok       fit=  1.54 uniq=78 best=16.00 167.7s kinds=stuck,goal_not_reached
+[adsfuzz] run   907 ok       fit=  1.52 uniq=78 best=16.00 175.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   908 ok       fit=  3.06 uniq=78 best=16.00 138.2s kinds=mrm
+[adsfuzz] run   909 ok       fit=  1.56 uniq=78 best=16.00 172.8s kinds=stuck,goal_not_reached
+[adsfuzz] run   910 ok       fit=  0.06 uniq=78 best=16.00 137.7s kinds=
+[adsfuzz] run   911 ok       fit=  1.55 uniq=78 best=16.00 166.1s kinds=stuck,goal_not_reached
+[adsfuzz] run   912 ok       fit=  2.59 uniq=78 best=16.00 169.2s kinds=stuck,goal_not_reached
+[adsfuzz] run   913 ok       fit=  4.73 uniq=78 best=16.00 150.9s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] NEW failure 0343b557faf1: ['near_miss|vehicle|', 'speeding||3001271'] (run 000914)
+            選んだもの: ego: route 28, start 11.367 m | actors: Car cut_in, Car cruise | signals: ego green | seed 406049062 | sensors: frame=base_link.sensor_kit_base_link, dx=-0.012, dy=-0.012, dz=0.011 … | autoware: lane_change_detect_lat_diff=0.845, normal_max_acc=1.675, min_curve_velocity=2.676 | map: drop_signal, pcd_shift | environment: sun_elevation_deg=61.842, sun_azimuth_deg=286.81, sun_intensity_scale=0.615, fog_visibility_m=1859.74 …
+            変えた値: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound 0.29→0.845, normal.max_acc 1.0→1.675, min_curve_velocity 2.0→2.676, base_link.sensor_kit_base_link.x 0.9→0.888 ほか 7 件
+[adsfuzz] run   914 ok       fit=  7.12 uniq=79 best=16.00 163.6s kinds=speeding,near_miss
+[adsfuzz] run   915 ok       fit=  0.04 uniq=79 best=16.00 123.0s kinds=
+[adsfuzz] run   916 ok       fit=  4.54 uniq=79 best=16.00 193.5s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   917 ok       fit=  2.06 uniq=79 best=16.00 172.5s kinds=goal_not_reached
+[adsfuzz] NEW failure 786704e24926: ['hard_brake||376', 'hard_brake||97', 'mrm||'] (run 000918)
+            選んだもの: ego: route 56, start 7.038 m | actors: Car violator, Car violator, Pedestrian ped_cross | signals: ego green→green→green→yellow | seed 1657856928 | sensors: frame=sensor_kit_base_link.gnss_link, dx=0.018, dy=0.083, dz=0.052 … | autoware: tl_enable_pass_judge=False, tl_stop_margin=1.77, limit_min_acc=-1.13 | map: speed_limit, warp | environment: sun_elevation_deg=33.65, sun_azimuth_deg=136.699, sun_intensity_scale=1.074, fog_visibility_m=2435.931 …
+            変えた値: traffic_light.enable_pass_judge True→False, traffic_light.stop_margin 0.0→1.77, limit.min_acc -2.5→-1.13, sensor_kit_base_link.gnss_link.x -0.1→-0.082 ほか 7 件
+[adsfuzz] run   918 ok       fit=  8.34 uniq=80 best=16.00 117.2s kinds=hard_brake,mrm,hard_brake
+[adsfuzz] run   919 ok       fit=  4.66 uniq=80 best=16.00 141.6s kinds=near_miss
+[adsfuzz] run   920 ok       fit=  4.21 uniq=80 best=16.00 134.9s kinds=mrm,goal_not_reached
+[adsfuzz] run   921 ok       fit=  1.77 uniq=80 best=16.00 168.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   922 ok       fit=  0.06 uniq=80 best=16.00 136.1s kinds=
+[adsfuzz] run   923 ok       fit=  0.03 uniq=80 best=16.00 125.8s kinds=
+[adsfuzz] run   924 error    fit= -1.00 uniq=80 best=16.00 116.6s kinds=
+[adsfuzz] NEW failure 1333db88dcb8: ['red_light||327', 'stuck||'] (run 000925)
+            選んだもの: ego: route 41, start 21.43 m | actors: Pedestrian ped_cross | signals: ego red | seed 1662222677 | sensors: frame=sensor_kit_base_link.traffic_light_left_camera/camera_link, dx=-0.043, dy=-0.065, dz=-0.019 … | autoware: aeb_t_response=0.914, ekf_pose_gate_dist=45.293 | map: drop_signal, pcd_shift | environment: sun_elevation_deg=13.472, sun_azimuth_deg=52.451, sun_intensity_scale=1.109, fog_visibility_m=1960.646 …
+            変えた値: t_response 1.0→0.914, pose_gate_dist 49.5→45.293, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.007072059143723643, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.04735401800871311 ほか 6 件
+[adsfuzz] run   925 ok       fit=  5.74 uniq=81 best=16.00 169.6s kinds=red_light,stuck,goal_not_reached
+[adsfuzz] run   926 ok       fit=  0.98 uniq=81 best=16.00 139.7s kinds=
+[adsfuzz] run   927 ok       fit=  0.05 uniq=81 best=16.00 149.2s kinds=
+[adsfuzz] run   928 ok       fit=  4.56 uniq=81 best=16.00 173.1s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   929 ok       fit=  4.56 uniq=81 best=16.00 164.7s kinds=mrm,stuck,goal_not_reached
+[adsfuzz] run   930 ok       fit=  1.56 uniq=81 best=16.00 172.6s kinds=stuck,goal_not_reached
+[adsfuzz] run   931 ok       fit=  0.10 uniq=81 best=16.00 120.2s kinds=
+[adsfuzz] run   932 ok       fit=  2.00 uniq=81 best=16.00 151.6s kinds=
+[adsfuzz] run   933 ok       fit=  0.67 uniq=81 best=16.00 139.3s kinds=
+[adsfuzz] run   934 ok       fit=  7.50 uniq=81 best=16.00 170.2s kinds=stuck,goal_not_reached,near_miss
+[adsfuzz] run   935 ok       fit=  1.56 uniq=81 best=16.00 172.9s kinds=stuck,goal_not_reached
+[adsfuzz] run   936 ok       fit=  0.08 uniq=81 best=16.00 135.7s kinds=
+[adsfuzz] run   937 ok       fit=  1.57 uniq=81 best=16.00 169.5s kinds=stuck,goal_not_reached
+[adsfuzz] NEW failure 9d7b4ea23853: ['hard_brake||3013102', 'near_miss|vehicle|', 'stuck||'] (run 000938)
+            選んだもの: ego: route 9, start 19.686 m | actors: Car lead_brake | signals: ego green | seed 990155990 | sensors: frame=sensor_kit_base_link.velodyne_top_base_link, dx=-0.078, dy=-0.06, dz=-0.028 … | autoware: limit_min_acc=-4.006 | map: drop_signal, pcd_shift | environment: sun_elevation_deg=18.758, sun_azimuth_deg=304.656, sun_intensity_scale=0.734, fog_visibility_m=495.85 …
+            変えた値: limit.min_acc -2.5→-4.006, sensor_kit_base_link.velodyne_top_base_link.x 0.0→-0.078, sensor_kit_base_link.velodyne_top_base_link.y 0.0→-0.06, sensor_kit_base_link.velodyne_top_base_link.z 0.0→-0.028 ほか 5 件
+[adsfuzz] run   938 ok       fit=  9.68 uniq=82 best=16.00 167.5s kinds=hard_brake,stuck,goal_not_reached,near_miss
+[adsfuzz] run   939 ok       fit=  3.04 uniq=82 best=16.00 140.9s kinds=mrm
+[adsfuzz] run   940 ok       fit=  1.58 uniq=82 best=16.00 168.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   941 ok       fit=  1.88 uniq=82 best=16.00 174.2s kinds=stuck,goal_not_reached
+[adsfuzz] run   942 ok       fit=  1.91 uniq=82 best=16.00 174.4s kinds=stuck,goal_not_reached
+[adsfuzz] run   943 ok       fit=  0.05 uniq=82 best=16.00 130.1s kinds=
+[adsfuzz] run   944 ok       fit=  0.21 uniq=82 best=16.00 135.7s kinds=
+[adsfuzz] run   945 ok       fit=  0.09 uniq=82 best=16.00 135.9s kinds=
+[adsfuzz] run   946 ok       fit=  1.56 uniq=82 best=16.00 170.1s kinds=stuck,goal_not_reached
+[adsfuzz] run   947 ok       fit=  6.08 uniq=82 best=16.00 133.7s kinds=hard_brake,mrm
+[adsfuzz] NEW failure bd4c3c7de10d: ['collision|vehicle|78'] (run 000948)
+            選んだもの: ego: route 22, start 22.264 m | actors: Car[drive_straight] | signals: ego green | seed 493692212 | sensors: frame=sensor_kit_base_link.camera0/camera_link, dx=-0.031, dy=0.057, dz=0.066 … | autoware: ndt_score_threshold=2.195, crosswalk_stop_dist_object=1.188 | map: pcd_shift | environment: sun_elevation_deg=71.811, sun_azimuth_deg=131.765, sun_intensity_scale=0.491, fog_visibility_m=1153.784 …
+            変えた値: converged_param_nearest_voxel_transformation_likelihood 2.3→2.195, stop_position.stop_distance_from_object_preferred 3.0→1.188, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.07623973078277367, awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.6204650331780129 ほか 5 件
+[adsfuzz] run   948 ok       fit= 12.93 uniq=83 best=16.00  97.1s kinds=collision
+[adsfuzz] run   949 ok       fit=  0.05 uniq=83 best=16.00 134.8s kinds=
+{
+  "runs": 949,
+  "ok": 924,
+  "rejected": 13,
+  "error": 12,
+  "failing_runs": 670,
+  "unique_failures": 83,
+  "best_fitness": 16.0,
+  "kinds": {
+    "mrm": 533,
+    "stuck": 380,
+    "goal_not_reached": 437,
+    "hard_brake": 51,
+    "near_miss": 33,
+    "collision": 17,
+    "red_light": 17,
+    "speeding": 5
+  },
+  "elapsed_s": 90100.0
+}

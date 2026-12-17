@@ -1,0 +1,51 @@
+{
+  "id": "000266",
+  "status": "ok",
+  "wall_s": 231.88,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 7.849089374678176,
+  "metrics": {
+    "min_dist": 6.270852812907407,
+    "min_ttc": 1000.0,
+    "max_decel": 5.740184783935547,
+    "max_jerk": 47.753143310546875,
+    "longest_still_s": 4.449999999999747,
+    "max_speed_ratio": 0.6690948486328124,
+    "goal_reached": 1.0,
+    "mrm_total_s": 3.899999999999994,
+    "sim_time": 49.49999999999719,
+    "closest": "pedestrian1"
+  },
+  "violations": [
+    {
+      "kind": "mrm",
+      "time": 3.1,
+      "detail": {
+        "state": "MRM_FAILED",
+        "episode_s": 0.55,
+        "total_s": 0.6
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "red_light",
+      "time": 29.75,
+      "detail": {
+        "lanelet": 575,
+        "signal": 1359
+      },
+      "signature": "red_light||575"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 9.652729756279903",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.11217788040064179",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.007052660251671589",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.13986893457132177",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.013931272296237883",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.019077369902664874",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.007337346698529194",
+    "drop_signal: removed traffic-light regulatory element 1359"
+  ]
+}

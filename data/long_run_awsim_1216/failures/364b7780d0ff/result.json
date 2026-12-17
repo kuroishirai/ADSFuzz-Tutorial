@@ -1,0 +1,57 @@
+{
+  "id": "000549",
+  "status": "ok",
+  "wall_s": 217.69,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 6.5522343582583815,
+  "metrics": {
+    "min_dist": 0.05571490548026754,
+    "min_ttc": 1000.0,
+    "max_decel": 1.5778350830078125,
+    "max_jerk": 1876.9598007202148,
+    "longest_still_s": 49.00000000000026,
+    "max_speed_ratio": 0.6674542808532714,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 75.04999999999879,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 49.0
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    },
+    {
+      "kind": "near_miss",
+      "time": 75.05,
+      "detail": {
+        "other": "vehicle1",
+        "other_kind": "vehicle",
+        "min_dist": 0.056
+      },
+      "signature": "near_miss|vehicle|"
+    }
+  ],
+  "notes": [
+    "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.9302396913535625",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.044080014051621194",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.034729106727548434",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.17753323533480345",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.008377356893011733",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.012648472313574107",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.026412740820550933",
+    "move_stop_line: stop line of signal 1421 moved +2.02 m along the lane",
+    "warp: 1031 nodes bent by up to 0.20 m around s=183 m (radius 16 m)"
+  ]
+}

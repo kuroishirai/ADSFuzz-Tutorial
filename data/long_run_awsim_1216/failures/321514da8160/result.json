@@ -1,0 +1,58 @@
+{
+  "id": "000192",
+  "status": "ok",
+  "wall_s": 203.84,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 6.408489303935201,
+  "metrics": {
+    "min_dist": 41.460995904035386,
+    "min_ttc": 1000.0,
+    "max_decel": 8.613872528076172,
+    "max_jerk": 82.18002319335938,
+    "longest_still_s": 0.8999999999999488,
+    "max_speed_ratio": 0.6646058464050293,
+    "goal_reached": 0.0,
+    "mrm_total_s": 2.1000000000000005,
+    "sim_time": 20.949999999998816,
+    "closest": "pedestrian1"
+  },
+  "violations": [
+    {
+      "kind": "mrm",
+      "time": 7.6,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.35,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 18.75,
+      "detail": {
+        "decel": 6.28,
+        "lanelet": 398
+      },
+      "signature": "hard_brake||398"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 20.95,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 3.7022759558209586",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.8010515054503593",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.05706878072376875",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9974257957633663",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> 1.0642786246563458e-05",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.006220339441276942",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.010160856377808329",
+    "pcd_drop: removed 3891 points within 7 m of s=111 m",
+    "warp: 998 nodes bent by up to 0.27 m around s=118 m (radius 18 m)"
+  ]
+}

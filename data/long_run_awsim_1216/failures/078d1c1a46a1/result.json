@@ -1,0 +1,46 @@
+{
+  "id": "000359",
+  "status": "ok",
+  "wall_s": 158.42,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 12.710534850232643,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.8683954493020717,
+    "max_decel": 0.0,
+    "max_jerk": 0.0,
+    "longest_still_s": 3.849999999999781,
+    "max_speed_ratio": 0.0,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.15000000000000002,
+    "sim_time": 3.9499999999997755,
+    "closest": "vehicle3"
+  },
+  "violations": [
+    {
+      "kind": "collision",
+      "time": 3.95,
+      "detail": {
+        "other": "vehicle3",
+        "other_kind": "vehicle",
+        "ego_speed": 0.0,
+        "lanelet": 272
+      },
+      "signature": "collision|vehicle|272"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 2.049719497667953",
+    "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> False",
+    "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 38.05606581932511",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> 0.04684833644343689",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.04060379868200881",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.013004966441764965",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.014693869369746749",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.0003148427533261125",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5548867612511057",
+    "pcd_shift: point cloud moved by (+0.42, +0.07, +0.02) m",
+    "pcd_shift: point cloud moved by (+0.09, -0.02, +0.09) m"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "000695",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 36,
+      "start_s": 15.306805621880063,
+      "goal_back_off": 7.057874476663221,
+      "timeout_s": 75.0,
+      "end": "timeout",
+      "end_frac": 0.6505352070587636
+    },
+    "actors": [
+      {
+        "type": "ped_cross",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "speed": 2.2993828295949057,
+          "trigger": 44.99702640725942,
+          "reverse": true
+        },
+        "appear_t": 4.04,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          12.46
+        ],
+        [
+          "red",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "red",
+          1000000.0
+        ]
+      ],
+      "offset_s": 4.846531004586778
+    },
+    "seed": 328387446,
+    "sensors": {
+      "frame": "sensor_kit_base_link.gnss_link",
+      "dx": -0.08069882089417893,
+      "dy": 0.026626244411009387,
+      "dz": -0.020631758496529012,
+      "droll": 0.01422083307495722,
+      "dpitch": 0.006989977260857511,
+      "dyaw": 0.02561034379952934,
+      "lidar_channels": 29,
+      "lidar_hres_deg": 0.14489740096018666,
+      "imu_noise": 0.02904886240054312
+    },
+    "autoware": {
+      "tl_yellow_lamp_period": 4.428612476751997,
+      "ekf_pose_gate_dist": 78.30626583704071
+    },
+    "map": [
+      {
+        "op": "warp",
+        "s": 160.2,
+        "amp": 0.19,
+        "radius": 17.2,
+        "angle": 295.5
+      },
+      {
+        "op": "pcd_shift",
+        "dx": -0.299,
+        "dy": -0.426,
+        "dz": -0.023
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 55.92689911899495,
+      "sun_azimuth_deg": 40.046493419450016,
+      "sun_intensity_scale": 0.8833959372962163,
+      "fog_visibility_m": 1338.1123594753356,
+      "exposure_bias": 1.1049323041717827,
+      "rain": true,
+      "rain_mmh": 46.26768868715455
+    }
+  },
+  "seed": 449449735,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

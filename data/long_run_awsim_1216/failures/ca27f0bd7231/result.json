@@ -1,0 +1,69 @@
+{
+  "id": "000224",
+  "status": "ok",
+  "wall_s": 208.08,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 10.631542696812401,
+  "metrics": {
+    "min_dist": 6.340026113411655,
+    "min_ttc": 1000.0,
+    "max_decel": 8.590641021728516,
+    "max_jerk": 105.3384780883789,
+    "longest_still_s": 0.9999999999999432,
+    "max_speed_ratio": 0.6221132583618164,
+    "goal_reached": 0.0,
+    "mrm_total_s": 4.499999999999992,
+    "sim_time": 15.349999999999127,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "mrm",
+      "time": 3.25,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.55,
+        "total_s": 0.7
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 6.4,
+      "detail": {
+        "decel": 7.06,
+        "lanelet": 278
+      },
+      "signature": "hard_brake||278"
+    },
+    {
+      "kind": "red_light",
+      "time": 13.6,
+      "detail": {
+        "lanelet": 453,
+        "signal": 1483
+      },
+      "signature": "red_light||453"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 15.35,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> True",
+    "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: a_ego_min: -3.0 -> -4.717585828648327",
+    "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 2.4402896635716154",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.0339393833878118",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.010052838577403467",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.0472470794528434",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.134286837298453",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.012963727403450215",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1613140165226024",
+    "pcd_shift: point cloud moved by (-0.04, -0.00, +0.02) m",
+    "speed_limit x1.32 on 979 lanelets (all)"
+  ]
+}

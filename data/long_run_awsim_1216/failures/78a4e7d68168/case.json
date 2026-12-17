@@ -1,0 +1,92 @@
+{
+  "id": "000778",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 59,
+      "start_s": 22.315890968569782,
+      "goal_back_off": 8.352627102886046,
+      "timeout_s": 75.0,
+      "end": "timeout",
+      "end_frac": 0.999903519076712
+    },
+    "actors": [
+      {
+        "type": "violator",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "speed": 5.336175979498373,
+          "runup": 54.05945635759486,
+          "ttc_margin": 0.9316899215149848
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "red",
+          9.82
+        ],
+        [
+          "red",
+          21.4
+        ],
+        [
+          "yellow",
+          1000000.0
+        ]
+      ],
+      "offset_s": 7.152485148146343
+    },
+    "seed": 60406872,
+    "sensors": {
+      "frame": "sensor_kit_base_link.traffic_light_left_camera/camera_link",
+      "dx": 0.06654427447232039,
+      "dy": 0.008016963309958186,
+      "dz": 0.07653183867355987,
+      "droll": -0.011703457229284077,
+      "dpitch": 0.000577465831968868,
+      "dyaw": 0.018829381053002484,
+      "lidar_channels": 60,
+      "lidar_hres_deg": 0.15227994337366807,
+      "imu_noise": 0.01965477712636579
+    },
+    "autoware": {
+      "crosswalk_stop_dist_object": 4.0493038551909715,
+      "limit_min_acc": -2.1454726150253873,
+      "tl_yellow_lamp_period": 1.2280119995218688
+    },
+    "map": [
+      {
+        "op": "move_stop_line",
+        "k": 3,
+        "d": 1.33
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 65.43750801127068,
+      "sun_azimuth_deg": 249.9877483285021,
+      "sun_intensity_scale": 0.45077659968640715,
+      "fog_visibility_m": 560.6788511125878,
+      "exposure_bias": 1.024465030485397,
+      "rain": true,
+      "rain_mmh": 8.422265725873931
+    }
+  },
+  "seed": 1999252502,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

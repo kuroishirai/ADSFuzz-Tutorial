@@ -1,0 +1,66 @@
+{
+  "id": "000322",
+  "status": "ok",
+  "wall_s": 404.31,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 5.883754038008117,
+  "metrics": {
+    "min_dist": 99.72038838492176,
+    "min_ttc": 1000.0,
+    "max_decel": 3.6389708518981934,
+    "max_jerk": 72.47018814086914,
+    "longest_still_s": 61.5999999999975,
+    "max_speed_ratio": 1.3917310523986817,
+    "goal_reached": 0.0,
+    "mrm_total_s": 16.5000000000001,
+    "sim_time": 75.04999999999674,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "speeding",
+      "time": 4.6,
+      "detail": {
+        "lanelet": 3001271,
+        "speed": 1.69
+      },
+      "signature": "speeding||3001271"
+    },
+    {
+      "kind": "mrm",
+      "time": 3.15,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.0,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 61.6
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 2.1502551951415865",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> 0.0810126205639011",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.04757232322953772",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.020701077985019703",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.014048582535454043",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> -0.0017577954938954171",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5590989529168087",
+    "pcd_drop: removed 1737 points within 5 m of s=172 m",
+    "pcd_drop: removed 20990 points within 18 m of s=91 m"
+  ]
+}

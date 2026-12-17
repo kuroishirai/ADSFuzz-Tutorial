@@ -1,0 +1,54 @@
+{
+  "id": "000914",
+  "status": "ok",
+  "wall_s": 163.62,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 7.122354507446289,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.0,
+    "max_decel": 1.2235450744628906,
+    "max_jerk": 17.342014610767365,
+    "longest_still_s": 1.0499999999999545,
+    "max_speed_ratio": 1.3417834281921388,
+    "goal_reached": 1.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 67.94999999999615,
+    "closest": "vehicle2"
+  },
+  "violations": [
+    {
+      "kind": "speeding",
+      "time": 12.75,
+      "detail": {
+        "lanelet": 3001271,
+        "speed": 1.68
+      },
+      "signature": "speeding||3001271"
+    },
+    {
+      "kind": "near_miss",
+      "time": 67.95,
+      "detail": {
+        "other": "vehicle2",
+        "other_kind": "vehicle",
+        "min_dist": 0.0
+      },
+      "signature": "near_miss|vehicle|"
+    }
+  ],
+  "notes": [
+    "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.84529879683074",
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 1.6747610244791669",
+    "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 2.6761870227422673",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.8884315145998051",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.011923361156059409",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 2.011433423581497",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.01612139281796546",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.0076105994735091356",
+    "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.06000997995126112",
+    "pcd_shift: point cloud moved by (-0.07, -0.09, +0.02) m",
+    "drop_signal: removed traffic-light regulatory element 1436"
+  ]
+}

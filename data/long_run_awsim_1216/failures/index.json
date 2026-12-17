@@ -1,0 +1,1785 @@
+{
+  "6d49b7d3e4cc": {
+    "count": 254,
+    "first_id": "000003",
+    "signatures": [
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 4.5628105643124,
+    "found_at_s": 308.6,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 3.344812871349374",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 1.4576945091891136",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.13277622230794756",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.07746491133025517",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.17684412023222462",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.009740449150377351",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.006142679608126138",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.01903639315848793",
+      "pcd_drop: removed 8772 points within 12 m of s=125 m",
+      "move_stop_line: stop line of signal 1439 moved +2.08 m along the lane"
+    ]
+  },
+  "a122936206a6": {
+    "count": 1,
+    "first_id": "000005",
+    "signatures": [
+      "hard_brake||3001042",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 7.227959670716417,
+    "found_at_s": 502.9,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 2.188351992441878",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 1.0686714728253215",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 9.476758892263504",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.08594667277565689",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.0334628372406649",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.20129799565690248",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.009519698636845644",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.013000813514830133",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.01634880933526448",
+      "pcd_drop: removed 20411 points within 20 m of s=39 m",
+      "warp: 910 nodes bent by up to 0.90 m around s=37 m (radius 22 m)"
+    ]
+  },
+  "cfbdaf4ef04f": {
+    "count": 6,
+    "first_id": "000007",
+    "signatures": [
+      "mrm||",
+      "near_miss|vehicle|",
+      "stuck||"
+    ],
+    "fitness": 10.745180130004883,
+    "found_at_s": 691.0,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 1.8036246527854267",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.02468221351850733",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.07061462857473139",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.07495280086339967",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.011087303067478117",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.000333297921073044",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5591994315780067",
+      "speed_limit x1.20 on 5 lanelets (route)",
+      "warp: 1799 nodes bent by up to 0.48 m around s=67 m (radius 28 m)"
+    ]
+  },
+  "043dfa8dfd04": {
+    "count": 1,
+    "first_id": "000010",
+    "signatures": [
+      "collision|vehicle|223"
+    ],
+    "fitness": 12.785020288285562,
+    "found_at_s": 823.5,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 2.809132034336954",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 0.4229741440389631",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 5.148379530442542",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.1308505577031001",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.06745817244294522",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.24974458713431974",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.009161040108085466",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.007947146203448744",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.0010140327483390554",
+      "speed_limit x1.42 on 979 lanelets (all)",
+      "warp: 551 nodes bent by up to 0.21 m around s=98 m (radius 12 m)"
+    ]
+  },
+  "0cf4cc640567": {
+    "count": 98,
+    "first_id": "000016",
+    "signatures": [
+      "stuck||"
+    ],
+    "fitness": 1.7504751306407587,
+    "found_at_s": 1457.4,
+    "changes": [
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 99.8688727758803",
+      "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.19743850915758815",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.03106032937743286",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.017176671047507835",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.08344018745313674",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.0023918635172919464",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.012531952043051551",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5570962708295288",
+      "pcd_shift: point cloud moved by (+0.16, +0.23, +0.05) m",
+      "move_stop_line: stop line of signal 1367 moved -1.84 m along the lane"
+    ]
+  },
+  "1ffaa9ecd91b": {
+    "count": 6,
+    "first_id": "000024",
+    "signatures": [
+      "mrm||",
+      "near_miss|vehicle|"
+    ],
+    "fitness": 7.895523864878534,
+    "found_at_s": 2259.5,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 1.028432675525949",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.0027629187711372405",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.08637406964532363",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> -0.07023834441770752",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.154855846518547",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.007379976537095462",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1228490606273343",
+      "pcd_shift: point cloud moved by (+0.12, -0.32, -0.15) m",
+      "warp: 901 nodes bent by up to 0.25 m around s=104 m (radius 11 m)"
+    ]
+  },
+  "f646d9949dee": {
+    "count": 1,
+    "first_id": "000025",
+    "signatures": [
+      "hard_brake||3001052",
+      "mrm||",
+      "near_miss|pedestrian|"
+    ],
+    "fitness": 12.5,
+    "found_at_s": 2362.0,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 13.438668178543375",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.026029878175131735",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.0249404300243337",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.184343287937572",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.01880136809661426",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.0002905223511794376",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.02908262899341143",
+      "pcd_shift: point cloud moved by (+0.06, +0.05, -0.01) m"
+    ]
+  },
+  "87d1bd1cf081": {
+    "count": 215,
+    "first_id": "000027",
+    "signatures": [
+      "mrm||"
+    ],
+    "fitness": 6.141937826942718,
+    "found_at_s": 2506.6,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 2.357865737124102",
+      "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 4.767363209485146",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 1.2901280729714615",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.9741734429833885",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> 0.03224184261726376",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9633848562504466",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> 0.0009138397733842703",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.034169502343962904",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.06349402198346948",
+      "pcd_drop: removed 7042 points within 11 m of s=33 m",
+      "move_stop_line: stop line of signal 1470 moved +2.34 m along the lane"
+    ]
+  },
+  "45bfea31aabb": {
+    "count": 1,
+    "first_id": "000029",
+    "signatures": [
+      "hard_brake||124509",
+      "mrm||",
+      "red_light||355"
+    ],
+    "fitness": 10.537874517751149,
+    "found_at_s": 2650.0,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 4.422729261408855",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.0017948410413018284",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.022169758891749373",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.018728527947467655",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.001068993822383013",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.011578306475135285",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.018340547397032635",
+      "drop_signal: removed traffic-light regulatory element 1526"
+    ]
+  },
+  "967ed26d9161": {
+    "count": 3,
+    "first_id": "000034",
+    "signatures": [
+      "hard_brake||245",
+      "mrm||"
+    ],
+    "fitness": 6.0411080422804275,
+    "found_at_s": 3122.2,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 3.6593554647916093",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.03758215741592883",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.06315421847715039",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.07406211255698733",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.1499840160569295",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.010886702803400289",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.146138735434998",
+      "pcd_shift: point cloud moved by (-0.01, +0.10, -0.02) m"
+    ]
+  },
+  "4bfdaca2ccd8": {
+    "count": 1,
+    "first_id": "000044",
+    "signatures": [
+      "hard_brake||369",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 9.262459204463116,
+    "found_at_s": 4123.6,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: a_ego_min: -3.0 -> -2.9267933909455275",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 9.646265839426809",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 4.7879184034580335",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> -0.026593712312902515",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.07589648547276669",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.1162419060413764",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.0125582833648043",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.014777280360773689",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.01631717038644869",
+      "drop_signal: removed traffic-light regulatory element 1336"
+    ]
+  },
+  "31c611bedb2c": {
+    "count": 1,
+    "first_id": "000051",
+    "signatures": [
+      "collision|vehicle|66"
+    ],
+    "fitness": 13.456944465637207,
+    "found_at_s": 4640.6,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 4.654123498592434",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 3.9792630391590817",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> False",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.16494880805312573",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.056023683174091635",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1904005421586156",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.018807488123826165",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.018364318193641906",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.005677289746839422",
+      "warp: 961 nodes bent by up to 0.98 m around s=104 m (radius 11 m)"
+    ]
+  },
+  "5e7a5f5390d1": {
+    "count": 1,
+    "first_id": "000060",
+    "signatures": [
+      "hard_brake||323",
+      "mrm||"
+    ],
+    "fitness": 6.598299589110046,
+    "found_at_s": 5437.1,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> True",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 1.6027012692118379",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 2.8838217613544774",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.16888642443618956",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.6527787590581857",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.23842023229299283",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.025136483084421433",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.33266848667144594",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.0072656385914238",
+      "drop_signal: removed traffic-light regulatory element 1359"
+    ]
+  },
+  "fc1d74e4bea3": {
+    "count": 1,
+    "first_id": "000077",
+    "signatures": [
+      "hard_brake||453",
+      "mrm||"
+    ],
+    "fitness": 6.82191251090765,
+    "found_at_s": 6963.1,
+    "changes": [
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 32.357118204171655",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.000554489764937216",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.07284467061503702",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.17860565063986844",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.014069861905538893",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.019238058477411366",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.023009105989118844",
+      "warp: 2094 nodes bent by up to 0.89 m around s=48 m (radius 22 m)"
+    ]
+  },
+  "b9a73a9d2ec5": {
+    "count": 6,
+    "first_id": "000080",
+    "signatures": [
+      "near_miss|vehicle|"
+    ],
+    "fitness": 6.0,
+    "found_at_s": 7117.8,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 0.7919443313668638",
+      "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 6.637227792432518",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: a_ego_min: -3.0 -> -4.653072860678833",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.17917135953399896",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.05931609836088872",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.22739667663257174",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.015273280103752573",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.012834971137935004",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.01828817650647418",
+      "pcd_shift: point cloud moved by (-0.11, +0.10, -0.02) m"
+    ]
+  },
+  "64a489e298ed": {
+    "count": 1,
+    "first_id": "000086",
+    "signatures": [
+      "mrm||",
+      "red_light||503"
+    ],
+    "fitness": 7.56910632797307,
+    "found_at_s": 7625.6,
+    "changes": [
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 2.730540235576301",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> True",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.17101339478218347",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.06882876156257492",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1795774563642788",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.008120204741580327",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.015251520794695116",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.014523949719995958",
+      "drop_signal: removed traffic-light regulatory element 1448",
+      "speed_limit x0.92 on 3 lanelets (route)"
+    ]
+  },
+  "078fd4394540": {
+    "count": 1,
+    "first_id": "000100",
+    "signatures": [
+      "collision|vehicle|319"
+    ],
+    "fitness": 12.915793824084787,
+    "found_at_s": 8836.5,
+    "changes": [
+      "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 1.9603409005687549",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 2.2269197328905843",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 4.0917327339085485",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.9382277262209497",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.05829888360124105",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 2.0316406010027004",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> 0.008469910495630891",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.008491651865171054",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.052713127477424765",
+      "pcd_shift: point cloud moved by (+0.09, -0.13, -0.14) m",
+      "drop_signal: removed traffic-light regulatory element 1350"
+    ]
+  },
+  "37b4de45e702": {
+    "count": 1,
+    "first_id": "000132",
+    "signatures": [
+      "hard_brake||3001082",
+      "mrm||",
+      "red_light||358"
+    ],
+    "fitness": 10.251269955369803,
+    "found_at_s": 11855.7,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 1.653608316232841",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.11254139345874305",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.02817619621458594",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.12641002917267946",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.018711874353136506",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.01183522555932858",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.010421089426969128",
+      "pcd_shift: point cloud moved by (+0.32, -0.30, -0.04) m",
+      "pcd_shift: point cloud moved by (+0.24, +0.03, +0.02) m"
+    ]
+  },
+  "347e2203dca2": {
+    "count": 1,
+    "first_id": "000174",
+    "signatures": [
+      "mrm||",
+      "red_light||577"
+    ],
+    "fitness": 10.04182595153994,
+    "found_at_s": 16332.1,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 1.8683553344619805",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.14747101958527098",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.4859093203198519",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.2775605609125411",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.022928510371688283",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.3185576035420569",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.044304322588524",
+      "drop_signal: removed traffic-light regulatory element 1361"
+    ]
+  },
+  "457c1bbd7cf7": {
+    "count": 1,
+    "first_id": "000176",
+    "signatures": [
+      "hard_brake||159",
+      "mrm||"
+    ],
+    "fitness": 7.083698631167592,
+    "found_at_s": 16580.0,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 4.541256830620828",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.9335035945173648",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> 0.024669439100695884",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 2.0427975517669736",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> 0.011680366019677996",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.01764393618396703",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.01504826491844307",
+      "pcd_drop: removed 29565 points within 19 m of s=112 m",
+      "warp: 1289 nodes bent by up to 0.57 m around s=199 m (radius 25 m)"
+    ]
+  },
+  "720032a27ca1": {
+    "count": 1,
+    "first_id": "000185",
+    "signatures": [
+      "hard_brake||174",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 9.402904293716315,
+    "found_at_s": 17671.0,
+    "changes": [
+      "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.9197493046451803",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: t_response: 1.0 -> 1.7854793744970325",
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 70.31002286702028",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.1659147787214516",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.024681545103402897",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.19218138103389057",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.016155375535680635",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.013363182329283818",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.019754637565038237",
+      "speed_limit x0.93 on 979 lanelets (all)",
+      "warp: 1670 nodes bent by up to 0.65 m around s=180 m (radius 19 m)"
+    ]
+  },
+  "321514da8160": {
+    "count": 1,
+    "first_id": "000192",
+    "signatures": [
+      "hard_brake||398",
+      "mrm||"
+    ],
+    "fitness": 6.408489303935201,
+    "found_at_s": 18407.5,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 3.7022759558209586",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.8010515054503593",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.05706878072376875",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9974257957633663",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> 1.0642786246563458e-05",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.006220339441276942",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.010160856377808329",
+      "pcd_drop: removed 3891 points within 7 m of s=111 m",
+      "warp: 998 nodes bent by up to 0.27 m around s=118 m (radius 18 m)"
+    ]
+  },
+  "5b4afcec6bc6": {
+    "count": 1,
+    "first_id": "000205",
+    "signatures": [
+      "hard_brake||360",
+      "mrm||"
+    ],
+    "fitness": 7.01880892299528,
+    "found_at_s": 19888.7,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 1.436530959986365",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.0936268235685551",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.07677613856280566",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1296055238890583",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.007662360544539944",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.012991512896549807",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.025999391420707067",
+      "drop_signal: removed traffic-light regulatory element 1531"
+    ]
+  },
+  "07760af5b554": {
+    "count": 1,
+    "first_id": "000213",
+    "signatures": [
+      "red_light||450"
+    ],
+    "fitness": 5.067042267153123,
+    "found_at_s": 20694.8,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> True",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: limit.min_acc: -2.5 -> -1.9459831728393162",
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 42.973191625558684",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.041644133025534186",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.09834874917945269",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.07417288664798513",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.1380683824891333",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.006444445299821185",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1640096177531607",
+      "pcd_drop: removed 14840 points within 12 m of s=57 m"
+    ]
+  },
+  "c26db989a51e": {
+    "count": 1,
+    "first_id": "000220",
+    "signatures": [
+      "hard_brake||114",
+      "mrm||"
+    ],
+    "fitness": 5.7622306373169065,
+    "found_at_s": 21504.5,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 0.5166246863098514",
+      "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 4.906748775650936",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.09331932712885645",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.008530586964809753",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.049761095434736474",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.1356232441726966",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.0162197530284973",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1707968001637155",
+      "move_stop_line: stop line of signal 1526 moved +1.44 m along the lane"
+    ]
+  },
+  "6e79fd26758f": {
+    "count": 1,
+    "first_id": "000221",
+    "signatures": [
+      "hard_brake||121",
+      "mrm||"
+    ],
+    "fitness": 6.6695230120155,
+    "found_at_s": 21721.2,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 0.9196064695605174",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.05592544224664617",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.006809234224459046",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.17042784768042418",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.019957052600657058",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.018204530949931807",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.0266114705695934",
+      "warp: 1577 nodes bent by up to 0.37 m around s=36 m (radius 27 m)"
+    ]
+  },
+  "ca27f0bd7231": {
+    "count": 1,
+    "first_id": "000224",
+    "signatures": [
+      "hard_brake||278",
+      "mrm||",
+      "red_light||453"
+    ],
+    "fitness": 10.631542696812401,
+    "found_at_s": 21987.8,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> True",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: a_ego_min: -3.0 -> -4.717585828648327",
+      "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 2.4402896635716154",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.0339393833878118",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.010052838577403467",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.0472470794528434",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.134286837298453",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.012963727403450215",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1613140165226024",
+      "pcd_shift: point cloud moved by (-0.04, -0.00, +0.02) m",
+      "speed_limit x1.32 on 979 lanelets (all)"
+    ]
+  },
+  "b2e2f736a693": {
+    "count": 3,
+    "first_id": "000242",
+    "signatures": [
+      "mrm||",
+      "near_miss|pedestrian|"
+    ],
+    "fitness": 9.865373512893047,
+    "found_at_s": 24084.3,
+    "changes": [
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 1.9258521375654358",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.018668996167511442",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.023468313961114776",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.2433494351024591",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.009729909841992316",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.0032228305417755197",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.023974449017490518",
+      "pcd_shift: point cloud moved by (-0.19, -0.07, +0.07) m",
+      "move_stop_line: stop line of signal 1478 moved -1.60 m along the lane"
+    ]
+  },
+  "37d5bcc8f680": {
+    "count": 1,
+    "first_id": "000248",
+    "signatures": [
+      "hard_brake||245",
+      "mrm||",
+      "red_light||463"
+    ],
+    "fitness": 10.467880856946174,
+    "found_at_s": 24633.3,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 7.671080015225288",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> False",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: a_ego_min: -3.0 -> -3.063221524502043",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.12929423180319127",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.4802456601902941",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.29112369738784827",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.009303732394654974",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.3042803935320882",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.02239765068163",
+      "speed_limit x1.14 on 3 lanelets (route)",
+      "drop_signal: removed traffic-light regulatory element 1490"
+    ]
+  },
+  "865bc789cccb": {
+    "count": 1,
+    "first_id": "000251",
+    "signatures": [
+      "hard_brake||27",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 7.5344274122644705,
+    "found_at_s": 25070.8,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> True",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.03344261888370681",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.0786749591622837",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> -0.05882967416575766",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.1315739333938453",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> -0.015622650218050774",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1552696332516152",
+      "move_stop_line: stop line of signal 1558 moved +1.91 m along the lane"
+    ]
+  },
+  "4622427e2d11": {
+    "count": 1,
+    "first_id": "000255",
+    "signatures": [
+      "hard_brake||36",
+      "hard_brake||577",
+      "mrm||"
+    ],
+    "fitness": 8.535656057551034,
+    "found_at_s": 25490.9,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 4.610073840961776",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 3.9270600647641642",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.06674811919843651",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.009641878786605967",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1904043683442127",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.0016311373461383692",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.015842426109537077",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.011538113866946316",
+      "pcd_drop: removed 3154 points within 6 m of s=71 m",
+      "move_stop_line: stop line of signal 1361 moved -1.00 m along the lane"
+    ]
+  },
+  "59aeca9e7c14": {
+    "count": 1,
+    "first_id": "000266",
+    "signatures": [
+      "mrm||",
+      "red_light||575"
+    ],
+    "fitness": 7.849089374678176,
+    "found_at_s": 26683.0,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 9.652729756279903",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.11217788040064179",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.007052660251671589",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.13986893457132177",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.013931272296237883",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.019077369902664874",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.007337346698529194",
+      "drop_signal: removed traffic-light regulatory element 1359"
+    ]
+  },
+  "750023a53d1b": {
+    "count": 1,
+    "first_id": "000312",
+    "signatures": [
+      "hard_brake||3001119",
+      "hard_brake||369",
+      "mrm||"
+    ],
+    "fitness": 8.220969392002846,
+    "found_at_s": 32413.4,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: a_ego_min: -3.0 -> -1.485953129992148",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 2.7809572139984082",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> 0.058540355002912714",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.023749257075828353",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.034331341011347855",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.003438720752217069",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> -0.0072017736481772236",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5917139702755465",
+      "pcd_drop: removed 37075 points within 20 m of s=35 m",
+      "pcd_shift: point cloud moved by (+0.02, -0.07, -0.10) m"
+    ]
+  },
+  "edfefc7f6ecd": {
+    "count": 1,
+    "first_id": "000314",
+    "signatures": [
+      "hard_brake||66",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 7.913861189124443,
+    "found_at_s": 32694.4,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> True",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.029606602615162042",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.0393126338667265",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.1746127030401219",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.012354879183607191",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.012920461445170204",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.017421656193554007",
+      "warp: 1502 nodes bent by up to 0.41 m around s=92 m (radius 24 m)"
+    ]
+  },
+  "f69438f6112f": {
+    "count": 2,
+    "first_id": "000319",
+    "signatures": [
+      "collision|vehicle|68"
+    ],
+    "fitness": 12.894041344992566,
+    "found_at_s": 33336.6,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 1.5457894079454693",
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 2.0052258344997465",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.08940696345483014",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.1080274404011319",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.19485056429038025",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.01096119320266076",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.004574158644859931",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.029937658676199488",
+      "drop_signal: removed traffic-light regulatory element 1359",
+      "warp: 1482 nodes bent by up to 0.66 m around s=39 m (radius 24 m)"
+    ]
+  },
+  "4ca9cc68e232": {
+    "count": 3,
+    "first_id": "000322",
+    "signatures": [
+      "mrm||",
+      "speeding||3001271",
+      "stuck||"
+    ],
+    "fitness": 5.883754038008117,
+    "found_at_s": 33958.2,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 2.1502551951415865",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> 0.0810126205639011",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.04757232322953772",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.020701077985019703",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.014048582535454043",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> -0.0017577954938954171",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5590989529168087",
+      "pcd_drop: removed 1737 points within 5 m of s=172 m",
+      "pcd_drop: removed 20990 points within 18 m of s=91 m"
+    ]
+  },
+  "f0916f32942b": {
+    "count": 1,
+    "first_id": "000325",
+    "signatures": [
+      "hard_brake||120",
+      "hard_brake||319",
+      "mrm||"
+    ],
+    "fitness": 8.899920313340655,
+    "found_at_s": 34205.8,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 2.7500750727722223",
+      "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 1.820441263973681",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.07797976106230844",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.023140203342401272",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.052714902649624557",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.005390751310016881",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.00021778103648118982",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5660163578002306",
+      "drop_signal: removed traffic-light regulatory element 1350",
+      "move_stop_line: signal 1350 has no stop line"
+    ]
+  },
+  "e03ec75ccfb3": {
+    "count": 1,
+    "first_id": "000326",
+    "signatures": [
+      "hard_brake||203",
+      "hard_brake||415",
+      "mrm||"
+    ],
+    "fitness": 9.504365176614193,
+    "found_at_s": 34406.6,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: a_ego_min: -3.0 -> -1.2370443055190323",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.17698498918081135",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.48360752984044514",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.27592981335165767",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.03376136464017668",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.3217585483291888",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.048707873739449",
+      "pcd_shift: point cloud moved by (+0.33, -0.15, +0.07) m"
+    ]
+  },
+  "078d1c1a46a1": {
+    "count": 1,
+    "first_id": "000359",
+    "signatures": [
+      "collision|vehicle|272"
+    ],
+    "fitness": 12.710534850232643,
+    "found_at_s": 38282.2,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 2.049719497667953",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> False",
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 38.05606581932511",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> 0.04684833644343689",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.04060379868200881",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.013004966441764965",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.014693869369746749",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.0003148427533261125",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5548867612511057",
+      "pcd_shift: point cloud moved by (+0.42, +0.07, +0.02) m",
+      "pcd_shift: point cloud moved by (+0.09, -0.02, +0.09) m"
+    ]
+  },
+  "a78ffbf45e76": {
+    "count": 1,
+    "first_id": "000371",
+    "signatures": [
+      "hard_brake||215",
+      "near_miss|pedestrian|"
+    ],
+    "fitness": 9.0,
+    "found_at_s": 39492.9,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 1.493248667838258",
+      "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 3.3192147356542145",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.8505444659622063",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> 0.04627377871219027",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9910782599545835",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> 0.01774876373937746",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.012539919210847753",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.023199243823284997",
+      "pcd_drop: removed 8931 points within 9 m of s=129 m"
+    ]
+  },
+  "45c7fedd14c7": {
+    "count": 1,
+    "first_id": "000376",
+    "signatures": [
+      "red_light||452",
+      "stuck||"
+    ],
+    "fitness": 6.07788359935788,
+    "found_at_s": 40023.9,
+    "changes": [
+      "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 1.8822857839228972",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 5.545432592275075",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.05507961572898006",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.05660466768243194",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.0028745114603596633",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.0021297131341657498",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.008851767722870992",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5924921141576438",
+      "pcd_shift: point cloud moved by (+0.00, +0.12, +0.03) m",
+      "warp: 1357 nodes bent by up to 0.62 m around s=82 m (radius 23 m)"
+    ]
+  },
+  "d860f53cce76": {
+    "count": 1,
+    "first_id": "000401",
+    "signatures": [
+      "hard_brake||3001052",
+      "hard_brake||3001082",
+      "mrm||"
+    ],
+    "fitness": 8.038233098401522,
+    "found_at_s": 42495.5,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: t_response: 1.0 -> 0.21517874393369057",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.08209382124328196",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.5230800442512654",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.30158932412148637",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.020476485728093564",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.3253259463517644",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.0473453252875324",
+      "pcd_shift: point cloud moved by (+0.07, +0.13, -0.14) m",
+      "move_stop_line: stop line of signal 1529 moved -0.13 m along the lane"
+    ]
+  },
+  "6e9183fc1ac3": {
+    "count": 1,
+    "first_id": "000416",
+    "signatures": [
+      "hard_brake||197",
+      "mrm||"
+    ],
+    "fitness": 6.066003227776429,
+    "found_at_s": 43886.7,
+    "changes": [
+      "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 2.602816496124448",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.023132113343889926",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.05596516602945718",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.23023697470309357",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.004320214313980948",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.0036831591965076384",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.003597346647820146",
+      "move_stop_line: stop line of signal 1439 moved -2.03 m along the lane"
+    ]
+  },
+  "20430de59064": {
+    "count": 1,
+    "first_id": "000421",
+    "signatures": [
+      "hard_brake||203",
+      "mrm||"
+    ],
+    "fitness": 6.771324962661966,
+    "found_at_s": 44337.5,
+    "changes": [
+      "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.48538110831623726",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 0.9067482310163757",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.011166455946479859",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.009446706751439743",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.18042509611237434",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.010254436208055388",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.003890527392157818",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.02747082189281473",
+      "warp: 1254 nodes bent by up to 0.70 m around s=160 m (radius 14 m)"
+    ]
+  },
+  "b995b422adee": {
+    "count": 1,
+    "first_id": "000433",
+    "signatures": [
+      "hard_brake||3013118",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 7.888217252673715,
+    "found_at_s": 45590.8,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 0.49836334005613603",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 5.882593629508454",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> True",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> 0.05016123556341637",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.07074574890544905",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.02615643246477725",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.0035608567615590114",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.01677408550716553",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5699400754687356",
+      "drop_signal: removed traffic-light regulatory element 1440"
+    ]
+  },
+  "427350f24e3e": {
+    "count": 1,
+    "first_id": "000498",
+    "signatures": [
+      "hard_brake||281",
+      "mrm||"
+    ],
+    "fitness": 6.1467863314810165,
+    "found_at_s": 51661.7,
+    "changes": [
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 0.30184605079379595",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 2.9894201179671738",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.8448706247549261",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.09345583504507354",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9924238074291298",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> 0.017681233288024758",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.010388023257813583",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.010134720565030925",
+      "pcd_shift: point cloud moved by (-0.12, +0.28, +0.12) m"
+    ]
+  },
+  "39c3750fc680": {
+    "count": 1,
+    "first_id": "000504",
+    "signatures": [
+      "hard_brake||68",
+      "mrm||",
+      "near_miss|pedestrian|",
+      "stuck||"
+    ],
+    "fitness": 12.5,
+    "found_at_s": 52250.9,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> False",
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 0.6111782995769051",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.1524925859378229",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.09543269267374227",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1081804262475265",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.007775929399217759",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.013277366935198664",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.014342115207728719",
+      "move_stop_line: stop line of signal 1359 moved +0.58 m along the lane"
+    ]
+  },
+  "1483786397ec": {
+    "count": 1,
+    "first_id": "000530",
+    "signatures": [
+      "hard_brake||315",
+      "mrm||"
+    ],
+    "fitness": 6.150706309316206,
+    "found_at_s": 54502.6,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: a_ego_min: -3.0 -> -1.5570046547734941",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 0.3951600349003821",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.02334987185205889",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.033419890779427364",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.12482020535389532",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.016127054947031105",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.011550836091111596",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.02036189227945503",
+      "pcd_drop: removed 6927 points within 11 m of s=61 m",
+      "speed_limit x0.95 on 979 lanelets (all)"
+    ]
+  },
+  "0a82e072e461": {
+    "count": 1,
+    "first_id": "000532",
+    "signatures": [
+      "collision|vehicle|517"
+    ],
+    "fitness": 13.13221263885498,
+    "found_at_s": 54641.2,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 5.079546194697617",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.07963947760843837",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.07524204198925862",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.08636725908140017",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.01470416081347451",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.014596236333955657",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5612473913350522",
+      "speed_limit x0.63 on 5 lanelets (route)",
+      "warp: 1036 nodes bent by up to 0.75 m around s=85 m (radius 13 m)"
+    ]
+  },
+  "364b7780d0ff": {
+    "count": 2,
+    "first_id": "000549",
+    "signatures": [
+      "near_miss|vehicle|",
+      "stuck||"
+    ],
+    "fitness": 6.5522343582583815,
+    "found_at_s": 56301.2,
+    "changes": [
+      "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.9302396913535625",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.044080014051621194",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.034729106727548434",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.17753323533480345",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.008377356893011733",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.012648472313574107",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.026412740820550933",
+      "move_stop_line: stop line of signal 1421 moved +2.02 m along the lane",
+      "warp: 1031 nodes bent by up to 0.20 m around s=183 m (radius 16 m)"
+    ]
+  },
+  "c07163cd8173": {
+    "count": 1,
+    "first_id": "000550",
+    "signatures": [
+      "hard_brake||36",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 9.969291783599214,
+    "found_at_s": 56416.8,
+    "changes": [
+      "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 2.2602258173364147",
+      "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.20287251795050976",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> -0.021453620924954883",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.06217231822875906",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.14552519026725713",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.007456812529198151",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.016214744947374956",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.01564871068704949",
+      "pcd_drop: removed 5394 points within 10 m of s=184 m",
+      "speed_limit x1.48 on 979 lanelets (all)"
+    ]
+  },
+  "623f18f37b42": {
+    "count": 1,
+    "first_id": "000565",
+    "signatures": [
+      "hard_brake||262",
+      "red_light||463"
+    ],
+    "fitness": 8.076035096473252,
+    "found_at_s": 57767.6,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> True",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.008486937989141574",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.013398779184013249",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.01899272515877795",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.016159263643561978",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.008197887535685965",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5644903904506804",
+      "pcd_shift: point cloud moved by (-0.03, -0.25, +0.12) m",
+      "drop_signal: removed traffic-light regulatory element 1490"
+    ]
+  },
+  "b61c32d0a321": {
+    "count": 1,
+    "first_id": "000571",
+    "signatures": [
+      "collision|vehicle|199"
+    ],
+    "fitness": 12.932344585661529,
+    "found_at_s": 58259.6,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 1.7997021551030041",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.09090640548384815",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.6354761241464214",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.2776152211489279",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.03854040341564011",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.31480139421513786",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.0324315115486904",
+      "drop_signal: removed traffic-light regulatory element 1457"
+    ]
+  },
+  "76f7a0b0be7a": {
+    "count": 1,
+    "first_id": "000592",
+    "signatures": [
+      "mrm||",
+      "red_light||322",
+      "stuck||"
+    ],
+    "fitness": 8.685686337261398,
+    "found_at_s": 59987.3,
+    "changes": [
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 1.2363466261336866",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.1392902596256706",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.4662606000678168",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.34252207595285966",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.015535637081242105",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.3232294034921605",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.0203319340691765",
+      "pcd_drop: removed 23419 points within 17 m of s=121 m"
+    ]
+  },
+  "f8dcfc5309da": {
+    "count": 1,
+    "first_id": "000593",
+    "signatures": [
+      "collision|vehicle|262"
+    ],
+    "fitness": 12.945396416206558,
+    "found_at_s": 60002.3,
+    "changes": [
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 2.1661316072403807",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.036402780206129456",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.11443894874879106",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.0739221260976062",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.008307548395808387",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.015376055949392141",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.020963061303194704",
+      "speed_limit x0.97 on 979 lanelets (all)"
+    ]
+  },
+  "41563e37a531": {
+    "count": 1,
+    "first_id": "000600",
+    "signatures": [
+      "hard_brake||97",
+      "mrm||"
+    ],
+    "fitness": 6.033422812865208,
+    "found_at_s": 60610.7,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 1.2244027604916154",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.19444714107533828",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.5909562341123271",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.2799079063062859",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.040944041256704186",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.3056004928787532",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.046463739769803",
+      "warp: 1534 nodes bent by up to 0.76 m around s=150 m (radius 29 m)",
+      "drop_signal: removed traffic-light regulatory element 1342"
+    ]
+  },
+  "c1e505cca2b7": {
+    "count": 1,
+    "first_id": "000608",
+    "signatures": [
+      "mrm||",
+      "near_miss|pedestrian|",
+      "red_light||463"
+    ],
+    "fitness": 13.299166769895365,
+    "found_at_s": 61182.6,
+    "changes": [
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 2.788143770994168",
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 19.527470138032847",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.11486306750244209",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.06981130650588077",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.1423436925688806",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.013872245777863442",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.0004524563623165105",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.003879275678137298",
+      "pcd_shift: point cloud moved by (+0.12, -0.23, -0.07) m",
+      "move_stop_line: stop line of signal 1490 moved -0.51 m along the lane"
+    ]
+  },
+  "f5008bc439bc": {
+    "count": 1,
+    "first_id": "000610",
+    "signatures": [
+      "hard_brake||159",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 7.558884185081576,
+    "found_at_s": 61371.0,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: limit.min_acc: -2.5 -> -1.4122111794214818",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 5.113888179431241",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.984363473074903",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> 0.07288998896178078",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9155428800417686",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.019342884376655222",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.03016982515663374",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.015019831072899878",
+      "warp: 945 nodes bent by up to 0.90 m around s=59 m (radius 27 m)"
+    ]
+  },
+  "b24f772469ce": {
+    "count": 1,
+    "first_id": "000612",
+    "signatures": [
+      "collision|vehicle|148"
+    ],
+    "fitness": 11.906707643949792,
+    "found_at_s": 61473.3,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 11.089794381488154",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 1.5409322567692134",
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 1.388420708853119",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.13652748047442137",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.012585952907353273",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.11143863145097205",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.004696669101641562",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.011577659072488866",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.00010118824096904191",
+      "pcd_shift: point cloud moved by (+0.18, -0.23, -0.08) m",
+      "move_stop_line: stop line of signal 1336 moved +1.71 m along the lane"
+    ]
+  },
+  "91ee1c2b2d7d": {
+    "count": 1,
+    "first_id": "000623",
+    "signatures": [
+      "collision|vehicle|49"
+    ],
+    "fitness": 12.870423191215616,
+    "found_at_s": 62341.3,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> False",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 0.38597389529937665",
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> False",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.8934192744928204",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> 0.05767573315105895",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.935811525572149",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> 0.016660893855649724",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.004171397287641761",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.03142026359085827",
+      "speed_limit x0.67 on 979 lanelets (all)",
+      "move_stop_line: stop line of signal 1361 moved -2.68 m along the lane"
+    ]
+  },
+  "f7bfa1505eb7": {
+    "count": 1,
+    "first_id": "000641",
+    "signatures": [
+      "hard_brake||231"
+    ],
+    "fitness": 3.127201862263214,
+    "found_at_s": 63893.9,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 3.937393579421941",
+      "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.523265884219291",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.959444997317835",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> 0.09957226506153538",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 2.0262447905787617",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.0044971349894144695",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.0046504454097341195",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.011347070719927",
+      "drop_signal: removed traffic-light regulatory element 1465",
+      "drop_signal: removed traffic-light regulatory element 1465"
+    ]
+  },
+  "cf6b860e24c0": {
+    "count": 1,
+    "first_id": "000648",
+    "signatures": [
+      "hard_brake||227",
+      "mrm||"
+    ],
+    "fitness": 6.542154763067869,
+    "found_at_s": 64496.9,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> True",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.06979141220646798",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.055268349197375756",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.2590295706805261",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.0013593862227039392",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.00922740813831108",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.012605782867409113",
+      "warp: 1252 nodes bent by up to 0.47 m around s=184 m (radius 26 m)"
+    ]
+  },
+  "e5a2c174551f": {
+    "count": 1,
+    "first_id": "000650",
+    "signatures": [
+      "collision|pedestrian|453"
+    ],
+    "fitness": 13.45005592248711,
+    "found_at_s": 64632.7,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/motion_planning/motion_velocity_planner/obstacle_stop.param.yaml: stop_planning.stop_margin: 5.0 -> 1.9897525234254898",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: limit.min_acc: -2.5 -> -1.9642751563938936",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 2.974647995395665",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.029694195150309285",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.06087664549522512",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.09474934573704977",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.011768924125672662",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.0011677293697376495",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5726467017937664",
+      "move_stop_line: stop line of signal 1483 moved +0.16 m along the lane",
+      "speed_limit x1.21 on 979 lanelets (all)"
+    ]
+  },
+  "2220c8b43664": {
+    "count": 1,
+    "first_id": "000651",
+    "signatures": [
+      "hard_brake||140",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 7.356959177361959,
+    "found_at_s": 64775.0,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 2.9550088893481234",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.041066446386745115",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.012001844809391884",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1144456899827441",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.004855584441717409",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.0019327798006205446",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.029451498383644754",
+      "pcd_drop: removed 9091 points within 13 m of s=50 m",
+      "speed_limit x1.44 on 979 lanelets (all)"
+    ]
+  },
+  "47f56fe453de": {
+    "count": 1,
+    "first_id": "000657",
+    "signatures": [
+      "collision|vehicle|3001271"
+    ],
+    "fitness": 12.0,
+    "found_at_s": 65207.2,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 3.451790529287855",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 1.8694533135394455",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 2.521593919091714",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.04060611042901266",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.07879215526361061",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.04006585644925634",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.0040331346634011715",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> -0.01516933515082609",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5777433781133938",
+      "pcd_drop: removed 7737 points within 12 m of s=83 m",
+      "move_stop_line: stop line of signal 1436 moved +0.43 m along the lane"
+    ]
+  },
+  "ecc82e0a6132": {
+    "count": 1,
+    "first_id": "000673",
+    "signatures": [
+      "red_light||517"
+    ],
+    "fitness": 4.891756927541482,
+    "found_at_s": 66562.3,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> False",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 1.009990237692346",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.9832497590394769",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.038146267068309814",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9416773980477469",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.019300737252446423",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.002856769259096271",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.06261182313034455",
+      "drop_signal: removed traffic-light regulatory element 1350"
+    ]
+  },
+  "ba02cf02ed1a": {
+    "count": 1,
+    "first_id": "000674",
+    "signatures": [
+      "speeding||3001271"
+    ],
+    "fitness": 1.2246230026431437,
+    "found_at_s": 66726.8,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 5.327338579994983",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.8263972922811721",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> 0.06817979041043451",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9721388374906297",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> 0.01339091214393499",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.031655094631152444",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.021945418420335448",
+      "move_stop_line: stop line of signal 1436 moved -1.22 m along the lane"
+    ]
+  },
+  "6ca42a17ebd9": {
+    "count": 1,
+    "first_id": "000688",
+    "signatures": [
+      "near_miss|pedestrian|"
+    ],
+    "fitness": 6.637857437133789,
+    "found_at_s": 67899.2,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 7.563416563235673",
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 78.76757897492264",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.03063657432516015",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.07642057296822409",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.07281180836192139",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.1400579278609144",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.01083185036695105",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.142187541621141",
+      "pcd_shift: point cloud moved by (+0.35, +0.44, -0.22) m"
+    ]
+  },
+  "2de1cc55800d": {
+    "count": 1,
+    "first_id": "000695",
+    "signatures": [
+      "hard_brake||281",
+      "mrm||",
+      "near_miss|pedestrian|",
+      "red_light||454"
+    ],
+    "fitness": 16.0,
+    "found_at_s": 68596.5,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 4.428612476751997",
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 78.30626583704071",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.18069882089417894",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.026626244411009387",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.22063175849652902",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.01422083307495722",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.006989977260857511",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.02561034379952934",
+      "pcd_shift: point cloud moved by (-0.30, -0.43, -0.02) m",
+      "warp: 1093 nodes bent by up to 0.19 m around s=160 m (radius 17 m)"
+    ]
+  },
+  "bd7b7743be01": {
+    "count": 1,
+    "first_id": "000702",
+    "signatures": [
+      "mrm||",
+      "near_miss|pedestrian|",
+      "stuck||"
+    ],
+    "fitness": 10.91475534439087,
+    "found_at_s": 69194.1,
+    "changes": [
+      "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 2.4521185159942083",
+      "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 2.4883720267006737",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 4.135883889701875",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.9730416224303893",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> 0.073097917220868",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9065383219540186",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.020700303705132296",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.03466687172708313",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.01618188490309362",
+      "warp: 619 nodes bent by up to 0.49 m around s=179 m (radius 17 m)"
+    ]
+  },
+  "4a3d6ae286e1": {
+    "count": 1,
+    "first_id": "000747",
+    "signatures": [
+      "collision|vehicle|165"
+    ],
+    "fitness": 12.0,
+    "found_at_s": 73409.5,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: limit.min_acc: -2.5 -> -2.2240701409954085",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 0.1754425366065659",
+      "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 1.0138818733447517",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.8740186764907385",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.015439344532101273",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9976207333307607",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.012375250834765528",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.018077268068749895",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.026266996692201984",
+      "speed_limit x1.16 on 979 lanelets (all)"
+    ]
+  },
+  "158f0fbce298": {
+    "count": 1,
+    "first_id": "000749",
+    "signatures": [
+      "hard_brake||176",
+      "near_miss|vehicle|",
+      "stuck||"
+    ],
+    "fitness": 10.228421449661255,
+    "found_at_s": 73618.1,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 1.3620939233247382",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.029408299440575353",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.0725891533377332",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.08328369841125094",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.009682621581319696",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.0004695293468835321",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.010322199390996711",
+      "pcd_shift: point cloud moved by (+0.05, +0.09, -0.10) m",
+      "move_stop_line: stop line of signal 1439 moved -0.66 m along the lane"
+    ]
+  },
+  "78a4e7d68168": {
+    "count": 1,
+    "first_id": "000778",
+    "signatures": [
+      "hard_brake||38",
+      "mrm||"
+    ],
+    "fitness": 6.505742075607873,
+    "found_at_s": 76145.3,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 4.0493038551909715",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: limit.min_acc: -2.5 -> -2.1454726150253873",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 1.2280119995218688",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.1165442744723204",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.025516963309958188",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.02346816132644014",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.011703457229284077",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.000577465831968868",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.018829381053002484",
+      "move_stop_line: stop line of signal 1594 moved +1.33 m along the lane"
+    ]
+  },
+  "3495b0bbfcd7": {
+    "count": 1,
+    "first_id": "000812",
+    "signatures": [
+      "red_light||507"
+    ],
+    "fitness": 5.018093788421476,
+    "found_at_s": 79002.1,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> False",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.013288467696678158",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.040600620440486825",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.08755110903688437",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.13755403709004",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.005641868062868607",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1366970231528444",
+      "warp: 1071 nodes bent by up to 0.90 m around s=64 m (radius 17 m)"
+    ]
+  },
+  "3bfd6b03f419": {
+    "count": 1,
+    "first_id": "000821",
+    "signatures": [
+      "collision|vehicle|3001097"
+    ],
+    "fitness": 12.0,
+    "found_at_s": 79782.8,
+    "changes": [
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 21.106232067659036",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> -0.06436474441915771",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.07378569758220949",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> -0.09596809824576379",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.1514470294127626",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> -0.016714975255423897",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.141327971502587",
+      "pcd_drop: removed 13228 points within 17 m of s=77 m",
+      "pcd_drop: removed 2231 points within 15 m of s=70 m"
+    ]
+  },
+  "e2ec29ddcb80": {
+    "count": 1,
+    "first_id": "000853",
+    "signatures": [
+      "hard_brake||54",
+      "mrm||",
+      "stuck||"
+    ],
+    "fitness": 7.548209495025027,
+    "found_at_s": 82563.8,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 2.217628845762725",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.006082028277536497",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.07320030507838692",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.1768870968929864",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.0028347514905333153",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.017903081393844267",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.005885330579044442",
+      "speed_limit x0.81 on 979 lanelets (all)"
+    ]
+  },
+  "7e4fc91425d9": {
+    "count": 1,
+    "first_id": "000887",
+    "signatures": [
+      "collision|vehicle|82"
+    ],
+    "fitness": 12.966508043929084,
+    "found_at_s": 85173.4,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 5.549640756277483",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 0.9101830232440972",
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 67.53036227185294",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.07724052379898637",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.05897942744120799",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.06887426228284227",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.006395567277872934",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.01200343193456192",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5743751715067524",
+      "move_stop_line: stop line of signal 1350 moved +1.73 m along the lane",
+      "drop_signal: removed traffic-light regulatory element 1350"
+    ]
+  },
+  "5ca97cccc9e9": {
+    "count": 1,
+    "first_id": "000892",
+    "signatures": [
+      "red_light||319"
+    ],
+    "fitness": 4.862809446623215,
+    "found_at_s": 85535.4,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/intersection.param.yaml: stuck_vehicle.stuck_vehicle_detect_dist: 5.0 -> 3.798677284651853",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.9302480063034357",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.0671036983218632",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 1.9714969543614917",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.004055045555193533",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.0042279935708603045",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.02010518432525249",
+      "pcd_drop: removed 2416 points within 7 m of s=43 m",
+      "warp: 1611 nodes bent by up to 0.69 m around s=18 m (radius 29 m)"
+    ]
+  },
+  "0343b557faf1": {
+    "count": 1,
+    "first_id": "000914",
+    "signatures": [
+      "near_miss|vehicle|",
+      "speeding||3001271"
+    ],
+    "fitness": 7.122354507446289,
+    "found_at_s": 87372.9,
+    "changes": [
+      "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.84529879683074",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 1.6747610244791669",
+      "autoware_planning_config/config/scenario_planning/common/autoware_velocity_smoother/velocity_smoother.param.yaml: min_curve_velocity: 2.0 -> 2.6761870227422673",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.x: 0.9 -> 0.8884315145998051",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.y: 0.0 -> -0.011923361156059409",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.z: 2.0 -> 2.011433423581497",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.roll: -0.001 -> -0.01612139281796546",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.pitch: 0.015 -> 0.0076105994735091356",
+      "awsim_sensor_kit_description/config/sensors_calibration.yaml: base_link.sensor_kit_base_link.yaw: -0.0364 -> -0.06000997995126112",
+      "pcd_shift: point cloud moved by (-0.07, -0.09, +0.02) m",
+      "drop_signal: removed traffic-light regulatory element 1436"
+    ]
+  },
+  "786704e24926": {
+    "count": 1,
+    "first_id": "000918",
+    "signatures": [
+      "hard_brake||376",
+      "hard_brake||97",
+      "mrm||"
+    ],
+    "fitness": 8.342919631869728,
+    "found_at_s": 87700.7,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> False",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 1.7703507495098747",
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: limit.min_acc: -2.5 -> -1.1296247799119086",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.08192942040177312",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.08286025860799706",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.14752296358162856",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.004512692413652947",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.009013421152481684",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.008376899338891228",
+      "speed_limit x1.31 on 979 lanelets (all)",
+      "warp: 801 nodes bent by up to 0.43 m around s=135 m (radius 19 m)"
+    ]
+  },
+  "1333db88dcb8": {
+    "count": 1,
+    "first_id": "000925",
+    "signatures": [
+      "red_light||327",
+      "stuck||"
+    ],
+    "fitness": 5.738942905013205,
+    "found_at_s": 88238.0,
+    "changes": [
+      "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: t_response: 1.0 -> 0.9137501030233071",
+      "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 45.2927146153648",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.007072059143723643",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.04735401800871311",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.11914796414163722",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.017647161366817453",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.0015516899056602952",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.01904896137900643",
+      "pcd_shift: point cloud moved by (-0.01, -0.00, -0.02) m",
+      "drop_signal: removed traffic-light regulatory element 1367"
+    ]
+  },
+  "9d7b4ea23853": {
+    "count": 1,
+    "first_id": "000938",
+    "signatures": [
+      "hard_brake||3013102",
+      "near_miss|vehicle|",
+      "stuck||"
+    ],
+    "fitness": 9.678614648538879,
+    "found_at_s": 89262.8,
+    "changes": [
+      "autoware_planning_config/config/scenario_planning/common/common.param.yaml: limit.min_acc: -2.5 -> -4.0060563440405295",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.07816219845600475",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.05984385703923683",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.027537356600242507",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.0027225942510394063",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.007599375959674245",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.603539783969117",
+      "pcd_shift: point cloud moved by (+0.25, +0.31, -0.02) m",
+      "drop_signal: removed traffic-light regulatory element 1442"
+    ]
+  },
+  "bd4c3c7de10d": {
+    "count": 1,
+    "first_id": "000948",
+    "signatures": [
+      "collision|vehicle|78"
+    ],
+    "fitness": 12.925643239955855,
+    "found_at_s": 90046.0,
+    "changes": [
+      "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 2.1945493379897187",
+      "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 1.1879377027374562",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.07623973078277367",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.6204650331780129",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.21066773354169327",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.04329995503459364",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.30314560170001487",
+      "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.0374521645478911",
+      "pcd_shift: point cloud moved by (-0.27, +0.19, -0.02) m"
+    ]
+  }
+}

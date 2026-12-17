@@ -1,0 +1,57 @@
+{
+  "id": "000174",
+  "status": "ok",
+  "wall_s": 174.99,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 10.04182595153994,
+  "metrics": {
+    "min_dist": 0.6386154664610431,
+    "min_ttc": 0.0,
+    "max_decel": 3.2128334045410156,
+    "max_jerk": 37.572288513183594,
+    "longest_still_s": 0.19999999999998863,
+    "max_speed_ratio": 0.6677181816101073,
+    "goal_reached": 0.0,
+    "mrm_total_s": 2.0500000000000007,
+    "sim_time": 22.349999999998737,
+    "closest": "pedestrian2"
+  },
+  "violations": [
+    {
+      "kind": "red_light",
+      "time": 12.6,
+      "detail": {
+        "lanelet": 577,
+        "signal": 1361
+      },
+      "signature": "red_light||577"
+    },
+    {
+      "kind": "mrm",
+      "time": 3.8,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.05,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 22.35,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 1.8683553344619805",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.14747101958527098",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.4859093203198519",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.2775605609125411",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.022928510371688283",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.3185576035420569",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.044304322588524",
+    "drop_signal: removed traffic-light regulatory element 1361"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "000132",
+  "status": "ok",
+  "wall_s": 171.92,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 10.251269955369803,
+  "metrics": {
+    "min_dist": 6.959566821494906,
+    "min_ttc": 4.674671869637935,
+    "max_decel": 11.822435855865479,
+    "max_jerk": 162.2551441192627,
+    "longest_still_s": 2.499999999999865,
+    "max_speed_ratio": 0.6679444885253906,
+    "goal_reached": 1.0,
+    "mrm_total_s": 1.7000000000000008,
+    "sim_time": 50.99999999999711,
+    "closest": "pedestrian1"
+  },
+  "violations": [
+    {
+      "kind": "red_light",
+      "time": 23.85,
+      "detail": {
+        "lanelet": 358,
+        "signal": 1529
+      },
+      "signature": "red_light||358"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 45.25,
+      "detail": {
+        "decel": 11.82,
+        "lanelet": 3001082
+      },
+      "signature": "hard_brake||3001082"
+    },
+    {
+      "kind": "mrm",
+      "time": 16.4,
+      "detail": {
+        "state": "MRM_SUCCEEDED",
+        "episode_s": 0.3,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 1.653608316232841",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.11254139345874305",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.02817619621458594",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.12641002917267946",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.018711874353136506",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.01183522555932858",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.010421089426969128",
+    "pcd_shift: point cloud moved by (+0.32, -0.30, -0.04) m",
+    "pcd_shift: point cloud moved by (+0.24, +0.03, +0.02) m"
+  ]
+}

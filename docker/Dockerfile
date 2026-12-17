@@ -55,6 +55,8 @@ RUN mkdir -p /opt/adsfuzz/maps && cd /opt/adsfuzz/maps \
 #     Ubuntu's numpy-1 matplotlib would clash with Scenic's numpy-2)
 COPY pyproject.toml /opt/adsfuzz/src/pyproject.toml
 COPY adsfuzz /opt/adsfuzz/src/adsfuzz
+# targets/autoware.py reads configs/autoware_params.yaml relative to the package
+COPY configs /opt/adsfuzz/src/configs
 RUN python3 -m venv /opt/adsfuzz-venv \
  && ln -sf /opt/adsfuzz-venv/bin/adsfuzz /usr/local/bin/adsfuzz \
  && /opt/adsfuzz-venv/bin/pip install --no-cache-dir -U pip \

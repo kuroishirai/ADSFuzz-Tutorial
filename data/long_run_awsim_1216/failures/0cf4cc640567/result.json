@@ -1,0 +1,48 @@
+{
+  "id": "000016",
+  "status": "ok",
+  "wall_s": 198.27,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 1.7504751306407587,
+  "metrics": {
+    "min_dist": 85.7372708362479,
+    "min_ttc": 1000.0,
+    "max_decel": 2.274169921875,
+    "max_jerk": 33.7127685546875,
+    "longest_still_s": 38.94999999999779,
+    "max_speed_ratio": 0.728171630859375,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.2,
+    "sim_time": 75.04999999999575,
+    "closest": "pedestrian1"
+  },
+  "violations": [
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 38.9
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 99.8688727758803",
+    "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.19743850915758815",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.03106032937743286",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.017176671047507835",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.08344018745313674",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.0023918635172919464",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.012531952043051551",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5570962708295288",
+    "pcd_shift: point cloud moved by (+0.16, +0.23, +0.05) m",
+    "move_stop_line: stop line of signal 1367 moved -1.84 m along the lane"
+  ]
+}

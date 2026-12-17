@@ -1,0 +1,68 @@
+{
+  "id": "000185",
+  "status": "ok",
+  "wall_s": 258.55,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 9.402904293716315,
+  "metrics": {
+    "min_dist": 1.2150741932659206,
+    "min_ttc": 0.0,
+    "max_decel": 30.734972953796387,
+    "max_jerk": 441.9539451599121,
+    "longest_still_s": 32.599999999998154,
+    "max_speed_ratio": 0.5800623321533203,
+    "goal_reached": 0.0,
+    "mrm_total_s": 11.800000000000033,
+    "sim_time": 75.04999999999575,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "mrm",
+      "time": 3.85,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.15,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 39.0,
+      "detail": {
+        "decel": 8.64,
+        "lanelet": 174
+      },
+      "signature": "hard_brake||174"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 32.6
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.9197493046451803",
+    "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: t_response: 1.0 -> 1.7854793744970325",
+    "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 70.31002286702028",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.1659147787214516",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.024681545103402897",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.19218138103389057",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.016155375535680635",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.013363182329283818",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.019754637565038237",
+    "speed_limit x0.93 on 979 lanelets (all)",
+    "warp: 1670 nodes bent by up to 0.65 m around s=180 m (radius 19 m)"
+  ]
+}

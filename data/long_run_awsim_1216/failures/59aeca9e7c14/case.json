@@ -1,0 +1,120 @@
+{
+  "id": "000266",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 24,
+      "start_s": 16.889811388681736,
+      "goal_back_off": 23.545214394457048,
+      "timeout_s": 75.0,
+      "end": "timeout",
+      "end_frac": 0.7032076612284942
+    },
+    "actors": [
+      {
+        "type": "scripted_pedestrian",
+        "anchor": 0,
+        "vehicle": "Motorcycle",
+        "params": {
+          "gap": 9.014600097298548,
+          "offset": -0.9959319566946725,
+          "speed": 1.7175290762761868
+        },
+        "appear_t": null,
+        "despawn_t": null,
+        "steps": [
+          {
+            "trig": "time",
+            "at": 18.23,
+            "dist": 52.33,
+            "a": "despawn",
+            "v": 2.51,
+            "acc": -1.5,
+            "dir": "left",
+            "ds": 19.71,
+            "doff": 0.38
+          },
+          {
+            "trig": "dist",
+            "at": 9.7,
+            "dist": 38.44,
+            "a": "set_pose",
+            "v": 2.84,
+            "acc": 3.27,
+            "dir": "left",
+            "ds": 42.03,
+            "doff": 3.23
+          },
+          {
+            "trig": "time",
+            "at": 1.85,
+            "dist": 45.76,
+            "a": "stop",
+            "v": 1.06,
+            "acc": -2.56,
+            "dir": "left",
+            "ds": 37.36,
+            "doff": -2.55
+          }
+        ]
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          22.8
+        ],
+        [
+          "red",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "yellow",
+          1000000.0
+        ]
+      ],
+      "offset_s": 4.6880027841620215
+    },
+    "seed": 937560524,
+    "sensors": {
+      "frame": "sensor_kit_base_link.traffic_light_left_camera/camera_link",
+      "dx": 0.06217788040064179,
+      "dy": -0.010447339748328413,
+      "dz": -0.03986893457132175,
+      "droll": -0.013931272296237883,
+      "dpitch": -0.019077369902664874,
+      "dyaw": 0.007337346698529194,
+      "lidar_channels": 56,
+      "lidar_hres_deg": 0.2478006830129039,
+      "imu_noise": 0.0033219149920740917
+    },
+    "autoware": {
+      "obstacle_stop_margin": 9.652729756279903
+    },
+    "map": [
+      {
+        "op": "drop_signal",
+        "k": 2
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 4.768836648090909,
+      "sun_azimuth_deg": 305.38186238414653,
+      "sun_intensity_scale": 0.3097121035459273,
+      "fog_visibility_m": 133.26413173039072,
+      "exposure_bias": -1.4504856307116833,
+      "rain": true,
+      "rain_mmh": 25.363393627716302
+    }
+  },
+  "seed": 1332666064,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

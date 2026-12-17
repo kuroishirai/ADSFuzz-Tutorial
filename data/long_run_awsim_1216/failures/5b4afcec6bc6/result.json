@@ -1,0 +1,51 @@
+{
+  "id": "000205",
+  "status": "ok",
+  "wall_s": 181.06,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 7.01880892299528,
+  "metrics": {
+    "min_dist": 2.9529887286225804,
+    "min_ttc": 1.461412114933948,
+    "max_decel": 14.288487434387207,
+    "max_jerk": 182.0068359375,
+    "longest_still_s": 1.3499999999999233,
+    "max_speed_ratio": 0.8122337265014649,
+    "goal_reached": 1.0,
+    "mrm_total_s": 5.14999999999999,
+    "sim_time": 24.349999999998623,
+    "closest": "pedestrian1"
+  },
+  "violations": [
+    {
+      "kind": "mrm",
+      "time": 3.25,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.0,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 14.45,
+      "detail": {
+        "decel": 6.39,
+        "lanelet": 360
+      },
+      "signature": "hard_brake||360"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 1.436530959986365",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.0936268235685551",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.07677613856280566",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1296055238890583",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.007662360544539944",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.012991512896549807",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.025999391420707067",
+    "drop_signal: removed traffic-light regulatory element 1531"
+  ]
+}

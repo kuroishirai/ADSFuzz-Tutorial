@@ -1,0 +1,93 @@
+{
+  "id": "000592",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 42,
+      "start_s": 21.905752627941524,
+      "goal_back_off": 8.33710234731377,
+      "timeout_s": 75.0,
+      "end": "timeout",
+      "end_frac": 0.7642607771778173
+    },
+    "actors": [
+      {
+        "type": "cruise",
+        "anchor": 0,
+        "vehicle": "Truck",
+        "params": {
+          "gap": 37.21358347165153,
+          "speed": 10.529119791556816
+        },
+        "appear_t": null,
+        "despawn_t": 13.93
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          17.61
+        ],
+        [
+          "red",
+          18.55
+        ],
+        [
+          "red",
+          16.19
+        ],
+        [
+          "red",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 5.723526188421516
+    },
+    "seed": 1866047939,
+    "sensors": {
+      "frame": "sensor_kit_base_link.camera0/camera_link",
+      "dx": 0.03198025962567058,
+      "dy": -0.09716939993218324,
+      "dz": -0.06555207595285964,
+      "droll": 0.009464362918757897,
+      "dpitch": 0.008229403492160513,
+      "dyaw": -0.014668065930823277,
+      "lidar_channels": 33,
+      "lidar_hres_deg": 0.13140191144927635,
+      "imu_noise": 0.01193121046056561
+    },
+    "autoware": {
+      "loc_error_warn_ellipse": 1.2363466261336866
+    },
+    "map": [
+      {
+        "op": "pcd_drop",
+        "s": 121.3,
+        "radius": 17.0
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 3.349379837678571,
+      "sun_azimuth_deg": 5.385888058522785,
+      "sun_intensity_scale": 0.7643918549097207,
+      "fog_visibility_m": 2198.5862830297433,
+      "exposure_bias": 0.18792300413729723,
+      "rain": true,
+      "rain_mmh": 25.04725014687321
+    }
+  },
+  "seed": 871736866,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

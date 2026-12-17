@@ -1,0 +1,67 @@
+{
+  "id": "000433",
+  "status": "ok",
+  "wall_s": 219.02,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 7.888217252673715,
+  "metrics": {
+    "min_dist": 4.151754555537333,
+    "min_ttc": 3.7572260511181494,
+    "max_decel": 23.256874084472656,
+    "max_jerk": 327.22668647766113,
+    "longest_still_s": 43.299999999997546,
+    "max_speed_ratio": 0.2686987209320068,
+    "goal_reached": 0.0,
+    "mrm_total_s": 4.099999999999993,
+    "sim_time": 75.04999999999575,
+    "closest": "vehicle2"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 14.95,
+      "detail": {
+        "decel": 15.56,
+        "lanelet": 3013118
+      },
+      "signature": "hard_brake||3013118"
+    },
+    {
+      "kind": "mrm",
+      "time": 14.9,
+      "detail": {
+        "state": "MRM_SUCCEEDED",
+        "episode_s": 0.55,
+        "total_s": 0.6
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 43.3
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 0.49836334005613603",
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 5.882593629508454",
+    "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> True",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> 0.05016123556341637",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> 0.07074574890544905",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.02615643246477725",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> 0.0035608567615590114",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.01677408550716553",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5699400754687356",
+    "drop_signal: removed traffic-light regulatory element 1440"
+  ]
+}

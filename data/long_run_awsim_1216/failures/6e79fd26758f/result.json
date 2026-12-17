@@ -1,0 +1,57 @@
+{
+  "id": "000221",
+  "status": "ok",
+  "wall_s": 207.58,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 6.6695230120155,
+  "metrics": {
+    "min_dist": 5.953796143251188,
+    "min_ttc": 3.8006553988701337,
+    "max_decel": 8.819103240966797,
+    "max_jerk": 101.91726684570312,
+    "longest_still_s": 24.499999999998607,
+    "max_speed_ratio": 0.6753984260559082,
+    "goal_reached": 0.0,
+    "mrm_total_s": 7.599999999999981,
+    "sim_time": 42.099999999997614,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "mrm",
+      "time": 3.05,
+      "detail": {
+        "state": "MRM_SUCCEEDED",
+        "episode_s": 0.05,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 38.2,
+      "detail": {
+        "decel": 6.87,
+        "lanelet": 121
+      },
+      "signature": "hard_brake||121"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 42.1,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: common.lost_detection_timeout: 1.0 -> 0.9196064695605174",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.05592544224664617",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.006809234224459046",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.17042784768042418",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.019957052600657058",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.018204530949931807",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> 0.0266114705695934",
+    "warp: 1577 nodes bent by up to 0.37 m around s=36 m (radius 27 m)"
+  ]
+}

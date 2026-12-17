@@ -1,0 +1,51 @@
+{
+  "id": "000416",
+  "status": "ok",
+  "wall_s": 144.73,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 6.066003227776429,
+  "metrics": {
+    "min_dist": 29.301548384490182,
+    "min_ttc": 1000.0,
+    "max_decel": 22.420949935913086,
+    "max_jerk": 360.5152130126953,
+    "longest_still_s": 8.499999999999517,
+    "max_speed_ratio": 0.6566705703735352,
+    "goal_reached": 1.0,
+    "mrm_total_s": 3.4999999999999956,
+    "sim_time": 37.29999999999789,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 28.1,
+      "detail": {
+        "decel": 22.42,
+        "lanelet": 197
+      },
+      "signature": "hard_brake||197"
+    },
+    {
+      "kind": "mrm",
+      "time": 4.75,
+      "detail": {
+        "state": "MRM_FAILED",
+        "episode_s": 0.55,
+        "total_s": 0.9
+      },
+      "signature": "mrm||"
+    }
+  ],
+  "notes": [
+    "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 2.602816496124448",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.023132113343889926",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> -0.05596516602945718",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.23023697470309357",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> -0.004320214313980948",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> 0.0036831591965076384",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.003597346647820146",
+    "move_stop_line: stop line of signal 1439 moved -2.03 m along the lane"
+  ]
+}

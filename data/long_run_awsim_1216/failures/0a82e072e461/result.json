@@ -1,0 +1,44 @@
+{
+  "id": "000532",
+  "status": "ok",
+  "wall_s": 134.63,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 13.13221263885498,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.0,
+    "max_decel": 1.3221263885498047,
+    "max_jerk": 15.529823303222656,
+    "longest_still_s": 1.249999999999929,
+    "max_speed_ratio": 0.377553337097168,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 24.299999999998626,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "collision",
+      "time": 24.3,
+      "detail": {
+        "other": "vehicle1",
+        "other_kind": "vehicle",
+        "ego_speed": 2.69,
+        "lanelet": 517
+      },
+      "signature": "collision|vehicle|517"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: max_vel: 16.67 -> 5.079546194697617",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.07963947760843837",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.07524204198925862",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> 0.08636725908140017",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.01470416081347451",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.014596236333955657",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5612473913350522",
+    "speed_limit x0.63 on 5 lanelets (route)",
+    "warp: 1036 nodes bent by up to 0.75 m around s=85 m (radius 13 m)"
+  ]
+}

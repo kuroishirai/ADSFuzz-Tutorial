@@ -1,0 +1,97 @@
+{
+  "id": "000251",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 43,
+      "start_s": 9.192302197606406,
+      "goal_back_off": 21.954903047261173,
+      "timeout_s": 75.0,
+      "end": "timeout",
+      "end_frac": 0.9840014670159147
+    },
+    "actors": [
+      {
+        "type": "cruise",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "gap": 61.79708134933238,
+          "speed": 8.706949407561845
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "yellow",
+          13.63
+        ],
+        [
+          "yellow",
+          18.83
+        ],
+        [
+          "yellow",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "red",
+          12.3
+        ],
+        [
+          "yellow",
+          10.64
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 0.8831982961060769
+    },
+    "seed": 1290282557,
+    "sensors": {
+      "frame": "sensor_kit_base_link.tamagawa/imu_link",
+      "dx": 0.03344261888370681,
+      "dy": 0.0786749591622837,
+      "dz": -0.05882967416575766,
+      "droll": -0.010018720196154992,
+      "dpitch": -0.015622650218050774,
+      "dyaw": 0.01367697966161513,
+      "lidar_channels": 55,
+      "lidar_hres_deg": 0.1573793041073237,
+      "imu_noise": 0.02340232782591789
+    },
+    "autoware": {
+      "aeb_use_pointcloud": true
+    },
+    "map": [
+      {
+        "op": "move_stop_line",
+        "k": 2,
+        "d": 1.91
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 17.971725557767662,
+      "sun_azimuth_deg": 89.19690507528712,
+      "sun_intensity_scale": 0.48721099116372646,
+      "fog_visibility_m": 218.9315608720946,
+      "exposure_bias": 0.5721280112754679,
+      "rain": false,
+      "rain_mmh": 22.785837530890444
+    }
+  },
+  "seed": 1409452269,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "000005",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 45,
+      "start_s": 5.530272807217202,
+      "goal_back_off": 25.54951728574539,
+      "timeout_s": 75.0,
+      "end": "reach",
+      "end_frac": 0.513809475686441
+    },
+    "actors": [
+      {
+        "type": "scripted_pedestrian",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "gap": 47.252435302928504,
+          "offset": -2.9222439044208555,
+          "speed": 1.9229918057196158
+        },
+        "appear_t": 12.77,
+        "despawn_t": null,
+        "steps": [
+          {
+            "trig": "time",
+            "at": 2.09,
+            "dist": 30.21,
+            "a": "stop",
+            "v": 1.08,
+            "acc": 2.27,
+            "dir": "left",
+            "ds": 59.1,
+            "doff": 3.86
+          }
+        ]
+      },
+      {
+        "type": "scripted_pedestrian",
+        "anchor": 0,
+        "vehicle": "Motorcycle",
+        "params": {
+          "gap": 89.84555886972666,
+          "offset": 1.62077751786126,
+          "speed": 2.624097016498252
+        },
+        "appear_t": null,
+        "despawn_t": null,
+        "steps": [
+          {
+            "trig": "time",
+            "at": 0.19,
+            "dist": 43.81,
+            "a": "stop",
+            "v": 2.24,
+            "acc": -2.82,
+            "dir": "right",
+            "ds": -17.16,
+            "doff": -2.81
+          },
+          {
+            "trig": "time",
+            "at": 16.85,
+            "dist": 37.06,
+            "a": "walk_to",
+            "v": 2.15,
+            "acc": 2.07,
+            "dir": "left",
+            "ds": 44.0,
+            "doff": 0.13
+          },
+          {
+            "trig": "time",
+            "at": 4.5,
+            "dist": 7.23,
+            "a": "speed",
+            "v": 0.05,
+            "acc": 2.44,
+            "dir": "right",
+            "ds": 48.95,
+            "doff": 2.41
+          }
+        ]
+      },
+      {
+        "type": "cruise",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "gap": 49.318818379391544,
+          "speed": 10.142856281472309
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          8.66
+        ],
+        [
+          "red",
+          11.61
+        ],
+        [
+          "yellow",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "red",
+          15.49
+        ],
+        [
+          "green",
+          17.11
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 7.407454042283365
+    },
+    "seed": 1298978690,
+    "sensors": {
+      "frame": "sensor_kit_base_link.gnss_link",
+      "dx": 0.014053327224343118,
+      "dy": -0.0334628372406649,
+      "dz": -0.001297995656902473,
+      "droll": -0.009519698636845644,
+      "dpitch": 0.013000813514830133,
+      "dyaw": 0.01634880933526448,
+      "lidar_channels": 40,
+      "lidar_hres_deg": 0.3430112601451861,
+      "imu_noise": 0.0018677627661366934
+    },
+    "autoware": {
+      "tl_stop_margin": 2.188351992441878,
+      "crosswalk_lost_timeout": 1.0686714728253215,
+      "intersection_stuck_detect_dist": 9.476758892263504
+    },
+    "map": [
+      {
+        "op": "warp",
+        "s": 36.8,
+        "amp": 0.9,
+        "radius": 22.0,
+        "angle": 29.4
+      },
+      {
+        "op": "pcd_drop",
+        "s": 38.8,
+        "radius": 19.8
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 29.058318647310728,
+      "sun_azimuth_deg": 220.23751115694958,
+      "sun_intensity_scale": 0.6480147049799121,
+      "fog_visibility_m": 188.7471016449293,
+      "exposure_bias": -0.08733237285580442,
+      "rain": true,
+      "rain_mmh": 2.1070403875102275
+    }
+  },
+  "seed": 569950550,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

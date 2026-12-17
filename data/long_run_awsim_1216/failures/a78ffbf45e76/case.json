@@ -1,0 +1,95 @@
+{
+  "id": "000371",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 10,
+      "start_s": 17.29167485013229,
+      "goal_back_off": 13.196503934363978,
+      "timeout_s": 75.0,
+      "end": "reach",
+      "end_frac": 0.9852923567631415
+    },
+    "actors": [
+      {
+        "type": "ped_cross",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "speed": 0.8254213614073016,
+          "trigger": 15.64590005466774,
+          "reverse": true
+        },
+        "appear_t": 3.19,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          21.01
+        ],
+        [
+          "red",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "red",
+          4.75
+        ],
+        [
+          "green",
+          7.92
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 4.244683179052263
+    },
+    "seed": 650660470,
+    "sensors": {
+      "frame": "base_link.sensor_kit_base_link",
+      "dx": -0.04945553403779364,
+      "dy": 0.04627377871219027,
+      "dz": -0.008921740045416418,
+      "droll": 0.01874876373937746,
+      "dpitch": -0.002460080789152247,
+      "dyaw": 0.013200756176715005,
+      "lidar_channels": 29,
+      "lidar_hres_deg": 0.1112275771839365,
+      "imu_noise": 0.023223918210190316
+    },
+    "autoware": {
+      "intersection_stuck_detect_dist": 1.493248667838258,
+      "obstacle_stop_margin": 3.3192147356542145
+    },
+    "map": [
+      {
+        "op": "pcd_drop",
+        "s": 129.0,
+        "radius": 9.4
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 50.62573721449513,
+      "sun_azimuth_deg": 355.77199009496724,
+      "sun_intensity_scale": 0.7551999233296772,
+      "fog_visibility_m": 2837.8177747240848,
+      "exposure_bias": 0.866133669985965,
+      "rain": true,
+      "rain_mmh": 39.12620913828488
+    }
+  },
+  "seed": 908672458,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

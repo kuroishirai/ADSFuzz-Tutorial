@@ -1,0 +1,88 @@
+{
+  "id": "000242",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 6,
+      "start_s": 4.076439029408362,
+      "goal_back_off": 21.862421839353374,
+      "timeout_s": 75.0,
+      "end": "reach",
+      "end_frac": 0.5417402652106531
+    },
+    "actors": [
+      {
+        "type": "ped_cross",
+        "anchor": 0,
+        "vehicle": "Truck",
+        "params": {
+          "speed": 1.4708305150390832,
+          "trigger": 21.164510844413982,
+          "reverse": true
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "red",
+          1000000.0
+        ]
+      ],
+      "offset_s": 6.045909615786044
+    },
+    "seed": 389213492,
+    "sensors": {
+      "frame": "sensor_kit_base_link.gnss_link",
+      "dx": 0.08133100383248856,
+      "dy": 0.023468313961114776,
+      "dz": -0.0433494351024591,
+      "droll": -0.009729909841992316,
+      "dpitch": 0.0032228305417755197,
+      "dyaw": -0.023974449017490518,
+      "lidar_channels": 42,
+      "lidar_hres_deg": 0.21981515474609536,
+      "imu_noise": 0.010638631486413037
+    },
+    "autoware": {
+      "loc_error_warn_ellipse": 1.9258521375654358
+    },
+    "map": [
+      {
+        "op": "pcd_shift",
+        "dx": -0.187,
+        "dy": -0.066,
+        "dz": 0.071
+      },
+      {
+        "op": "move_stop_line",
+        "k": 2,
+        "d": -1.6
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 41.590732410183335,
+      "sun_azimuth_deg": 300.89426046926246,
+      "sun_intensity_scale": 1.0039938898579344,
+      "fog_visibility_m": 1328.7619602803466,
+      "exposure_bias": 1.443579071662596,
+      "rain": true,
+      "rain_mmh": 27.86403855221962
+    }
+  },
+  "seed": 282957397,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

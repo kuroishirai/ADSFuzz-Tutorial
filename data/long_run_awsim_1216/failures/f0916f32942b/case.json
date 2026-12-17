@@ -1,0 +1,175 @@
+{
+  "id": "000325",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 25,
+      "start_s": 14.870341288032863,
+      "goal_back_off": 26.866226794030215,
+      "timeout_s": 75.0,
+      "end": "timeout",
+      "end_frac": 0.8501428978064856
+    },
+    "actors": [
+      {
+        "type": "scripted_pedestrian",
+        "anchor": 0,
+        "vehicle": "Truck",
+        "params": {
+          "gap": 55.27312100425761,
+          "offset": 4.617448153321675,
+          "speed": 2.7336477574409557
+        },
+        "appear_t": null,
+        "despawn_t": 34.91,
+        "steps": [
+          {
+            "trig": "time",
+            "at": 12.37,
+            "dist": 16.6,
+            "a": "follow_trajectory",
+            "v": 0.09,
+            "acc": 2.78,
+            "dir": "right",
+            "ds": 36.06,
+            "doff": -1.94
+          }
+        ]
+      },
+      {
+        "type": "ped_cross",
+        "anchor": 1,
+        "vehicle": "Truck",
+        "params": {
+          "speed": 1.3874167476810038,
+          "trigger": 22.444252446497572,
+          "reverse": false
+        },
+        "appear_t": null,
+        "despawn_t": null
+      },
+      {
+        "type": "scripted_pedestrian",
+        "anchor": 0,
+        "vehicle": "Truck",
+        "params": {
+          "gap": 59.45864259417448,
+          "offset": 5.168972610276148,
+          "speed": 1.130454192619844
+        },
+        "appear_t": 12.83,
+        "despawn_t": 11.58,
+        "steps": [
+          {
+            "trig": "time",
+            "at": 10.48,
+            "dist": 17.14,
+            "a": "follow_trajectory",
+            "v": 1.47,
+            "acc": -0.11,
+            "dir": "left",
+            "ds": 54.88,
+            "doff": -1.78
+          },
+          {
+            "trig": "dist",
+            "at": 16.69,
+            "dist": 59.25,
+            "a": "stop",
+            "v": 1.25,
+            "acc": 3.01,
+            "dir": "left",
+            "ds": -19.33,
+            "doff": -2.29
+          },
+          {
+            "trig": "time",
+            "at": 3.32,
+            "dist": 56.82,
+            "a": "set_pose",
+            "v": 1.33,
+            "acc": -2.85,
+            "dir": "left",
+            "ds": 19.01,
+            "doff": -3.35
+          }
+        ]
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          14.66
+        ],
+        [
+          "green",
+          23.04
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "green",
+          5.45
+        ],
+        [
+          "yellow",
+          19.76
+        ],
+        [
+          "yellow",
+          1000000.0
+        ]
+      ],
+      "offset_s": 4.624420386148319
+    },
+    "seed": 2130168796,
+    "sensors": {
+      "frame": "sensor_kit_base_link.velodyne_top_base_link",
+      "dx": -0.07797976106230844,
+      "dy": 0.023140203342401272,
+      "dz": 0.052714902649624557,
+      "droll": -0.005390751310016881,
+      "dpitch": 0.00021778103648118982,
+      "dyaw": -0.008983642199769225,
+      "lidar_channels": 57,
+      "lidar_hres_deg": 0.3406234195971063,
+      "imu_noise": 0.0235023147546558
+    },
+    "autoware": {
+      "tl_stop_margin": 2.7500750727722223,
+      "ndt_score_threshold": 1.820441263973681
+    },
+    "map": [
+      {
+        "op": "drop_signal",
+        "k": 3
+      },
+      {
+        "op": "move_stop_line",
+        "k": 2,
+        "d": -1.07
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": -6.176034591457437,
+      "sun_azimuth_deg": 357.0023267371998,
+      "sun_intensity_scale": 1.1585140478813065,
+      "fog_visibility_m": 2649.107214937056,
+      "exposure_bias": 0.6670822290801279,
+      "rain": true,
+      "rain_mmh": 49.421627164621306
+    }
+  },
+  "seed": 184612376,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

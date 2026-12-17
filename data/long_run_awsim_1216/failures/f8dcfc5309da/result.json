@@ -1,0 +1,43 @@
+{
+  "id": "000593",
+  "status": "ok",
+  "wall_s": 108.3,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 12.945396416206558,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.1638107513803283,
+    "max_decel": 0.0,
+    "max_jerk": 0.0,
+    "longest_still_s": 18.29999999999896,
+    "max_speed_ratio": 0.0,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.15000000000000002,
+    "sim_time": 18.399999999998954,
+    "closest": "vehicle2"
+  },
+  "violations": [
+    {
+      "kind": "collision",
+      "time": 18.4,
+      "detail": {
+        "other": "vehicle2",
+        "other_kind": "vehicle",
+        "ego_speed": 0.0,
+        "lanelet": 262
+      },
+      "signature": "collision|vehicle|262"
+    }
+  ],
+  "notes": [
+    "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 2.1661316072403807",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.036402780206129456",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.11443894874879106",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.0739221260976062",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.008307548395808387",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.015376055949392141",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.020963061303194704",
+    "speed_limit x0.97 on 979 lanelets (all)"
+  ]
+}

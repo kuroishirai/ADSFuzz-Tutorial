@@ -1,0 +1,44 @@
+{
+  "id": "000948",
+  "status": "ok",
+  "wall_s": 97.06,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 12.925643239955855,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.22307028013243588,
+    "max_decel": 0.0,
+    "max_jerk": 9.188365936279297,
+    "longest_still_s": 1.249999999999929,
+    "max_speed_ratio": 0.18033467102050782,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 4.099999999999767,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "collision",
+      "time": 4.1,
+      "detail": {
+        "other": "vehicle1",
+        "other_kind": "vehicle",
+        "ego_speed": 2.5,
+        "lanelet": 78
+      },
+      "signature": "collision|vehicle|78"
+    }
+  ],
+  "notes": [
+    "autoware_localization_config/config/ndt_scan_matcher/ndt_scan_matcher.param.yaml: converged_param_nearest_voxel_transformation_likelihood: 2.3 -> 2.1945493379897187",
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/crosswalk.param.yaml: stop_position.stop_distance_from_object_preferred: 3.0 -> 1.1879377027374562",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.07623973078277367",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.6204650331780129",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.21066773354169327",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.04329995503459364",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.30314560170001487",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.0374521645478911",
+    "pcd_shift: point cloud moved by (-0.27, +0.19, -0.02) m"
+  ]
+}

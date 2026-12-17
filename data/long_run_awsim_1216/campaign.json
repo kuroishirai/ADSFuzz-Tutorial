@@ -1,0 +1,692 @@
+{
+  "campaign": {
+    "scenario": "scenarios/intersection_signal_violation.scenic",
+    "mode": "targets",
+    "strategy": "ga",
+    "budget_runs": 100000,
+    "budget_time_s": 90000.0,
+    "workers": 2,
+    "seed": 0,
+    "out_dir": "/data/runs/long_awsim_1216",
+    "space_file": null,
+    "strategy_args": {},
+    "oracle": {},
+    "save_all": false,
+    "vary_scenic_seed": true,
+    "seeds_file": null,
+    "targets": [
+      "all-awsim"
+    ],
+    "target_options": {
+      "ego": {
+        "routes": "pcd"
+      }
+    }
+  },
+  "backend": {
+    "kind": "ss2",
+    "lanelet2_map": "",
+    "timestep": 0.05,
+    "engage_timeout": 400,
+    "ego_max_speed": 11.11,
+    "ads": {},
+    "stack": {
+      "sensor_sim": "awsim",
+      "awsim_binary": "/opt/awsim/AWSIM-Demo/AWSIM-Demo.x86_64",
+      "awsim_args": [],
+      "awsim_startup_s": 30,
+      "architecture_type": "awf/universe/20250130",
+      "vehicle_model": "sample_vehicle",
+      "sensor_model": "awsim_sensor_kit",
+      "autoware_launch_file": "e2e_simulator.launch.xml",
+      "initialize_duration": 260,
+      "extra_launch_args": {
+        "attach_sensors": "false"
+      }
+    },
+    "stop_on_collision": true,
+    "stop_on_goal": true,
+    "default_signal_state": "green",
+    "default_signal_scope": "route"
+  },
+  "space": [
+    {
+      "name": "actors",
+      "title": "周りの車・歩行者・障害物（種類・数・位置・速さ・Action・出現と消滅）",
+      "slides": "5, 7, 11, 13",
+      "backends": [
+        "lite",
+        "ss2-simple",
+        "ss2-awsim"
+      ],
+      "dims": [],
+      "actor_types": {
+        "violator": [
+          {
+            "name": "speed",
+            "type": "float",
+            "low": 4.0,
+            "high": 16.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "runup",
+            "type": "float",
+            "low": 15.0,
+            "high": 60.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "ttc_margin",
+            "type": "float",
+            "low": -1.5,
+            "high": 2.0,
+            "values": [],
+            "sigma": null
+          }
+        ],
+        "ped_cross": [
+          {
+            "name": "speed",
+            "type": "float",
+            "low": 0.6,
+            "high": 3.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "trigger",
+            "type": "float",
+            "low": 5.0,
+            "high": 50.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "reverse",
+            "type": "bool",
+            "low": 0.0,
+            "high": 1.0,
+            "values": [],
+            "sigma": null
+          }
+        ],
+        "lead_brake": [
+          {
+            "name": "gap",
+            "type": "float",
+            "low": 10.0,
+            "high": 60.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "speed",
+            "type": "float",
+            "low": 3.0,
+            "high": 14.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "trigger",
+            "type": "float",
+            "low": 5.0,
+            "high": 40.0,
+            "values": [],
+            "sigma": null
+          }
+        ],
+        "cut_in": [
+          {
+            "name": "frac",
+            "type": "float",
+            "low": 0.1,
+            "high": 0.9,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "speed",
+            "type": "float",
+            "low": 4.0,
+            "high": 15.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "trigger",
+            "type": "float",
+            "low": 5.0,
+            "high": 30.0,
+            "values": [],
+            "sigma": null
+          }
+        ],
+        "static_obstacle": [
+          {
+            "name": "gap",
+            "type": "float",
+            "low": 20.0,
+            "high": 120.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "offset",
+            "type": "float",
+            "low": -1.8,
+            "high": 1.8,
+            "values": [],
+            "sigma": null
+          }
+        ],
+        "cruise": [
+          {
+            "name": "gap",
+            "type": "float",
+            "low": 8.0,
+            "high": 80.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "speed",
+            "type": "float",
+            "low": 2.0,
+            "high": 14.0,
+            "values": [],
+            "sigma": null
+          }
+        ],
+        "scripted_vehicle": [
+          {
+            "name": "gap",
+            "type": "float",
+            "low": -30.0,
+            "high": 90.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "offset",
+            "type": "float",
+            "low": -3.5,
+            "high": 3.5,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "speed",
+            "type": "float",
+            "low": 0.0,
+            "high": 15.0,
+            "values": [],
+            "sigma": null
+          }
+        ],
+        "scripted_pedestrian": [
+          {
+            "name": "gap",
+            "type": "float",
+            "low": 5.0,
+            "high": 90.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "offset",
+            "type": "float",
+            "low": -6.0,
+            "high": 6.0,
+            "values": [],
+            "sigma": null
+          },
+          {
+            "name": "speed",
+            "type": "float",
+            "low": 0.0,
+            "high": 3.0,
+            "values": [],
+            "sigma": null
+          }
+        ]
+      },
+      "vehicle_actions": [
+        "speed",
+        "accel",
+        "follow_lane",
+        "lane_change",
+        "follow_trajectory",
+        "drive_to",
+        "drive_straight",
+        "set_pose",
+        "despawn"
+      ],
+      "pedestrian_actions": [
+        "speed",
+        "follow_trajectory",
+        "walk_to",
+        "set_pose",
+        "stop",
+        "despawn"
+      ]
+    },
+    {
+      "name": "ego",
+      "title": "自車の出発位置・経路・ゴール・終了条件",
+      "slides": "5, 11",
+      "backends": [
+        "lite",
+        "ss2-simple",
+        "ss2-awsim"
+      ],
+      "dims": [],
+      "routes": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        54,
+        55,
+        56,
+        59,
+        61,
+        62
+      ]
+    },
+    {
+      "name": "signals",
+      "title": "信号の色と切り替え（自車側・交差側）",
+      "slides": "5, 11",
+      "backends": [
+        "lite",
+        "ss2-simple",
+        "ss2-awsim"
+      ],
+      "dims": []
+    },
+    {
+      "name": "seed",
+      "title": "Scenic の乱数の初期値（seed）",
+      "slides": "4, 10",
+      "backends": [
+        "lite",
+        "ss2-simple",
+        "ss2-awsim"
+      ],
+      "dims": []
+    },
+    {
+      "name": "sensors",
+      "title": "センサの構成（取り付け位置・向きのずれ、LiDAR の本数・解像度、IMU の雑音）",
+      "slides": "12",
+      "backends": [
+        "ss2-simple",
+        "ss2-awsim"
+      ],
+      "dims": [
+        {
+          "name": "frame",
+          "type": "choice",
+          "low": 0.0,
+          "high": 1.0,
+          "values": [
+            "base_link.sensor_kit_base_link",
+            "sensor_kit_base_link.velodyne_top_base_link",
+            "sensor_kit_base_link.traffic_light_left_camera/camera_link",
+            "sensor_kit_base_link.camera0/camera_link",
+            "sensor_kit_base_link.gnss_link",
+            "sensor_kit_base_link.tamagawa/imu_link"
+          ],
+          "sigma": null
+        },
+        {
+          "name": "dx",
+          "type": "float",
+          "low": -0.1,
+          "high": 0.1,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "dy",
+          "type": "float",
+          "low": -0.1,
+          "high": 0.1,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "dz",
+          "type": "float",
+          "low": -0.1,
+          "high": 0.1,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "droll",
+          "type": "float",
+          "low": -0.02,
+          "high": 0.02,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "dpitch",
+          "type": "float",
+          "low": -0.02,
+          "high": 0.02,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "dyaw",
+          "type": "float",
+          "low": -0.03,
+          "high": 0.03,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "lidar_channels",
+          "type": "int",
+          "low": 16,
+          "high": 64,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "lidar_hres_deg",
+          "type": "float",
+          "low": 0.1,
+          "high": 0.4,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "imu_noise",
+          "type": "float",
+          "low": 0.0,
+          "high": 0.03,
+          "values": [],
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "name": "autoware",
+      "title": "Autoware の中の設定（計画・制御・認識・自己位置推定のパラメータ）",
+      "slides": "12",
+      "backends": [
+        "ss2-simple",
+        "ss2-awsim"
+      ],
+      "dims": [
+        {
+          "name": "max_vel",
+          "type": "float",
+          "low": 2.78,
+          "high": 16.67,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "normal_max_acc",
+          "type": "float",
+          "low": 0.3,
+          "high": 2.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "limit_min_acc",
+          "type": "float",
+          "low": -5.0,
+          "high": -1.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "tl_yellow_lamp_period",
+          "type": "float",
+          "low": 1.0,
+          "high": 5.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "tl_stop_margin",
+          "type": "float",
+          "low": 0.0,
+          "high": 3.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "tl_enable_pass_judge",
+          "type": "bool",
+          "low": 0.0,
+          "high": 1.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "crosswalk_stop_dist_object",
+          "type": "float",
+          "low": 1.0,
+          "high": 6.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "crosswalk_lost_timeout",
+          "type": "float",
+          "low": 0.1,
+          "high": 3.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "obstacle_stop_margin",
+          "type": "float",
+          "low": 1.0,
+          "high": 10.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "intersection_stuck_detect_dist",
+          "type": "float",
+          "low": 1.0,
+          "high": 10.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "min_curve_velocity",
+          "type": "float",
+          "low": 0.5,
+          "high": 5.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "aeb_t_response",
+          "type": "float",
+          "low": 0.2,
+          "high": 2.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "aeb_a_ego_min",
+          "type": "float",
+          "low": -6.0,
+          "high": -1.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "aeb_use_pointcloud",
+          "type": "bool",
+          "low": 0.0,
+          "high": 1.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "lane_change_detect_lat_diff",
+          "type": "float",
+          "low": 0.05,
+          "high": 1.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "ndt_score_threshold",
+          "type": "float",
+          "low": 1.8,
+          "high": 3.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "ekf_pose_gate_dist",
+          "type": "float",
+          "low": 10.0,
+          "high": 100.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "loc_error_warn_ellipse",
+          "type": "float",
+          "low": 0.3,
+          "high": 3.0,
+          "values": [],
+          "sigma": null
+        }
+      ]
+    },
+    {
+      "name": "map",
+      "title": "地図と現実のずれ（制限速度・信号・停止線・道路の形・点群地図）",
+      "slides": "12",
+      "backends": [
+        "ss2-simple",
+        "ss2-awsim"
+      ],
+      "dims": []
+    },
+    {
+      "name": "environment",
+      "title": "天気・時間帯（太陽の高さ・向き・明るさ、霧、雨）",
+      "slides": "12",
+      "backends": [
+        "ss2-awsim"
+      ],
+      "dims": [
+        {
+          "name": "sun_elevation_deg",
+          "type": "float",
+          "low": -10.0,
+          "high": 85.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "sun_azimuth_deg",
+          "type": "float",
+          "low": 0.0,
+          "high": 360.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "sun_intensity_scale",
+          "type": "float",
+          "low": 0.3,
+          "high": 1.2,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "fog_visibility_m",
+          "type": "float",
+          "low": 50.0,
+          "high": 3000.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "exposure_bias",
+          "type": "float",
+          "low": -1.5,
+          "high": 1.5,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "rain",
+          "type": "bool",
+          "low": 0.0,
+          "high": 1.0,
+          "values": [],
+          "sigma": null
+        },
+        {
+          "name": "rain_mmh",
+          "type": "float",
+          "low": 0.5,
+          "high": 50.0,
+          "values": [],
+          "sigma": null
+        }
+      ]
+    }
+  ]
+}

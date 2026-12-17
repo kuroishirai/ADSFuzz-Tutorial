@@ -1,0 +1,51 @@
+{
+  "id": "000077",
+  "status": "ok",
+  "wall_s": 192.34,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 6.82191251090765,
+  "metrics": {
+    "min_dist": 1.878750568865909,
+    "min_ttc": 1.4666586038591958,
+    "max_decel": 6.160528659820557,
+    "max_jerk": 68.44234466552734,
+    "longest_still_s": 2.4499999999998607,
+    "max_speed_ratio": 0.6710648345947265,
+    "goal_reached": 1.0,
+    "mrm_total_s": 1.5500000000000007,
+    "sim_time": 69.34999999999607,
+    "closest": "pedestrian2"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 14.9,
+      "detail": {
+        "decel": 6.16,
+        "lanelet": 453
+      },
+      "signature": "hard_brake||453"
+    },
+    {
+      "kind": "mrm",
+      "time": 12.35,
+      "detail": {
+        "state": "MRM_FAILED",
+        "episode_s": 0.05,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    }
+  ],
+  "notes": [
+    "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 32.357118204171655",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.000554489764937216",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.07284467061503702",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.17860565063986844",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.014069861905538893",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.019238058477411366",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.023009105989118844",
+    "warp: 2094 nodes bent by up to 0.89 m around s=48 m (radius 22 m)"
+  ]
+}

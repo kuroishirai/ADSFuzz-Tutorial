@@ -5,7 +5,7 @@
 | ファイル | 中身 |
 |---|---|
 | `results.jsonl` | 全実行の要約（1 行 1 回） |
-| `failures/<ハッシュ>/` | 異常の種類ごとに最初の 1 件。`case.json`（再現用の入力）、`result.json`（判定結果）、`trace.json.gz`（全ステップの位置と速さ）、構造 Fuzzing なら生成された `.scenic` |
+| `failures/<ハッシュ>/` | 異常の種類ごとに最初の 1 件。`case.json`（再現用の入力）、`result.json`（判定結果）、`trace.json.gz`（全ステップの位置と速さ）、構造 Fuzzing なら生成された `.scenic`。SS2・AWSIM では `stack_logs/`（その回の Autoware と AWSIM のログ）も残る |
 | `failures/index.json` | 異常の種類ごとの件数と、最初に見つかった時刻 |
 | `stats.json` | 実行回数や見つかった種類の数などの集計 |
 | `stack_logs/` | Autoware・SS2・ブリッジのログ（`adsfuzz run --out` の場合） |

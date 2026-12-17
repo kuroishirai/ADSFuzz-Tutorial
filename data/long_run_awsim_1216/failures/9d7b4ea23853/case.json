@@ -1,0 +1,91 @@
+{
+  "id": "000938",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 9,
+      "start_s": 19.685778917180514,
+      "goal_back_off": 8.005660324511622,
+      "timeout_s": 75.0,
+      "end": "reach",
+      "end_frac": 0.9801967648924261
+    },
+    "actors": [
+      {
+        "type": "lead_brake",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "gap": 31.29819183418008,
+          "speed": 11.044061111400447,
+          "trigger": 39.3356003171498
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "green",
+          9.98
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 2.1354337083853703
+    },
+    "seed": 990155990,
+    "sensors": {
+      "frame": "sensor_kit_base_link.velodyne_top_base_link",
+      "dx": -0.07816219845600475,
+      "dy": -0.05984385703923683,
+      "dz": -0.027537356600242507,
+      "droll": 0.0027225942510394063,
+      "dpitch": 0.007599375959674245,
+      "dyaw": 0.02853978396911709,
+      "lidar_channels": 50,
+      "lidar_hres_deg": 0.12389487109835531,
+      "imu_noise": 0.021371295108422173
+    },
+    "autoware": {
+      "limit_min_acc": -4.0060563440405295
+    },
+    "map": [
+      {
+        "op": "drop_signal",
+        "k": 2
+      },
+      {
+        "op": "pcd_shift",
+        "dx": 0.25,
+        "dy": 0.308,
+        "dz": -0.021
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 18.75755914295274,
+      "sun_azimuth_deg": 304.65590380696716,
+      "sun_intensity_scale": 0.7335436214919261,
+      "fog_visibility_m": 495.85019607782954,
+      "exposure_bias": -0.5767011731224266,
+      "rain": true,
+      "rain_mmh": 40.82339856698153
+    }
+  },
+  "seed": 1312921878,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

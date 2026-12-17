@@ -1,0 +1,47 @@
+{
+  "id": "000812",
+  "status": "ok",
+  "wall_s": 137.45,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 5.018093788421476,
+  "metrics": {
+    "min_dist": 4.544079993600438,
+    "min_ttc": 1000.0,
+    "max_decel": 1.573486328125,
+    "max_jerk": 2120.5615997314453,
+    "longest_still_s": 18.699999999998937,
+    "max_speed_ratio": 0.45822658538818356,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.6,
+    "sim_time": 41.99999999999762,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "red_light",
+      "time": 30.8,
+      "detail": {
+        "lanelet": 507,
+        "signal": 1408
+      },
+      "signature": "red_light||507"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 42.0,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> False",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.013288467696678158",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> -0.040600620440486825",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> 0.08755110903688437",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.13755403709004",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> 0.005641868062868607",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1366970231528444",
+    "warp: 1071 nodes bent by up to 0.90 m around s=64 m (radius 17 m)"
+  ]
+}

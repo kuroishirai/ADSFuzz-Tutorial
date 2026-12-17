@@ -1,0 +1,95 @@
+{
+  "id": "000220",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 5,
+      "start_s": 11.957778104515377,
+      "goal_back_off": 22.783028710237843,
+      "timeout_s": 75.0,
+      "end": "timeout",
+      "end_frac": 0.5164675019809141
+    },
+    "actors": [
+      {
+        "type": "ped_cross",
+        "anchor": 1,
+        "vehicle": "Truck",
+        "params": {
+          "speed": 2.2531051333681344,
+          "trigger": 38.71308565259382,
+          "reverse": true
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "red",
+          14.03
+        ],
+        [
+          "red",
+          6.44
+        ],
+        [
+          "yellow",
+          18.4
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "yellow",
+          1000000.0
+        ]
+      ],
+      "offset_s": 0.5897834822365344
+    },
+    "seed": 1011987375,
+    "sensors": {
+      "frame": "sensor_kit_base_link.tamagawa/imu_link",
+      "dx": -0.09331932712885645,
+      "dy": 0.008530586964809753,
+      "dz": 0.049761095434736474,
+      "droll": -0.005969409417303529,
+      "dpitch": 0.0162197530284973,
+      "dyaw": 0.02920414657371523,
+      "lidar_channels": 22,
+      "lidar_hres_deg": 0.3584985679402287,
+      "imu_noise": 0.02693701270353199
+    },
+    "autoware": {
+      "tl_stop_margin": 0.5166246863098514,
+      "obstacle_stop_margin": 4.906748775650936
+    },
+    "map": [
+      {
+        "op": "move_stop_line",
+        "k": 2,
+        "d": 1.44
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 62.037091240787646,
+      "sun_azimuth_deg": 224.48720530077313,
+      "sun_intensity_scale": 0.8294551770622711,
+      "fog_visibility_m": 617.3749370337703,
+      "exposure_bias": 0.2480302145481621,
+      "rain": false,
+      "rain_mmh": 32.73470243413039
+    }
+  },
+  "seed": 305193929,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

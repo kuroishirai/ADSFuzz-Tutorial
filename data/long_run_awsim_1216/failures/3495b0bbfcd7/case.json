@@ -1,0 +1,132 @@
+{
+  "id": "000812",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 39,
+      "start_s": 8.275524066344056,
+      "goal_back_off": 8.959426207421568,
+      "timeout_s": 75.0,
+      "end": "reach",
+      "end_frac": 0.8163392633274171
+    },
+    "actors": [
+      {
+        "type": "scripted_vehicle",
+        "anchor": 0,
+        "vehicle": "Motorcycle",
+        "params": {
+          "gap": -10.42781737611854,
+          "offset": 2.2499875623369565,
+          "speed": 8.091889990841272
+        },
+        "appear_t": 11.03,
+        "despawn_t": 18.75,
+        "steps": [
+          {
+            "trig": "time",
+            "at": 11.54,
+            "dist": 41.45,
+            "a": "follow_lane",
+            "v": 3.39,
+            "acc": -1.72,
+            "dir": "left",
+            "ds": 1.44,
+            "doff": 1.6
+          },
+          {
+            "trig": "dist",
+            "at": 5.28,
+            "dist": 23.45,
+            "a": "drive_straight",
+            "v": 9.58,
+            "acc": 3.71,
+            "dir": "left",
+            "ds": 52.35,
+            "doff": -3.7
+          }
+        ]
+      },
+      {
+        "type": "ped_cross",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "speed": 2.0117969041140435,
+          "trigger": 26.48692074583454,
+          "reverse": false
+        },
+        "appear_t": null,
+        "despawn_t": null
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          23.32
+        ],
+        [
+          "yellow",
+          8.91
+        ],
+        [
+          "red",
+          21.49
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 2.7662532188100974
+    },
+    "seed": 1633131007,
+    "sensors": {
+      "frame": "sensor_kit_base_link.tamagawa/imu_link",
+      "dx": 0.013288467696678158,
+      "dy": -0.040600620440486825,
+      "dz": 0.08755110903688437,
+      "droll": -0.004038616499960169,
+      "dpitch": 0.005641868062868607,
+      "dyaw": -0.004895630437155893,
+      "lidar_channels": 50,
+      "lidar_hres_deg": 0.26553298791933033,
+      "imu_noise": 0.020261633207300258
+    },
+    "autoware": {
+      "aeb_use_pointcloud": false
+    },
+    "map": [
+      {
+        "op": "warp",
+        "s": 63.5,
+        "amp": 0.9,
+        "radius": 16.7,
+        "angle": 197.8
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 70.51340953551563,
+      "sun_azimuth_deg": 166.84653636379574,
+      "sun_intensity_scale": 0.3383165163909498,
+      "fog_visibility_m": 1093.7875478598676,
+      "exposure_bias": -1.407539991131979,
+      "rain": true,
+      "rain_mmh": 3.0436322777851217
+    }
+  },
+  "seed": 1429663072,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

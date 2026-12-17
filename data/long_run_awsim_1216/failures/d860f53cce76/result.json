@@ -1,0 +1,61 @@
+{
+  "id": "000401",
+  "status": "ok",
+  "wall_s": 173.93,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 8.038233098401522,
+  "metrics": {
+    "min_dist": 51.310696323801096,
+    "min_ttc": 1000.0,
+    "max_decel": 13.922691345214844,
+    "max_jerk": 243.4070587158203,
+    "longest_still_s": 1.249999999999929,
+    "max_speed_ratio": 0.6680548095703125,
+    "goal_reached": 1.0,
+    "mrm_total_s": 3.4999999999999956,
+    "sim_time": 43.649999999997526,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 27.6,
+      "detail": {
+        "decel": 9.19,
+        "lanelet": 3001052
+      },
+      "signature": "hard_brake||3001052"
+    },
+    {
+      "kind": "mrm",
+      "time": 5.4,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.55,
+        "total_s": 0.65
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 29.7,
+      "detail": {
+        "decel": 8.45,
+        "lanelet": 3001082
+      },
+      "signature": "hard_brake||3001082"
+    }
+  ],
+  "notes": [
+    "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: t_response: 1.0 -> 0.21517874393369057",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.08209382124328196",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.5230800442512654",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.30158932412148637",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.020476485728093564",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.3253259463517644",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.0473453252875324",
+    "pcd_shift: point cloud moved by (+0.07, +0.13, -0.14) m",
+    "move_stop_line: stop line of signal 1529 moved -0.13 m along the lane"
+  ]
+}

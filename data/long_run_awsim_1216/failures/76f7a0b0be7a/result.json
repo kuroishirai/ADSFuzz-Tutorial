@@ -1,0 +1,65 @@
+{
+  "id": "000592",
+  "status": "ok",
+  "wall_s": 169.11,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 8.685686337261398,
+  "metrics": {
+    "min_dist": 30.768658867349576,
+    "min_ttc": 1000.0,
+    "max_decel": 1.2273120880126953,
+    "max_jerk": 3187.482261657715,
+    "longest_still_s": 51.44999999999708,
+    "max_speed_ratio": 0.5701484413146972,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.8000000000000002,
+    "sim_time": 75.04999999999575,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "red_light",
+      "time": 16.45,
+      "detail": {
+        "lanelet": 322,
+        "signal": 1358
+      },
+      "signature": "red_light||322"
+    },
+    {
+      "kind": "mrm",
+      "time": 51.7,
+      "detail": {
+        "state": "MRM_SUCCEEDED",
+        "episode_s": 0.55,
+        "total_s": 0.6
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 51.4
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 1.2363466261336866",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.1392902596256706",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.4662606000678168",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.34252207595285966",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.015535637081242105",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.3232294034921605",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.0203319340691765",
+    "pcd_drop: removed 23419 points within 17 m of s=121 m"
+  ]
+}

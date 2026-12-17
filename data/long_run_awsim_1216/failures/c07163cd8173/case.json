@@ -1,0 +1,174 @@
+{
+  "id": "000550",
+  "scenario": "scenarios/intersection_signal_violation.scenic",
+  "targets": {
+    "ego": {
+      "route": 47,
+      "start_s": 22.15817694939925,
+      "goal_back_off": 9.175760449469035,
+      "timeout_s": 75.0,
+      "end": "reach",
+      "end_frac": 0.9669486311978818
+    },
+    "actors": [
+      {
+        "type": "scripted_pedestrian",
+        "anchor": 0,
+        "vehicle": "Truck",
+        "params": {
+          "gap": 53.460377429140934,
+          "offset": -0.4780212654378335,
+          "speed": 0.6769919863641561
+        },
+        "appear_t": 28.55,
+        "despawn_t": null,
+        "steps": [
+          {
+            "trig": "time",
+            "at": 10.39,
+            "dist": 5.84,
+            "a": "walk_to",
+            "v": 1.11,
+            "acc": -2.61,
+            "dir": "left",
+            "ds": 43.36,
+            "doff": 0.6
+          },
+          {
+            "trig": "time",
+            "at": 3.73,
+            "dist": 58.11,
+            "a": "stop",
+            "v": 2.87,
+            "acc": -2.77,
+            "dir": "right",
+            "ds": 26.36,
+            "doff": 2.06
+          }
+        ]
+      },
+      {
+        "type": "scripted_vehicle",
+        "anchor": 0,
+        "vehicle": "Truck",
+        "params": {
+          "gap": 0.2056996810926215,
+          "offset": -2.5711771413245383,
+          "speed": 14.022729133019102
+        },
+        "appear_t": null,
+        "despawn_t": 32.68,
+        "steps": [
+          {
+            "trig": "time",
+            "at": 18.3,
+            "dist": 58.09,
+            "a": "set_pose",
+            "v": 7.65,
+            "acc": -5.22,
+            "dir": "right",
+            "ds": -15.52,
+            "doff": 2.06
+          }
+        ]
+      },
+      {
+        "type": "scripted_pedestrian",
+        "anchor": 0,
+        "vehicle": "Car",
+        "params": {
+          "gap": 83.76591862152418,
+          "offset": 3.335563695529162,
+          "speed": 0.8209173503891716
+        },
+        "appear_t": null,
+        "despawn_t": null,
+        "steps": [
+          {
+            "trig": "dist",
+            "at": 6.21,
+            "dist": 24.24,
+            "a": "speed",
+            "v": 1.88,
+            "acc": -5.47,
+            "dir": "left",
+            "ds": 41.23,
+            "doff": 3.43
+          }
+        ]
+      }
+    ],
+    "signals": {
+      "ego": [
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "cross": [
+        [
+          "yellow",
+          12.88
+        ],
+        [
+          "red",
+          6.48
+        ],
+        [
+          "yellow",
+          24.95
+        ],
+        [
+          "green",
+          1000000.0
+        ]
+      ],
+      "offset_s": 0.4656532292041238
+    },
+    "seed": 669897622,
+    "sensors": {
+      "frame": "sensor_kit_base_link.traffic_light_left_camera/camera_link",
+      "dx": -0.07145362092495489,
+      "dy": 0.044672318228759056,
+      "dz": -0.045525190267257126,
+      "droll": 0.007456812529198151,
+      "dpitch": 0.016214744947374956,
+      "dyaw": -0.01564871068704949,
+      "lidar_channels": 50,
+      "lidar_hres_deg": 0.2645585943046505,
+      "imu_noise": 0.0013851866355269037
+    },
+    "autoware": {
+      "ndt_score_threshold": 2.2602258173364147,
+      "lane_change_detect_lat_diff": 0.20287251795050976
+    },
+    "map": [
+      {
+        "op": "speed_limit",
+        "scale": 1.481,
+        "scope": "all"
+      },
+      {
+        "op": "pcd_drop",
+        "s": 183.7,
+        "radius": 10.3
+      }
+    ],
+    "environment": {
+      "sun_elevation_deg": 65.36560575481941,
+      "sun_azimuth_deg": 90.07043076040041,
+      "sun_intensity_scale": 0.4609814466859551,
+      "fog_visibility_m": 1401.7431881213686,
+      "exposure_bias": -0.09343011409795121,
+      "rain": false,
+      "rain_mmh": 10.756683247724496
+    }
+  },
+  "seed": 784082408,
+  "origin": "sample",
+  "target_options": {
+    "ego": {
+      "routes": "pcd"
+    }
+  }
+}

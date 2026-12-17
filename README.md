@@ -54,7 +54,7 @@ adsfuzz report /data/runs/fuzz_lite         # 見つかった危ない場面の�
 コンテナの中では、このリポジトリが `/workspace`、`ADSFUZZ_DATA` のフォルダが `/data` に見えます。
 Autoware（SS2）で走らせる手順と、結果の読み方は[チュートリアル](docs/tutorial.md)にあります。
 
-## 5. 確認できていること（2026-12-16 時点）
+## 5. 確認できていること（2026-12-18 時点）
 
 **Autoware 2.1.1 が、Scenic で動かした歩行者に合わせて減速した。**
 歩行者が横断歩道を渡るシナリオで、Autoware は秒速 11 m から 3 m まで減速し、歩行者と 8.6 m 以上の間をあけて横断歩道を通り、ゴールまで走りました（2026-12-16、[動作確認](docs/selfcheck.md)の手順 2）。2026-12-09 の時点では、手前 3.7 m で止まって待ってから再発進していました。止まらなくなった理由は、まだ調べていません。
@@ -74,7 +74,10 @@ SS2 で 20 回走らせたところ、衝突 3 件などが見つかりました
 **AWSIM でも通しで動く。**
 Autoware はカメラで信号の色を読み、歩行者を待ってからゴールまで走りました。
 
-**まだ試していないこと**：数百回以上の長い Fuzzing。仕組み上は回せます。
+**AWSIM で 25 時間、949 回の Fuzzing を回し切った（2026-12-16〜17）。**
+並列 2 で、重複を除いて 83 種類の異常を記録しました。ego が走行中の衝突は 3 回で、Autoware のバグと言い切れるものはありませんでした。ただ、歩行者が急に渡り始めると、Autoware が横断歩道で止まるのをやめ、強いブレーキが衝突の約 1 秒前までかからない、という共通の弱点が見えました。詳しくは[25 時間の Fuzzing の結果](docs/long_run.md)にあり、データは [`data/long_run_awsim_1216/`](data/long_run_awsim_1216/) にあります。
+
+![AWSIM で見つかった歩行者との衝突（左：上から見た軌跡、右：速さ）](docs/images/long_run_pedestrian_collision_awsim.png)
 
 ## 6. ドキュメント
 
@@ -83,6 +86,7 @@ Autoware はカメラで信号の色を読み、歩行者を待ってからゴ�
 | 初めて使う | [チュートリアル](docs/tutorial.md) |
 | lite・SS2・AWSIM が一通り動くかを、手順と合格の目安つきで確かめたい | [動作確認](docs/selfcheck.md) |
 | 結果のファイルや表示を読みたい | [結果の見方](docs/results.md) |
+| 長時間 Fuzzing で何が見つかったか、データを見たい | [25 時間の Fuzzing の結果](docs/long_run.md) |
 | 特定のもの（車の動き、信号、地図、Autoware の設定など）を Fuzzing したい | [「ここを Fuzzing したい」ときのやり方](docs/tutorial.md#howto-focus) |
 | Fuzzing が何をどう変えているか、何を「危ない」と判定するかを知りたい | [Fuzzing のやり方と Fuzz target](docs/fuzzing.md) |
 | 全体の構成を知りたい | [仕組み](docs/architecture.md) |

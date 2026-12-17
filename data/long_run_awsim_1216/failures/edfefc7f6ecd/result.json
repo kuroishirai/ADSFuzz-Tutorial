@@ -1,0 +1,65 @@
+{
+  "id": "000314",
+  "status": "ok",
+  "wall_s": 275.56,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 7.913861189124443,
+  "metrics": {
+    "min_dist": 3.3059477720435573,
+    "min_ttc": 4.55413935647005,
+    "max_decel": 9.493873715400696,
+    "max_jerk": 189.87747430801392,
+    "longest_still_s": 46.19999999999738,
+    "max_speed_ratio": 0.13382865142822264,
+    "goal_reached": 0.0,
+    "mrm_total_s": 3.949999999999994,
+    "sim_time": 75.04999999999575,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 6.55,
+      "detail": {
+        "decel": 7.17,
+        "lanelet": 66
+      },
+      "signature": "hard_brake||66"
+    },
+    {
+      "kind": "mrm",
+      "time": 3.05,
+      "detail": {
+        "state": "MRM_SUCCEEDED",
+        "episode_s": 0.25,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 46.2
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> True",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.029606602615162042",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.0393126338667265",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.1746127030401219",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> -0.012354879183607191",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.012920461445170204",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> 0.017421656193554007",
+    "warp: 1502 nodes bent by up to 0.41 m around s=92 m (radius 24 m)"
+  ]
+}

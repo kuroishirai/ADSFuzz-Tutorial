@@ -1,0 +1,67 @@
+{
+  "id": "000007",
+  "status": "ok",
+  "wall_s": 179.35,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 10.745180130004883,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.0,
+    "max_decel": 2.451801300048828,
+    "max_jerk": 33.69789123535156,
+    "longest_still_s": 41.44999999999765,
+    "max_speed_ratio": 0.686967887878418,
+    "goal_reached": 0.0,
+    "mrm_total_s": 3.699999999999995,
+    "sim_time": 75.04999999999575,
+    "closest": "vehicle2"
+  },
+  "violations": [
+    {
+      "kind": "mrm",
+      "time": 3.8,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.0,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 41.4
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    },
+    {
+      "kind": "near_miss",
+      "time": 75.05,
+      "detail": {
+        "other": "vehicle2",
+        "other_kind": "vehicle",
+        "min_dist": 0.0
+      },
+      "signature": "near_miss|vehicle|"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 1.8036246527854267",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.x: 0.0 -> -0.02468221351850733",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.y: 0.0 -> -0.07061462857473139",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.z: 0.0 -> -0.07495280086339967",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.roll: 0.0 -> -0.011087303067478117",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.pitch: 0.0 -> 0.000333297921073044",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.velodyne_top_base_link.yaw: 1.575 -> 1.5591994315780067",
+    "speed_limit x1.20 on 5 lanelets (route)",
+    "warp: 1799 nodes bent by up to 0.48 m around s=67 m (radius 28 m)"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "000251",
+  "status": "ok",
+  "wall_s": 258.48,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 7.5344274122644705,
+  "metrics": {
+    "min_dist": 57.09324222907109,
+    "min_ttc": 1000.0,
+    "max_decel": 19.447579383850098,
+    "max_jerk": 549.6797561645508,
+    "longest_still_s": 47.84999999999729,
+    "max_speed_ratio": 0.4463602066040039,
+    "goal_reached": 0.0,
+    "mrm_total_s": 67.7499999999983,
+    "sim_time": 75.04999999999575,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 2.8,
+      "detail": {
+        "decel": 19.45,
+        "lanelet": 27
+      },
+      "signature": "hard_brake||27"
+    },
+    {
+      "kind": "mrm",
+      "time": 3.05,
+      "detail": {
+        "state": "MRM_SUCCEEDED",
+        "episode_s": 0.55,
+        "total_s": 0.6
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 47.8
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_control_config/config/autoware_autonomous_emergency_braking/autonomous_emergency_braking.param.yaml: use_pointcloud_data: True -> True",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.x: 0.0 -> 0.03344261888370681",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.y: 0.0 -> 0.0786749591622837",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.z: 0.0 -> -0.05882967416575766",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.roll: 3.14159265359 -> 3.1315739333938453",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.pitch: 0.0 -> -0.015622650218050774",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.tamagawa/imu_link.yaw: 3.14159265359 -> 3.1552696332516152",
+    "move_stop_line: stop line of signal 1558 moved +1.91 m along the lane"
+  ]
+}

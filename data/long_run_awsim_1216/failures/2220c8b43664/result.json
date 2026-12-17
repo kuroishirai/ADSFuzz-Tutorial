@@ -1,0 +1,66 @@
+{
+  "id": "000651",
+  "status": "ok",
+  "wall_s": 173.78,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 7.356959177361959,
+  "metrics": {
+    "min_dist": 51.30088985606354,
+    "min_ttc": 1000.0,
+    "max_decel": 8.187189102172852,
+    "max_jerk": 1379.8664093017578,
+    "longest_still_s": 36.449999999997935,
+    "max_speed_ratio": 0.45326631546020507,
+    "goal_reached": 0.0,
+    "mrm_total_s": 1.850000000000001,
+    "sim_time": 75.04999999999575,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 19.9,
+      "detail": {
+        "decel": 8.19,
+        "lanelet": 140
+      },
+      "signature": "hard_brake||140"
+    },
+    {
+      "kind": "mrm",
+      "time": 19.8,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.55,
+        "total_s": 0.6
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "stuck",
+      "time": 75.05,
+      "detail": {
+        "still_s": 36.4
+      },
+      "signature": "stuck||"
+    },
+    {
+      "kind": "goal_not_reached",
+      "time": 75.05,
+      "detail": {},
+      "signature": "goal_not_reached||"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.yellow_lamp_period: 2.75 -> 2.9550088893481234",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.041066446386745115",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.012001844809391884",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.1144456899827441",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.004855584441717409",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.0019327798006205446",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.029451498383644754",
+    "pcd_drop: removed 9091 points within 13 m of s=50 m",
+    "speed_limit x1.44 on 979 lanelets (all)"
+  ]
+}

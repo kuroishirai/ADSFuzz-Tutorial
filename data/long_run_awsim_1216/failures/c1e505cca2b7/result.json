@@ -1,0 +1,63 @@
+{
+  "id": "000608",
+  "status": "ok",
+  "wall_s": 146.76,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 13.299166769895365,
+  "metrics": {
+    "min_dist": 0.08145209228527009,
+    "min_ttc": 0.0,
+    "max_decel": 4.498014450073242,
+    "max_jerk": 48.88916015625,
+    "longest_still_s": 1.0499999999999403,
+    "max_speed_ratio": 0.6909924545288085,
+    "goal_reached": 1.0,
+    "mrm_total_s": 1.800000000000001,
+    "sim_time": 47.99999999999728,
+    "closest": "pedestrian1"
+  },
+  "violations": [
+    {
+      "kind": "mrm",
+      "time": 3.4,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.55,
+        "total_s": 0.7
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "red_light",
+      "time": 17.4,
+      "detail": {
+        "lanelet": 463,
+        "signal": 1490
+      },
+      "signature": "red_light||463"
+    },
+    {
+      "kind": "near_miss",
+      "time": 48.0,
+      "detail": {
+        "other": "pedestrian1",
+        "other_kind": "pedestrian",
+        "min_dist": 0.081
+      },
+      "signature": "near_miss|pedestrian|"
+    }
+  ],
+  "notes": [
+    "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 2.788143770994168",
+    "autoware_localization_config/config/ekf_localizer.param.yaml: pose_gate_dist: 49.5 -> 19.527470138032847",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.11486306750244209",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> -0.06981130650588077",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.1423436925688806",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.013872245777863442",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> -0.0004524563623165105",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.003879275678137298",
+    "pcd_shift: point cloud moved by (+0.12, -0.23, -0.07) m",
+    "move_stop_line: stop line of signal 1490 moved -0.51 m along the lane"
+  ]
+}

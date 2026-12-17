@@ -1,0 +1,45 @@
+{
+  "id": "000319",
+  "status": "ok",
+  "wall_s": 158.97,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 12.894041344992566,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.3178759650223012,
+    "max_decel": 0.0,
+    "max_jerk": 0.0,
+    "longest_still_s": 2.0499999999998835,
+    "max_speed_ratio": 0.0,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.0,
+    "sim_time": 2.149999999999878,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "collision",
+      "time": 2.15,
+      "detail": {
+        "other": "vehicle1",
+        "other_kind": "vehicle",
+        "ego_speed": 0.0,
+        "lanelet": 68
+      },
+      "signature": "collision|vehicle|68"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 1.5457894079454693",
+    "autoware_localization_config/config/localization_error_monitor.param.yaml: warn_ellipse_size: 1.2 -> 2.0052258344997465",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.x: 0.05 -> 0.08940696345483014",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.y: 0.0175 -> 0.1080274404011319",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.z: -0.1 -> -0.19485056429038025",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.roll: 0.0 -> 0.01096119320266076",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.pitch: 0.0 -> 0.004574158644859931",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.traffic_light_left_camera/camera_link.yaw: 0.0 -> -0.029937658676199488",
+    "drop_signal: removed traffic-light regulatory element 1359",
+    "warp: 1482 nodes bent by up to 0.66 m around s=39 m (radius 24 m)"
+  ]
+}

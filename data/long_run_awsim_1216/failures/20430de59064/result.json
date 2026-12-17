@@ -1,0 +1,52 @@
+{
+  "id": "000421",
+  "status": "ok",
+  "wall_s": 177.39,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 6.771324962661966,
+  "metrics": {
+    "min_dist": 0.9123765577752357,
+    "min_ttc": 2.822442062340219,
+    "max_decel": 6.663198471069336,
+    "max_jerk": 77.3336410522461,
+    "longest_still_s": 2.549999999999862,
+    "max_speed_ratio": 0.6258963203430176,
+    "goal_reached": 1.0,
+    "mrm_total_s": 2.6999999999999984,
+    "sim_time": 56.3999999999968,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 17.65,
+      "detail": {
+        "decel": 6.66,
+        "lanelet": 203
+      },
+      "signature": "hard_brake||203"
+    },
+    {
+      "kind": "mrm",
+      "time": 11.75,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.45,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    }
+  ],
+  "notes": [
+    "autoware_perception_config/config/object_recognition/prediction/map_based_prediction.param.yaml: lane_change_detection.lat_diff_distance.diff_dist_threshold_to_left_bound: 0.29 -> 0.48538110831623726",
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 0.9067482310163757",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.011166455946479859",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.009446706751439743",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.18042509611237434",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.010254436208055388",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.003890527392157818",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.02747082189281473",
+    "warp: 1254 nodes bent by up to 0.70 m around s=160 m (radius 14 m)"
+  ]
+}

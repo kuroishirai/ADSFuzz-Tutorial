@@ -1,0 +1,43 @@
+{
+  "id": "000571",
+  "status": "ok",
+  "wall_s": 125.68,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 12.932344585661529,
+  "metrics": {
+    "min_dist": 0.0,
+    "min_ttc": 0.20296624301541544,
+    "max_decel": 0.0,
+    "max_jerk": 0.0,
+    "longest_still_s": 2.9999999999998295,
+    "max_speed_ratio": 0.0,
+    "goal_reached": 0.0,
+    "mrm_total_s": 0.1,
+    "sim_time": 3.099999999999824,
+    "closest": "vehicle1"
+  },
+  "violations": [
+    {
+      "kind": "collision",
+      "time": 3.1,
+      "detail": {
+        "other": "vehicle1",
+        "other_kind": "vehicle",
+        "ego_speed": 0.0,
+        "lanelet": 199
+      },
+      "signature": "collision|vehicle|199"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: normal.max_acc: 1.0 -> 1.7997021551030041",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.x: 0.10731 -> 0.09090640548384815",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.y: 0.56343 -> 0.6354761241464214",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.z: -0.27697 -> -0.2776152211489279",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.roll: -0.025 -> -0.03854040341564011",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.pitch: 0.315 -> 0.31480139421513786",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.camera0/camera_link.yaw: 1.035 -> 1.0324315115486904",
+    "drop_signal: removed traffic-light regulatory element 1457"
+  ]
+}

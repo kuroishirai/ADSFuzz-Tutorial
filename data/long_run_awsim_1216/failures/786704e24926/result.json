@@ -1,0 +1,63 @@
+{
+  "id": "000918",
+  "status": "ok",
+  "wall_s": 117.18,
+  "scenic_iterations": 1,
+  "failed": true,
+  "fitness": 8.342919631869728,
+  "metrics": {
+    "min_dist": 2.8549504320496983,
+    "min_ttc": 3.2138094743357377,
+    "max_decel": 8.24106216430664,
+    "max_jerk": 127.21710205078125,
+    "longest_still_s": 0.6999999999999602,
+    "max_speed_ratio": 0.8005954284667969,
+    "goal_reached": 1.0,
+    "mrm_total_s": 1.6000000000000008,
+    "sim_time": 20.449999999998838,
+    "closest": "pedestrian3"
+  },
+  "violations": [
+    {
+      "kind": "hard_brake",
+      "time": 11.75,
+      "detail": {
+        "decel": 8.08,
+        "lanelet": 376
+      },
+      "signature": "hard_brake||376"
+    },
+    {
+      "kind": "mrm",
+      "time": 10.0,
+      "detail": {
+        "state": "MRM_OPERATING",
+        "episode_s": 0.35,
+        "total_s": 1.0
+      },
+      "signature": "mrm||"
+    },
+    {
+      "kind": "hard_brake",
+      "time": 12.1,
+      "detail": {
+        "decel": 7.56,
+        "lanelet": 97
+      },
+      "signature": "hard_brake||97"
+    }
+  ],
+  "notes": [
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.enable_pass_judge: True -> False",
+    "autoware_planning_config/config/scenario_planning/lane_driving/behavior_planning/behavior_velocity_planner/traffic_light.param.yaml: traffic_light.stop_margin: 0.0 -> 1.7703507495098747",
+    "autoware_planning_config/config/scenario_planning/common/common.param.yaml: limit.min_acc: -2.5 -> -1.1296247799119086",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.x: -0.1 -> -0.08192942040177312",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.y: 0.0 -> 0.08286025860799706",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.z: -0.2 -> -0.14752296358162856",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.roll: 0.0 -> 0.004512692413652947",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.pitch: 0.0 -> -0.009013421152481684",
+    "awsim_sensor_kit_description/config/sensor_kit_calibration.yaml: sensor_kit_base_link.gnss_link.yaw: 0.0 -> -0.008376899338891228",
+    "speed_limit x1.31 on 979 lanelets (all)",
+    "warp: 801 nodes bent by up to 0.43 m around s=135 m (radius 19 m)"
+  ]
+}
