@@ -159,7 +159,7 @@ adsfuzz fuzz --config configs/awsim.yaml \
 
 ## 6. データの使い方
 
-`data/long_run_awsim_1216/` の中身は次のとおりです。Autoware のログまで含めた全体（約 9 MB の tar.gz）は、GitHub の Release に置きます。
+`data/long_run_awsim_1216/` の中身は次のとおりです。Autoware のログまで含めた全体（約 9 MB の tar.gz）は、GitHub の [Release](https://github.com/kuroishirai/ADSFuzz/releases/tag/data-long-run-awsim-1216) にあります。
 
 | ファイル | 中身 |
 |---|---|

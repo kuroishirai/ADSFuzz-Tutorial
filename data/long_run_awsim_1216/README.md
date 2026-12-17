@@ -11,4 +11,4 @@
 | `failures/index.json` | 異常の種類ごとの件数と、最初に見つかった時刻 |
 | `failures/<ハッシュ>/` | `case.json`（再現用の入力）、`result.json`（判定）、`trace.json.gz`（0.05 秒ごとの位置と速さ）、`scenario.scenic` |
 
-Autoware と AWSIM のログ（`failures/<ハッシュ>/stack_logs/`）は大きいので、ここには入れていません。ログを含む全体は GitHub の Release にある `long_run_awsim_1216_full.tar.gz` にあります。ログの中のサーバ名は伏せてあります。
+Autoware と AWSIM のログ（`failures/<ハッシュ>/stack_logs/`）は大きいので、ここには入れていません。ログを含む全体は GitHub の [Release](https://github.com/kuroishirai/ADSFuzz/releases/tag/data-long-run-awsim-1216) にある `long_run_awsim_1216_full.tar.gz` にあります。ログの中のサーバ名は伏せてあります。
