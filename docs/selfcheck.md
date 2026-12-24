@@ -81,7 +81,7 @@ adsfuzz plot /data/runs/check/ss2
 - [ ] `goal_reached` が `1.0`、`"violations": []`
 - [ ] `mrm_total_s` が 0
 
-2026-12-16 の確認では、ego は約 11 m/s から 3 m/s まで減速し、歩行者が渡り終えるのを待つ形で通り抜けました（一番近づいた距離 8.6 m）。Autoware の動きは毎回少し揺れるので、数値は多少ずれても構いません。
+2026-12-16 の確認では、ego は歩行者が車線に入る前に横断歩道を通り抜けました（結果の `min_dist` は 8.6 m）。2026-12-09 には、手前で止まって待ってから再発進しました。違いの理由は [README の 5 節](../README.md)にあります。Autoware の動きは毎回少し揺れるので、数値は多少ずれても構いません。
 `changes` に並ぶ `violator_...`（信号無視の車）の値は、`hazard_pattern=pedestrian` で車を出していないので、この回では使われていません。
 
 ## 3. AWSIM で 1 回（約 4 分、GPU を使う）
@@ -249,4 +249,4 @@ python3 tools/verify_targets.py awsim     # AWSIM（約 25 分、GPU を使う�
 ほかの症状は[注意点・困ったとき](notes.md)にあります。
 
 ---
-[README に戻る](../README.md)
+次に読む：[チュートリアル](tutorial.md)（同じ手順を、結果の読み方と一緒に進める） ｜ [README に戻る](../README.md)

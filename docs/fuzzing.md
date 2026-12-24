@@ -135,4 +135,4 @@ python3 tools/verify_targets.py static each-lite ss2 each-ss2 awsim each-awsim  
 | 極端な値を与えたときの走り（上の表の「走りの変化」） | SS2 20 / 20、AWSIM 11 / 11 |
 
 ---
-[README に戻る](../README.md)
+次に読む：[設定ファイル](configuration.md)（backend・campaign・oracle の書き方） ｜ [README に戻る](../README.md)

@@ -57,6 +57,7 @@ def animate_run(run_dir: str, out: str | None = None, fps: int = 10, view_m: flo
     kinds = {n: e.get("kind", "misc") for n, e in trace.get("entities", {}).items()}
     patches, labels = {}, {}
     trail_x, trail_y = [], []
+    dots: dict = {}
     (trail,) = ax.plot([], [], color=palette["ego"], lw=1.5, alpha=0.6, zorder=2)
     title = ax.set_title("")
     sig_color = {"red": "#e41a1c", "yellow": "#ffbf00", "amber": "#ffbf00", "green": "#4daf4a"}
@@ -76,6 +77,13 @@ def animate_run(run_dir: str, out: str | None = None, fps: int = 10, view_m: flo
                                          color=palette.get(kinds.get(n, "misc"), "#555555"))
                     ax.add_patch(patches[n])
                     labels[n] = ax.text(e["x"], e["y"], n, fontsize=8, zorder=4)
+                    if kinds.get(n) == "pedestrian":
+                        # a 0.6 m box is a dot at this scale: add a marker so people can be seen
+                        (dots[n],) = ax.plot([], [], "o", ms=9, color=palette["pedestrian"],
+                                             mec="white", mew=1.2, zorder=5)
+                if n in dots:
+                    dots[n].set_data([e["x"]], [e["y"]])
+                    dots[n].set_visible(True)
                 patches[n].set_xy(pts)
                 patches[n].set_visible(True)
                 labels[n].set_position((e["x"] + 1.5, e["y"] + 1.5))
@@ -85,6 +93,8 @@ def animate_run(run_dir: str, out: str | None = None, fps: int = 10, view_m: flo
                 if n not in ents:
                     patches[n].set_visible(False)
                     labels[n].set_visible(False)
+                    if n in dots:
+                        dots[n].set_visible(False)
             for sid, art in sig_artists.items():
                 st = str(f.get("sig", {}).get(str(sid), f.get("sig", {}).get(sid, "")))
                 art.set_color(next((c for k, c in sig_color.items() if k in st), "gray"))

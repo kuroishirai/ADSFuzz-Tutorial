@@ -111,3 +111,6 @@ MRM の原因は、Autoware の診断（`ekf_localizer` の `twist_queue_size: 0
 - 自車の最高速度は、設定ファイルの `backend.ego_max_speed`（m/s）で決まります。既定は 11.11（40 km/h）です。Autoware 2.1.1 の初期設定は 4.17（15 km/h）なので、Docker イメージで Autoware 側の上限を 60 km/h に引き上げたうえで、この値を速度制限として渡しています。
 - AWSIM の構成は GPU を多く使います。他の人の学習などで GPU の計算が埋まっていると、センサの配信や認識が遅れ、MRM が増えます。速度が高いほど遅れの影響は大きく出ます。大量に回す探索は SS2 の構成（GPU をほぼ使わない）で行い、見つかったケースを GPU が空いているときに AWSIM で確かめる使い方を勧めます。
 - 新宿の 3D モデルは CC BY-NC 4.0 です。研究などの非商用利用に限ります。
+
+---
+次に読む：[25 時間の Fuzzing の結果](long_run.md)（AWSIM で長時間回すと何が見つかるか） ｜ [README に戻る](../README.md)

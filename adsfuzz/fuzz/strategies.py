@@ -67,7 +67,12 @@ class GAStrategy(Strategy):
         self.restart_after = restart_after
         self.population: List[Individual] = []
         self.best = float("-inf")
+        # Stagnation is counted in generations (pop_size evaluations), not single runs.
+        # The campaign asks/tells one run at a time, so counting per run made the GA
+        # restart every 8 runs, before the population was ever full: it never got past
+        # random sampling (25 h AWSIM run: 948 samples, 1 crossover, 0 mutations).
         self.stagnation = 0
+        self._evals_no_improve = 0
 
     def _select(self) -> Individual:
         cands = self.rng.sample(self.population, min(self.k, len(self.population)))
@@ -76,12 +81,14 @@ class GAStrategy(Strategy):
     def ask(self, n):
         out = []
         for _ in range(n):
-            if len(self.population) < self.pop_size or self.stagnation >= self.restart_after:
-                if self.stagnation >= self.restart_after:
+            full = len(self.population) >= self.pop_size
+            if not full or self.stagnation >= self.restart_after:
+                if full and self.stagnation >= self.restart_after:
                     # keep elites, re-seed the rest (escape local optima)
                     self.population.sort(key=lambda i: i.fitness, reverse=True)
                     self.population = self.population[: self.elite]
                     self.stagnation = 0
+                    self._evals_no_improve = 0
                 out.append(self._initial())
                 continue
             a = self._select()
@@ -106,7 +113,11 @@ class GAStrategy(Strategy):
             self.population.append(ind)
         self.population.sort(key=lambda i: i.fitness, reverse=True)
         self.population = self.population[: self.pop_size]
-        self.stagnation = 0 if improved else self.stagnation + 1
+        if improved:
+            self.stagnation, self._evals_no_improve = 0, 0
+        else:
+            self._evals_no_improve += len(inds)
+            self.stagnation = self._evals_no_improve // self.pop_size
 
 
 class MutationStrategy(Strategy):

@@ -37,4 +37,4 @@ lite モードでは、ブリッジ・SS2・Autoware の部分が Python の簡�
 ---
 
 ---
-[README に戻る](../README.md)
+次に読む：[拡張する](extend.md)（シナリオや判定の足し方、既存研究との対応） ｜ [README に戻る](../README.md)

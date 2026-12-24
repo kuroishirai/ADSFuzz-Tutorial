@@ -20,4 +20,4 @@
 | ScenicNL など（LLM で Scenic を生成） | 自然言語から Scenic プログラムを作る | 構造 Fuzzing の生成部分を差し替えれば取り込める |
 
 ---
-[README に戻る](../README.md)
+次に読む：[注意点・用語・困ったとき](notes.md)（つまずきやすい所と用語集） ｜ [README に戻る](../README.md)
